@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-11-28T21:21:03Z",
-  "windowStart": "2026-11-27T21:21:03Z",
+  "generatedAt": "2026-11-29T10:32:00Z",
+  "windowStart": "2026-11-28T10:32:00Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -52,49 +52,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
           "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "5d31e87bbb8a08cabd67158780111a266ab42e3bb7809e43ab4434b1c1132fb0",
+          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
           "sourceType": "official_benchmark"
         }
       ]
@@ -104,7 +104,7 @@
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
-    "benchmark": 4
+    "benchmark": 3
   },
   "events": [
     {
@@ -143,7 +143,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "0cbc07b7a57d69ac83f1b99e78ae116ab2391bae72de4f35df0486ed1adade24"
+        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
       }
     },
     {
@@ -182,46 +182,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "0cbc07b7a57d69ac83f1b99e78ae116ab2391bae72de4f35df0486ed1adade24"
-      }
-    },
-    {
-      "eventId": "20c162e15b9cf5acc331493fbc28ae60",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Artificial Analysis Openness Index 官方数据更新",
-      "summary": "Artificial Analysis Openness Index 官方数据发生变化；共 25 个模型 · 当前前列：Olmo 3 7B Think（88.89）、Olmo 3.1 32B Think（88.89）、Apertus 70B Instruct（88.89）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-      "observedAt": "2026-11-27T23:31:03Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Artificial Analysis Openness Index official Data API",
-      "benchmarkId": "aa_openness_index",
-      "benchmarkTitle": "Artificial Analysis Openness Index",
-      "release": "page_jsonld",
-      "contentHash": "3afd73624eb513f49bb83b0969e892c2027dfda52acd5866f28cd4cd05953ca1",
-      "unit": "score",
-      "modelCount": 25,
-      "topModels": [
-        "Olmo 3 7B Think（88.89）",
-        "Olmo 3.1 32B Think（88.89）",
-        "Apertus 70B Instruct（88.89）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "0cbc07b7a57d69ac83f1b99e78ae116ab2391bae72de4f35df0486ed1adade24"
+        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
       }
     },
     {
@@ -257,13 +218,13 @@
       "modelIdentity": "aa_briefcase_v1_1:GPT-6.2 Astra (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "0cbc07b7a57d69ac83f1b99e78ae116ab2391bae72de4f35df0486ed1adade24"
+        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
       }
     }
   ],
-  "eventCount": 4,
+  "eventCount": 3,
   "provenance": {
-    "workflowRunId": "46191119070",
+    "workflowRunId": "46252762010",
     "mainCommit": "6b5514a4af9bf308b3dac03a93d3622cfd6c2f46"
   }
 }

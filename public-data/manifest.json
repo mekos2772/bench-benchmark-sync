@@ -13,21 +13,21 @@
     "today": {
       "path": "today/today-events.json",
       "collectorStatePath": "today/today-state.json",
-      "generatedAt": "2026-11-28T21:21:03Z",
+      "generatedAt": "2026-11-29T10:32:00Z",
       "collectorStatus": "ok",
-      "eventCount": 4
+      "eventCount": 3
     },
     "usage": {
       "path": "usage/usage-rankings.json",
-      "generatedAt": "2026-11-28T08:56:15Z",
+      "generatedAt": "2026-11-29T08:49:47Z",
       "collectorStatus": "partial"
     },
     "intelligence": {
       "indexPath": "intelligence/index.json",
       "latestPath": "intelligence/latest.json",
-      "latestArchiveDate": "2026-11-28",
-      "archiveDays": 58,
-      "totalRecords": 809
+      "latestArchiveDate": "2026-11-29",
+      "archiveDays": 59,
+      "totalRecords": 828
     }
   }
 }
