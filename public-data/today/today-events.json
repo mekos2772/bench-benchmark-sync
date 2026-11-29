@@ -1,230 +1,25 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-11-29T10:32:00Z",
-  "windowStart": "2026-11-28T10:32:00Z",
+  "generatedAt": "2026-11-29T18:49:57Z",
+  "windowStart": "2026-11-28T18:49:57Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
     "model",
     "benchmark"
   ],
-  "models": {
-    "benchmark:GPT-6.2 Astra (Max)": {
-      "canonicalId": "benchmark:GPT-6.2 Astra (Max)",
-      "provider": null,
-      "modelId": "GPT-6.2 Astra (Max)",
-      "displayName": "GPT-6.2 Astra (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-11-28T13:43:21Z",
-          "contentHash": "a9841e1de1d3155b7178dca9b2581fa8e77da3f13ddb4d5e29e917630f4b1354",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    }
-  },
-  "modelCount": 1,
+  "models": {},
+  "modelCount": 0,
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
-    "benchmark": 3
+    "benchmark": 0
   },
-  "events": [
-    {
-      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "AA-Briefcase v1.1 官方数据更新",
-      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 28 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1812.41）、Claude Opus 5.5 (Max, Default Fallback)（1796.94）、Claude Fable 5.2 (Max, Default Fallback)（1782.47）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-11-28T13:43:21Z",
-      "publishedAt": null,
-      "source": "AA-Briefcase v1.1 official public page",
-      "benchmarkId": "aa_briefcase_v1_1",
-      "benchmarkTitle": "AA-Briefcase v1.1",
-      "release": "v1.1",
-      "contentHash": "244ba6e44281e11d57789a03d4900f0c10aeed4baacb8fb32b982fc5e5044bcb",
-      "unit": "raw",
-      "modelCount": 28,
-      "topModels": [
-        "Claude Sonnet 5.5 (Max, Default Fallback)（1812.41）",
-        "Claude Opus 5.5 (Max, Default Fallback)（1796.94）",
-        "Claude Fable 5.2 (Max, Default Fallback)（1782.47）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
-      }
-    },
-    {
-      "eventId": "a69764de374688f9007ef89f474aa7f7",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "GDPval-AA Elo 官方数据更新",
-      "summary": "GDPval-AA Elo 官方数据发生变化；共 27 个模型 · 当前前列：Claude Opus 5.5 (Max, Default Fallback)（1866.27）、Kimi K3.1 Pro（1858.14）、Muse Wonder Full (Max)（1857.09）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-      "observedAt": "2026-11-28T13:43:21Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis GDPval-AA Elo official public Dataset page",
-      "benchmarkId": "aa_gdpval_elo",
-      "benchmarkTitle": "GDPval-AA Elo",
-      "release": "page_jsonld",
-      "contentHash": "85fb63b571bdb6c11e244eea7c8dfcaae870d89918f29b0540f04116772c0f02",
-      "unit": "raw",
-      "modelCount": 27,
-      "topModels": [
-        "Claude Opus 5.5 (Max, Default Fallback)（1866.27）",
-        "Kimi K3.1 Pro（1858.14）",
-        "Muse Wonder Full (Max)（1857.09）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
-      }
-    },
-    {
-      "eventId": "4283a45359f92fd93eb0b1e8337257e9",
-      "family": "benchmark",
-      "eventType": "score_changed",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "GPT-6.2 Astra (Max) 分数变化",
-      "summary": "AA-Briefcase v1.1 分数从 1642.32 变为 1642.62（+0.3）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "GPT-6.2 Astra (Max)",
-      "modelRef": "benchmark:GPT-6.2 Astra (Max)",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-11-28T13:43:21Z",
-      "publishedAt": null,
-      "source": "AA-Briefcase v1.1 official public page",
-      "benchmarkId": "aa_briefcase_v1_1",
-      "benchmarkTitle": "AA-Briefcase v1.1",
-      "release": "v1.1",
-      "previousScore": 1642.32,
-      "score": 1642.62,
-      "delta": 0.2999999999999545,
-      "unit": "raw",
-      "modelIdentity": "aa_briefcase_v1_1:GPT-6.2 Astra (Max)",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "a08ce9b7e7b835ee4c36d6ac124e6802fecf7e14b1bc08399ee337ac10173cd6"
-      }
-    }
-  ],
-  "eventCount": 3,
+  "events": [],
+  "eventCount": 0,
   "provenance": {
-    "workflowRunId": "46252762010",
+    "workflowRunId": "46297427333",
     "mainCommit": "6b5514a4af9bf308b3dac03a93d3622cfd6c2f46"
   }
 }
