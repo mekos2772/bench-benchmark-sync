@@ -114,6 +114,7 @@ def test_frontiercode_aa_renamed_heading_still_collects_scores(monkeypatch):
     collector = ArtificialAnalysisCollector(
         {
             "benchmark_id": "frontiercode_v2_0",
+            "source_name": "FrontierCode-AA 2.0 official public page",
             "source_type": "official_page_endpoint",
             "endpoint": "https://example.invalid/evaluations/frontiercode-2-0",
             "expected_page_heading": "FrontierCode-AA 2.0 Benchmark",
