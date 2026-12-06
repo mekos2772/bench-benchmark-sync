@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-05T20:54:13Z",
-  "windowStart": "2026-12-04T20:54:13Z",
+  "generatedAt": "2026-12-06T09:41:50Z",
+  "windowStart": "2026-12-05T09:41:50Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,11 +10,11 @@
     "benchmark"
   ],
   "models": {
-    "benchmark:Tencent Hy4": {
-      "canonicalId": "benchmark:Tencent Hy4",
+    "benchmark:GLM-5.4 (Max)": {
+      "canonicalId": "benchmark:GLM-5.4 (Max)",
       "provider": null,
-      "modelId": "Tencent Hy4",
-      "displayName": "Tencent Hy4",
+      "modelId": "GLM-5.4 (Max)",
+      "displayName": "GLM-5.4 (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -46,195 +46,67 @@
       "modelCardUrl": null,
       "hubRepo": null,
       "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
       "evidence": [
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "94d80387c9277650be2d9ba6f8086a633eb61e25973b720b5b76fd0fad95f0e2",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6 Luna (Max)": {
-      "canonicalId": "benchmark:GPT-6 Luna (Max)",
-      "provider": null,
-      "modelId": "GPT-6 Luna (Max)",
-      "displayName": "GPT-6 Luna (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis MMMU-Pro official public Dataset page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-          "observedAt": "2026-12-04T22:52:31Z",
-          "contentHash": "731c17ecd8d7b5a7738a079d1b61734a7ddfdada510c9a28fe67dffa9f83cb04",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-06T09:41:50Z",
+          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 2,
+  "modelCount": 1,
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
-    "benchmark": 12
+    "benchmark": 11
   },
   "events": [
-    {
-      "eventId": "d0eb305fd369c1efad1edb3799bc76e5",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Artificial Analysis Intelligence Index 官方数据更新",
-      "summary": "Artificial Analysis Intelligence Index 官方数据发生变化；共 30 个模型 · 数据版本 v5.0.2 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（64.77）、GPT-6.2 Astra (Max)（62.19）、Gemini 4 Neon (Xhigh)（61.55）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-      "observedAt": "2026-12-04T22:52:31Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Intelligence Index official public page",
-      "benchmarkId": "aa_intelligence_index",
-      "benchmarkTitle": "Artificial Analysis Intelligence Index",
-      "release": "v5.0.2",
-      "contentHash": "5efc4b3142c94af928d7af3b2dcc23848e0ace9a87dd0dbe92a9fedd874c27d7",
-      "unit": "score",
-      "modelCount": 30,
-      "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（64.77）",
-        "GPT-6.2 Astra (Max)（62.19）",
-        "Gemini 4 Neon (Xhigh)（61.55）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
-      }
-    },
     {
       "eventId": "4b9e9a5f80aab9a8abaaa144cea9064c",
       "family": "benchmark",
@@ -255,13 +127,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
       "source": "AutomationBench-AA official public page",
       "benchmarkId": "aa_automationbench",
       "benchmarkTitle": "AutomationBench-AA",
       "release": "page",
-      "contentHash": "3dc3ae7d40388828d6e569d900bd2eea33d8edb151d244edb6e0247cc4912059",
+      "contentHash": "3f0eb744973fdf52a0722c549668f0280d9f77a674ac0e7141cab1d9e2518a50",
       "unit": "ratio",
       "modelCount": 31,
       "topModels": [
@@ -271,11 +143,11 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
-      "eventId": "584e08cc2aeb6f8f784ada199478e20a",
+      "eventId": "d0eb305fd369c1efad1edb3799bc76e5",
       "family": "benchmark",
       "eventType": "benchmark_updated",
       "eventClass": "benchmark",
@@ -284,8 +156,8 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "FrontierCode 2.0 官方数据更新",
-      "summary": "FrontierCode 2.0 官方数据发生变化；共 30 个模型 · 数据版本 v2.0 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（48.8%）、Claude Opus 5.5 (Max, Default Fallback)（46.9%）、GPT-6.2 Astra (Max)（45.4%）。",
+      "title": "Artificial Analysis Intelligence Index 官方数据更新",
+      "summary": "Artificial Analysis Intelligence Index 官方数据发生变化；共 30 个模型 · 数据版本 v5.0.2 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（64.77）、GPT-6.2 Astra (Max)（62.19）、Gemini 4 Neon (Xhigh)（61.55）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -293,24 +165,63 @@
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
-      "source": "FrontierCode-AA 2.0 official public page",
-      "benchmarkId": "aa_frontiercode_v2_0",
-      "benchmarkTitle": "FrontierCode 2.0",
-      "release": "v2.0",
-      "contentHash": "f6dcf53c20aa9c46efc11c14c3519c5b6674362aa398e3b5abbadbde2111b079",
-      "unit": "ratio",
+      "source": "Artificial Analysis Intelligence Index official public page",
+      "benchmarkId": "aa_intelligence_index",
+      "benchmarkTitle": "Artificial Analysis Intelligence Index",
+      "release": "v5.0.2",
+      "contentHash": "c0f5f5e595fb79d93fc49f1f2c8e35266e54104218612c1a5260e6735f4512f9",
+      "unit": "score",
       "modelCount": 30,
       "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（48.8%）",
-        "Claude Opus 5.5 (Max, Default Fallback)（46.9%）",
-        "GPT-6.2 Astra (Max)（45.4%）"
+        "Claude Fable 5.2 (Max, Default Fallback)（64.77）",
+        "GPT-6.2 Astra (Max)（62.19）",
+        "Gemini 4 Neon (Xhigh)（61.55）"
       ],
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+      }
+    },
+    {
+      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "AA-Briefcase v1.1 官方数据更新",
+      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 30 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1809.81）、Claude Opus 5.5 (Max, Default Fallback)（1794.38）、Claude Fable 5.2 (Max, Default Fallback)（1779.14）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-06T09:41:50Z",
+      "publishedAt": null,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "contentHash": "ae394975c2544ca60846d77d8cb0e99decd3c3332f35fb2135e89a6feec08106",
+      "unit": "raw",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Sonnet 5.5 (Max, Default Fallback)（1809.81）",
+        "Claude Opus 5.5 (Max, Default Fallback)（1794.38）",
+        "Claude Fable 5.2 (Max, Default Fallback)（1779.14）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
@@ -333,13 +244,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
       "source": "GDP.pdf official public page",
       "benchmarkId": "aa_gdp_pdf",
       "benchmarkTitle": "GDP.pdf",
       "release": "page",
-      "contentHash": "0c1cf79d621332d1ff291c8c5b78d728d6b56b14617eef88ab70880d36323178",
+      "contentHash": "552cec0d16e2b449e8246a2cc84f4c59bacf22e34646de828c35e0e9b97fc3ee",
       "unit": "ratio",
       "modelCount": 30,
       "topModels": [
@@ -349,11 +260,11 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
-      "eventId": "5e7e03d5f8344dac858b50b2eb5d26b9",
+      "eventId": "584e08cc2aeb6f8f784ada199478e20a",
       "family": "benchmark",
       "eventType": "benchmark_updated",
       "eventClass": "benchmark",
@@ -362,8 +273,8 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "HLE-Diamond 官方数据更新",
-      "summary": "HLE-Diamond 官方数据发生变化；共 30 个模型 · 数据版本 page · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（80.2%）、GPT-6.2 Astra (Max)（72.2%）、Gemini 4 Neon (Xhigh)（71.3%）。",
+      "title": "FrontierCode 2.0 官方数据更新",
+      "summary": "FrontierCode 2.0 官方数据发生变化；共 30 个模型 · 数据版本 v2.0 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（48.8%）、Claude Opus 5.5 (Max, Default Fallback)（46.9%）、GPT-6.2 Astra (Max)（45.4%）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -371,24 +282,24 @@
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
-      "source": "HLE-Diamond official public page",
-      "benchmarkId": "aa_hle_diamond",
-      "benchmarkTitle": "HLE-Diamond",
-      "release": "page",
-      "contentHash": "6adec7b64bf8972e633912491a625ed2999640594e4ee5ff81bd160760ee41db",
+      "source": "FrontierCode-AA 2.0 official public page",
+      "benchmarkId": "aa_frontiercode_v2_0",
+      "benchmarkTitle": "FrontierCode 2.0",
+      "release": "v2.0",
+      "contentHash": "db3db20467944c8fad31cb724f8cdad32e2626825998a2a606c8821b35b385b8",
       "unit": "ratio",
       "modelCount": 30,
       "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（80.2%）",
-        "GPT-6.2 Astra (Max)（72.2%）",
-        "Gemini 4 Neon (Xhigh)（71.3%）"
+        "Claude Fable 5.2 (Max, Default Fallback)（48.8%）",
+        "Claude Opus 5.5 (Max, Default Fallback)（46.9%）",
+        "GPT-6.2 Astra (Max)（45.4%）"
       ],
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
@@ -411,13 +322,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
       "source": "CritPt v2 (Hard Subset) official public page",
       "benchmarkId": "aa_critpt_v2_hard",
       "benchmarkTitle": "CritPt v2 (Hard Subset)",
       "release": "v2:hard",
-      "contentHash": "8b4ccd3e5817e6db6dcaf3683f4cf1a32a5ee7ba98990d61f8598efad2f68937",
+      "contentHash": "0ff403681e8796f6301a7d9332caa8ff0fac4185eafec8aa3af4a8e85e93a285",
       "unit": "ratio",
       "modelCount": 31,
       "topModels": [
@@ -427,7 +338,46 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+      }
+    },
+    {
+      "eventId": "5e7e03d5f8344dac858b50b2eb5d26b9",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "HLE-Diamond 官方数据更新",
+      "summary": "HLE-Diamond 官方数据发生变化；共 30 个模型 · 数据版本 page · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（80.2%）、GPT-6.2 Astra (Max)（72.2%）、Gemini 4 Neon (Xhigh)（71.3%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
+      "observedAt": "2026-12-06T09:41:50Z",
+      "publishedAt": null,
+      "source": "HLE-Diamond official public page",
+      "benchmarkId": "aa_hle_diamond",
+      "benchmarkTitle": "HLE-Diamond",
+      "release": "page",
+      "contentHash": "ac8be8cd33f0015a3dbda93656e258b15b190f02946b4a77c93e4b1629bfacd1",
+      "unit": "ratio",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Fable 5.2 (Max, Default Fallback)（80.2%）",
+        "GPT-6.2 Astra (Max)（72.2%）",
+        "Gemini 4 Neon (Xhigh)（71.3%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
@@ -450,13 +400,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
       "source": "Terminal-Bench-Science 0.1 official public page",
       "benchmarkId": "aa_terminal_bench_science_v0_1",
       "benchmarkTitle": "Terminal-Bench-Science 0.1",
       "release": "v0.1",
-      "contentHash": "e8e288432625556731836809051f8ef5fb1fba6934dd849f7eae5ca1a8ab87fb",
+      "contentHash": "3c8df90766e7a13ee39e0761d30f10389b254149f2dfeea0ca0e6ebca163e676",
       "unit": "ratio",
       "modelCount": 30,
       "topModels": [
@@ -466,46 +416,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
-      }
-    },
-    {
-      "eventId": "67cfc5b1185c6e69926e83d2eb7aa978",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Terminal-Bench 4.0 官方数据更新",
-      "summary": "Terminal-Bench 4.0 官方数据发生变化；共 27 个模型 · 当前前列：Kimi K3.1 Pro（67.2%）、Gemini 4 Carbon (High)（65.2%）、GPT-6.2 Astra (Max)（64.1%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "observedAt": "2026-12-04T22:52:31Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
-      "benchmarkId": "aa_terminal_bench_v4_0",
-      "benchmarkTitle": "Terminal-Bench 4.0",
-      "release": "page_jsonld",
-      "contentHash": "a08c0ffe786825a516d3c696a5f9d2ef4e57fdafa8b1eddff7bc7a738bbe5557",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Kimi K3.1 Pro（67.2%）",
-        "Gemini 4 Carbon (High)（65.2%）",
-        "GPT-6.2 Astra (Max)（64.1%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
@@ -528,13 +439,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/omniscience",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
       "source": "AA-Omniscience v1.1 official public page",
       "benchmarkId": "aa_omniscience_index_v1_1",
       "benchmarkTitle": "AA-Omniscience v1.1",
       "release": "v1.1",
-      "contentHash": "5ff7ed3e4eb2f059efb0917125136875286fb4fe3128a949f9b4af09008f9243",
+      "contentHash": "6b88bb9d9c87d30510441fd08615628463ddcb40fa5241609e6559087a8acd63",
       "unit": "score",
       "modelCount": 30,
       "topModels": [
@@ -544,11 +455,11 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
-      "eventId": "20c162e15b9cf5acc331493fbc28ae60",
+      "eventId": "9745645755ae989f94ca75029c440388",
       "family": "benchmark",
       "eventType": "benchmark_updated",
       "eventClass": "benchmark",
@@ -557,8 +468,8 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "Artificial Analysis Openness Index 官方数据更新",
-      "summary": "Artificial Analysis Openness Index 官方数据发生变化；共 25 个模型 · 当前前列：Olmo 3 7B Think（88.89）、Olmo 3.1 32B Think（88.89）、Apertus 70B Instruct（88.89）。",
+      "title": "MLCR Overall 官方数据更新",
+      "summary": "MLCR Overall 官方数据发生变化；共 30 个模型 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（43.9%）、GPT-6 Astra (Max)（41.7%）、Claude Sonnet 5.5 (Max, Default Fallback)（41.7%）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -566,104 +477,66 @@
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
-      "source": "Artificial Analysis Artificial Analysis Openness Index official Data API",
-      "benchmarkId": "aa_openness_index",
-      "benchmarkTitle": "Artificial Analysis Openness Index",
+      "source": "Artificial Analysis MLCR Overall official public Dataset page",
+      "benchmarkId": "aa_mlcr_overall",
+      "benchmarkTitle": "MLCR Overall",
       "release": "page_jsonld",
-      "contentHash": "69ebf9dfcc1334e4921bb86cfe62c41c6fb3fbde2b9c9255d1e77ddfad4c31d7",
-      "unit": "score",
-      "modelCount": 25,
+      "contentHash": "4069c2bdd0ebf7115414d1761c1ec172fc50294aa5bb01331a7dca3d283eb2c4",
+      "unit": "ratio",
+      "modelCount": 30,
       "topModels": [
-        "Olmo 3 7B Think（88.89）",
-        "Olmo 3.1 32B Think（88.89）",
-        "Apertus 70B Instruct（88.89）"
+        "Claude Fable 5.2 (Max, Default Fallback)（43.9%）",
+        "GPT-6 Astra (Max)（41.7%）",
+        "Claude Sonnet 5.5 (Max, Default Fallback)（41.7%）"
       ],
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     },
     {
-      "eventId": "ee3c71ee0a78b728697ead59cd694b55",
+      "eventId": "4283a45359f92fd93eb0b1e8337257e9",
       "family": "benchmark",
-      "eventType": "derived_rank_changed",
+      "eventType": "score_changed",
       "eventClass": "benchmark",
-      "trustTier": "derived",
+      "trustTier": "official",
       "priority": "P2",
       "visibility": "primary",
-      "isOfficial": false,
+      "isOfficial": true,
       "severity": "normal",
-      "title": "Tencent Hy4 排名位置变化",
-      "summary": "Artificial Analysis Intelligence Index 按当前分数推导的列表位置从 19 变为 21；官方 rank 未提供。",
+      "title": "GLM-5.4 (Max) 分数变化",
+      "summary": "AA-Briefcase v1.1 分数从 1651.77 变为 1651.64（-0.13）。",
       "repoId": null,
       "repo": null,
-      "modelId": "Tencent Hy4",
-      "modelRef": "benchmark:Tencent Hy4",
+      "modelId": "GLM-5.4 (Max)",
+      "modelRef": "benchmark:GLM-5.4 (Max)",
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-      "observedAt": "2026-12-04T22:52:31Z",
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-06T09:41:50Z",
       "publishedAt": null,
-      "source": "Artificial Analysis Intelligence Index official public page",
-      "benchmarkId": "aa_intelligence_index",
-      "benchmarkTitle": "Artificial Analysis Intelligence Index",
-      "release": "v5.0.2",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 19,
-      "displayRank": 21,
-      "rankSource": "derived",
-      "modelIdentity": "aa_intelligence_index:Tencent Hy4",
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "previousScore": 1651.77,
+      "score": 1651.64,
+      "delta": -0.12999999999988177,
+      "unit": "raw",
+      "modelIdentity": "aa_briefcase_v1_1:GLM-5.4 (Max)",
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
-      }
-    },
-    {
-      "eventId": "7492b4c330eaff42c70c644470941bb2",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "GPT-6 Luna (Max) 排名位置变化",
-      "summary": "MMMU-Pro 按当前分数推导的列表位置从 25 变为 24；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "GPT-6 Luna (Max)",
-      "modelRef": "benchmark:GPT-6 Luna (Max)",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-      "observedAt": "2026-12-04T22:52:31Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis MMMU-Pro official public Dataset page",
-      "benchmarkId": "aa_mmmu_pro",
-      "benchmarkTitle": "MMMU-Pro",
-      "release": "page_jsonld",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 25,
-      "displayRank": 24,
-      "rankSource": "derived",
-      "modelIdentity": "aa_mmmu_pro:GPT-6 Luna (Max)",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-        "contentHash": "07fc57be2b2793a3b4205d67fb79f7848b9244251b93f6bee550c5a202d43543"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
       }
     }
   ],
-  "eventCount": 12,
+  "eventCount": 11,
   "provenance": {
-    "workflowRunId": "47568059167",
+    "workflowRunId": "47634470398",
     "mainCommit": "6d1e61a95def9c3dc1fa297c0df3c330494e7bf0"
   }
 }

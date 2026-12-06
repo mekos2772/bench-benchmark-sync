@@ -1,8 +1,568 @@
 {
   "schemaVersion": 1,
-  "latestArchiveDate": "2026-12-05",
-  "eventCount": 258,
+  "latestArchiveDate": "2026-12-06",
+  "eventCount": 265,
   "events": [
+    {
+      "event_id": "sglang-deepseek-v4-layer-split-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "SGLang 在 NPU 上支持 DeepSeek-V4 分层缓存切分",
+      "org": "SGLang",
+      "model": "DeepSeek-V4",
+      "summary": "SGLang 为昇腾 NPU 上的 DeepSeek-V4 压缩 KV 加入分层缓存切分，让上下文并行各秩只物化自己负责的层，并由所有者广播补齐活动页。实现覆盖 SWA、C4、C128 与索引缓存，接入 Mooncake 分离传输和草稿状态配对，旨在降低每秩 KV 内存；未给出显存或吞吐量化结果。",
+      "key_points": [
+        "上下文并行各秩只物化所属层的缓存",
+        "覆盖 SWA、C4、C128 与索引缓存",
+        "活动页按所有者广播并跳过完整写覆盖页",
+        "接入 Mooncake 与草稿状态传输"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang DeepSeek-V4 分层缓存提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增 DeepSeek-V4 NPU 分层缓存池、活动页广播逻辑及分离传输适配。"
+      ],
+      "published_at": "2026-12-06T11:05:29+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-api-server-cuda-context-github-2026-12-06",
+      "event_type": "github",
+      "title": "vLLM 避免 API 服务器进程提前创建 CUDA 上下文",
+      "org": "vLLM",
+      "model": "vLLM API Server",
+      "summary": "vLLM 修正硬件能力探测在 API 服务器进程中隐式初始化 CUDA 的问题，改用 NVML 支持的设备能力查询，并把 DeepGEMM 的程序化依赖加载配置推迟到进程已初始化 CUDA 之后。新增独立子进程测试确认能力查询不会留下驱动上下文，减少前端多进程占用显存和干扰工作进程设备初始化的风险。",
+      "key_points": [
+        "硬件能力查询不再调用当前 CUDA 设备",
+        "DeepGEMM 的 PDL 配置延迟到 CUDA 初始化后",
+        "新增独立进程上下文检测测试",
+        "降低 API 前端进程提前占用 GPU 的风险"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM CUDA 上下文修复提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 CUDA 平台能力查询和 DeepGEMM 延迟配置，并新增驱动上下文测试。"
+      ],
+      "published_at": "2026-12-06T11:02:16+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-lmcache-058-github-2026-12-06",
+      "event_type": "github",
+      "title": "vLLM 内置 LMCache 多进程连接器同步至 0.5.8",
+      "org": "vLLM、LMCache",
+      "model": "vLLM LMCache Connector",
+      "summary": "vLLM 将内置 LMCache 多进程连接器同步到零点五点八版，并补充多服务器地址、心跳、超时、提前预取与保存解码缓存等配置。提交同时更新 CUDA 与 ROCm 依赖及单元测试，便于在外部包未提供匹配连接器时继续使用分离式 KV 缓存；未披露吞吐或延迟对比。",
+      "key_points": [
+        "内置连接器同步 LMCache 零点五点八",
+        "增加多服务器与提前预取配置",
+        "补充心跳、超时和解码缓存选项",
+        "更新 CUDA、ROCm 依赖与测试"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM LMCache 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交更新连接器实现、依赖锁定、配置说明和覆盖多进程场景的测试。"
+      ],
+      "published_at": "2026-12-06T10:28:04+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-diffusion-step-precision-api-update-2026-12-06",
+      "event_type": "api_update",
+      "title": "SGLang Diffusion 支持高质量请求逐步精度策略",
+      "org": "SGLang",
+      "model": "SGLang Diffusion",
+      "summary": "SGLang Diffusion 为图像与视频接口的高质量请求加入逐去噪步精度策略，可在配置中按步骤选择注意力计算精度，而不是整段推理固定一种路径。实现新增采样参数、精度规划层与去噪阶段接入，并配套单元测试和性能文档；具体默认区间及画质收益依模型配置而定，提交未给出统一指标。",
+      "key_points": [
+        "高质量请求可按去噪步骤切换精度",
+        "图像与视频 OpenAI 兼容接口均接入",
+        "新增精度规划层和采样参数",
+        "未披露统一画质或性能增益"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 逐步精度合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改采样参数、接口、量化策略和去噪执行阶段，并加入单元测试。"
+      ],
+      "published_at": "2026-12-06T10:22:09+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-qwen4-sm120-skinny-gemm-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "vLLM 为 Qwen4 增加 SM120 低延迟窄矩阵乘计划",
+      "org": "vLLM",
+      "model": "Qwen4 Experimental",
+      "summary": "vLLM 为 Qwen4 实验实现新增 SM120 低延迟窄矩阵乘计划，覆盖 Gated Delta Net 投影、MoE 路由和语言模型头等小批量形状，并对输出头做对齐填充。实现针对 RTX PRO 6000 Blackwell 等设备选择静态配置，配套数值一致性测试；未给出端到端加速比例。",
+      "key_points": [
+        "覆盖 SM120 Blackwell 消费与工作站 GPU",
+        "为 GDN、MoE 路由和输出头配置窄矩阵乘",
+        "输出头通过对齐填充匹配内核形状",
+        "加入计划选择与数值一致性测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM Qwen4 SM120 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增 SM120 计划表、语言模型头填充逻辑及 BF16 窄矩阵乘测试。"
+      ],
+      "published_at": "2026-12-06T09:02:54+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-pipeline-tensor-specs-github-2026-12-06",
+      "event_type": "github",
+      "title": "vLLM 统一流水线并行中间张量规格",
+      "org": "vLLM",
+      "model": "vLLM Pipeline Parallel",
+      "summary": "vLLM 将流水线并行的中间张量规格统一到模型运行器与传输层共享定义，显式描述序列并行分片和完整张量，接收阶段可按本地批次填充重新切分。改动覆盖 NCCL、复制引擎、CUDA Graph、Eagle3 与多种模型，并新增跨阶段一致性测试，减少模型包装器与传输实现之间的布局假设。",
+      "key_points": [
+        "运行器与传输层共享中间张量规格",
+        "显式区分序列分片与完整张量",
+        "接收阶段按本地填充重新切分",
+        "覆盖 NCCL、复制引擎和 CUDA Graph 测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM 流水线张量规格合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交同时修改流水线传输、模型接口、运行器及多项分布式测试。"
+      ],
+      "published_at": "2026-12-06T08:06:43+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "llamacpp-hexagon-gated-delta-net-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 优化 Hexagon Gated Delta Net 与融合算子",
+      "org": "ggml-org",
+      "model": "llama.cpp Hexagon",
+      "summary": "llama.cpp 重写 Hexagon HTP 的分块 Gated Delta Net 预填充，移除散射与提取，引入 HMX/HVX 双组流水、VTCM 银行填充。提交还扩展 RMSNorm、乘法与 GLU 融合，修复 SSM 卷积和多设备边界，面向移动 DSP 减少中间访存；未给出统一加速比。",
+      "key_points": [
+        "优化分块 Gated Delta Net 预填充",
+        "引入 HMX 与 HVX 双组流水",
+        "扩展 RMSNorm、乘法和 GLU 融合",
+        "修复 SSM 卷积及多设备切分边界"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "llama.cpp Hexagon GDN 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 Hexagon 融合规划、内核参数、GDN、GLU 和矩阵乘实现。"
+      ],
+      "published_at": "2026-12-06T06:22:00+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-nemotron35-transcribe-replayssm-open-source-2026-12-06",
+      "event_type": "open_source",
+      "title": "vLLM 为 Nemotron 3.5 Transcribe 增加 ReplaySSM",
+      "org": "vLLM、NVIDIA",
+      "model": "Nemotron 3.5 Transcribe 30B-A4B",
+      "summary": "vLLM 为 Nemotron 3.5 Transcribe 增加 ReplaySSM 推测解码，并把模型重新纳入在线注册检查。该模式可与既有 MTP、DFlash2 路径配合，但联合推测解码时需使用 FlashInfer Mamba 后端并关闭前缀缓存；提交未公布识别准确率或速度变化。",
+      "key_points": [
+        "模型接口声明支持 ReplaySSM",
+        "保留 MTP 与 DFlash2 推测解码路径",
+        "联合使用时要求 FlashInfer Mamba 后端",
+        "联合使用时需关闭前缀缓存"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM Nemotron Transcribe 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改模型能力接口、支持列表和在线注册测试，并记录运行约束。"
+      ],
+      "published_at": "2026-12-06T06:07:11+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-elastic-eplb-nixl-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "vLLM 弹性专家并行复用 NIXL 代理",
+      "org": "vLLM",
+      "model": "vLLM Elastic EPLB",
+      "summary": "vLLM 调整弹性专家并行负载均衡，在重配置期间让同一工作进程复用既有 NIXL 代理与张量注册，而不是为每次通信器替换重新创建资源；新通信器激活后再释放被移除的对端状态。提交同时加入 AMD MI355 四卡伸缩测试，重点降低专家迁移重配置中的注册重复和资源生命周期风险。",
+      "key_points": [
+        "重配置时复用每个工作进程的 NIXL 代理",
+        "沿用已注册的专家权重与接收缓冲区",
+        "激活新通信器后清理移除的对端",
+        "新增 MI355 四卡弹性专家并行测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM 弹性 EPLB 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 EPLB 通信器生命周期、NIXL 状态复用及 AMD MI355 测试配置。"
+      ],
+      "published_at": "2026-12-06T05:44:16+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-npu-kv-offload-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "SGLang 在 NPU 上加入原生 LIM 与 CopySFA KV 卸载",
+      "org": "SGLang",
+      "model": "SGLang NPU KV Offload",
+      "summary": "SGLang 为昇腾 NPU 注意力后端加入原生 LIM 与 CopySFA 稀疏 KV 卸载，涵盖设备与主机内存池、预填充计划、驻留缓存和融合注意力路径。实现接入 PD 分离、DeepSeek MLA 与分页分配器，并补充内核和管理器测试，使长上下文服务可按稀疏访问迁移缓存；未披露统一吞吐收益。",
+      "key_points": [
+        "原生实现 LIM 与 CopySFA 缓存卸载",
+        "覆盖主机池、驻留池与分页分配",
+        "接入 PD 分离和 DeepSeek MLA",
+        "加入内核、配置和调度测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang NPU KV 卸载合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增 NPU 稀疏 KV 内核、内存管理、注意力接入和完整测试集合。"
+      ],
+      "published_at": "2026-12-06T05:11:50+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-speculative-sampling-barrier-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "SGLang 让排队的推测解码结果越过采样屏障流式返回",
+      "org": "SGLang",
+      "model": "SGLang Speculative Decoding",
+      "summary": "SGLang 重构调度器结果处理，使已经排队的推测解码结果可从采样屏障直接流式交付，而不必等待同批后续工作完成。改动把批结果处理和记账所有权拆分，覆盖语法约束、自定义 logits 处理器及验证路径测试，目标是缩短推测解码的结果交付等待；合并记录未给出首词元或词元间延迟数据。",
+      "key_points": [
+        "排队结果可从采样屏障直接流式交付",
+        "拆分批结果处理与解码记账所有权",
+        "覆盖语法约束和自定义 logits 处理器",
+        "未披露延迟基准数据"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 推测解码合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改调度器和批结果处理器，并新增推测解码记账及语法测试。"
+      ],
+      "published_at": "2026-12-06T04:47:31+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-disagg-suffix-scales-github-2026-12-06",
+      "event_type": "github",
+      "title": "SGLang 优化 PD 分离的块尺度与解码前缀缓存",
+      "org": "SGLang",
+      "model": "SGLang PD Disaggregation",
+      "summary": "SGLang 为预填充与解码分离加入仅传后缀的块尺度，并在解码侧提供只保存提示词的 Radix 缓存，减少推测解码续写状态对缓存复用的干扰。实现新增服务器参数、请求状态和前后端同步逻辑，同时覆盖前缀尺度、滑动窗口与恢复场景测试；实际节省的传输量和显存取决于请求形态。",
+      "key_points": [
+        "块尺度仅传输新增后缀",
+        "解码侧 Radix 缓存只保留提示词",
+        "兼容推测解码与滑动窗口状态",
+        "新增前缀尺度和恢复场景测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang PD 缓存合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 PD 前后端、缓存构建和请求状态，并加入多组单元测试。"
+      ],
+      "published_at": "2026-12-06T04:41:41+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-pd-async-kv-send-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "SGLang 让分片 KV 发送器异步获取预填充索引",
+      "org": "SGLang",
+      "model": "SGLang PD Disaggregation",
+      "summary": "SGLang 调整预填充与解码分离的数据通路，让分片 KV 发送器异步取得本轮预填充发送索引，避免主调度路径同步准备索引后才启动缓存传输。改动集中在预填充发送逻辑，意在让索引计算与其他处理重叠，减少分片 KV 传输的串行等待；合并记录未公布端到端吞吐或延迟结果。",
+      "key_points": [
+        "分片发送器异步取得预填充索引",
+        "索引准备可与其他处理重叠",
+        "改动集中在 PD 预填充发送路径",
+        "未披露端到端性能数据"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 异步 KV 发送合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交直接修改 PD 预填充发送器的索引获取与调度顺序。"
+      ],
+      "published_at": "2026-12-06T04:41:00+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-rdna3-w4a16-moe-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "vLLM 为 RDNA3 W4A16 MoE 增加 WMMA 预填充路径",
+      "org": "vLLM",
+      "model": "vLLM ROCm MoE",
+      "summary": "vLLM 为 AMD RDNA3 新增 W4A16 混合专家预填充 WMMA 内核，并将其接入融合 MoE 专家实现与自定义算子绑定。提交包含独立 CUDA 源、形状与数值测试以及构建配置，使四比特权重、十六比特激活的 MoE 在较长预填充批次走专用矩阵路径；原始资料未提供端到端性能数字。",
+      "key_points": [
+        "新增 RDNA3 W4A16 MoE WMMA 内核",
+        "接入融合专家与自定义算子",
+        "覆盖预填充形状和数值正确性测试",
+        "未披露端到端性能数字"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM RDNA3 MoE 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增 ROCm 内核、绑定、调度接入与量化 MoE 测试。"
+      ],
+      "published_at": "2026-12-06T04:09:11+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-nemotron35-rerank-open-source-2026-12-06",
+      "event_type": "open_source",
+      "title": "SGLang 支持 Nemotron 3.5 多模态重排序",
+      "org": "SGLang、NVIDIA",
+      "model": "Nemotron 3.5 Rerank",
+      "summary": "SGLang 原生接入 Nemotron 3.5 Rerank 的多模态重排序服务，新增模型配置覆盖、图像处理器、重排端点角色处理和部署配方。实现支持通过 OpenAI 兼容重排接口组合文本与图像输入，并加入端到端及单元测试；官方合并记录确认功能完整，但未披露在公开检索数据集上的准确率或服务性能。",
+      "key_points": [
+        "新增多模态重排序模型配置",
+        "接入图像处理与重排服务端点",
+        "提供部署配方与模型覆盖参数",
+        "加入端到端和单元测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "SGLang Nemotron Rerank 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增模型、处理器、接口、文档和端到端验证。"
+      ],
+      "published_at": "2026-12-06T02:30:33+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-lingbot-vla2-open-source-2026-12-06",
+      "event_type": "open_source",
+      "title": "SGLang Diffusion 支持 LingBot-VLA-2.0 动作策略",
+      "org": "SGLang、Robbyant",
+      "model": "LingBot-VLA-2.0",
+      "summary": "SGLang Diffusion 新增 LingBot-VLA-2.0 基础版与 RoboTwin 动作策略服务，以 Qwen3-VL 为骨干，用流匹配 MoE 动作专家从指令、相机帧和机器人状态预测五十步动作块。实现包含 Triton 内核、动作接口、单卡配方和参考测试，覆盖两种状态与相机映射。",
+      "key_points": [
+        "支持基础版与 RoboTwin 检查点",
+        "预测五十步连续机器人动作块",
+        "加入 Triton MoE 和归一化内核",
+        "提供实时动作接口与单卡配方"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang LingBot-VLA 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增模型核心、动作接口、专用内核、部署配方及参考验证测试。"
+      ],
+      "published_at": "2026-12-06T02:13:13+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "sglang-ulysses-fp8-qkv-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "SGLang 用 FP8 格式交换 Ulysses QKV",
+      "org": "SGLang",
+      "model": "SGLang Diffusion Ulysses",
+      "summary": "SGLang Diffusion 允许 Ulysses 序列并行直接以注意力后端格式交换 Q、K、V；当前 SM120 FP8 后端使用 E4M3，每头量化后传输字节约减半，再进入量化注意力。实现新增量化准备内核和环境开关，文档称与 BF16 交换结果位精确一致，但未公布端到端速度提升。",
+      "key_points": [
+        "Ulysses 直接交换后端原生操作数格式",
+        "SM120 路径使用 E4M3 并减少传输字节",
+        "新增每头缩放与量化准备内核",
+        "可切回 BF16 交换且结果位精确一致"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang Ulysses FP8 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交新增 FP8 QKV 准备、量化注意力入口、并行交换接入和配置文档。"
+      ],
+      "published_at": "2026-12-06T02:10:03+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "llamacpp-sve-q5k-gemv-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 为 Q5_K 量化增加 SVE GEMV 内核",
+      "org": "ggml-org",
+      "model": "llama.cpp Arm SVE",
+      "summary": "llama.cpp 为 Arm 新增二百五十六位 SVE Q5_K 八路重排权重与 Q8_K 激活的矩阵向量乘内核，利用整数点积和解交织减少转换。维护者在 Graviton3 报告单线程内核较 NEON 快约一点七至一点八倍，八 B 模型四至八线程生成快约一点五至一点六倍，误差保持在给定阈值内。",
+      "key_points": [
+        "新增二百五十六位 SVE Q5_K 矩阵向量乘",
+        "使用整数点积与解交织归并八列",
+        "Graviton3 单线程内核快约一点七至一点八倍",
+        "八 B 模型生成快约一点五至一点六倍"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "llama.cpp SVE Q5_K 合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交提供内核实现、Graviton3 基准和与通用实现的数值误差结果。"
+      ],
+      "published_at": "2026-12-06T01:02:45+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "llamacpp-vulkan-rdna-vision-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 优化 RDNA3 与 RDNA4 视觉编码器",
+      "org": "ggml-org",
+      "model": "llama.cpp Vulkan",
+      "summary": "llama.cpp 针对 AMD RDNA3 与 RDNA4 扩展 Vulkan 翻转式 FlashAttention 着色器，使其处理头宽可被八整除及不完整 KV 分块，并优化视觉解码形状的 FP16 矩阵乘。提交同步调整后端测试，覆盖多模态视觉前端常见形状；未公布整模型速度或显存变化。",
+      "key_points": [
+        "扩展 Vulkan 翻转式 FlashAttention 着色器",
+        "支持可被八整除的头宽与尾部 KV 分块",
+        "优化视觉解码形状的 FP16 矩阵乘",
+        "覆盖 RDNA3 与 RDNA4 后端测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "llama.cpp Vulkan 视觉合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 Vulkan FlashAttention、FP16 矩阵乘、设备类型及后端测试。"
+      ],
+      "published_at": "2026-12-06T01:00:21+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
+    {
+      "event_id": "vllm-nixl-tp-slicing-infra-hardware-2026-12-06",
+      "event_type": "infra_hardware",
+      "title": "vLLM 用张量规格驱动 NIXL 张量并行切片",
+      "org": "vLLM",
+      "model": "vLLM NIXL KV Connector",
+      "summary": "vLLM 重构 NIXL KV 连接器的张量并行切片，让缓存布局规格决定各并行秩传输的区间与映射，不再依赖固定注意力布局假设。改动同时覆盖推送、拉取、异构张量并行、Mamba 与 SSM 状态、Mooncake 和 MoriIO 辅助路径，并增加几何校验与兼容性文档，降低跨拓扑缓存交换出错概率。",
+      "key_points": [
+        "缓存布局规格驱动张量并行切片",
+        "覆盖推送、拉取与异构并行映射",
+        "纳入 Mamba 与 SSM 状态传输",
+        "增加几何校验和多连接器测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM NIXL 张量并行合并提交",
+          "type": "official_github_commit"
+        }
+      ],
+      "evidence": [
+        "维护者合并提交修改 NIXL 元数据与映射实现，并扩展 Mooncake、MoriIO、Mamba 等测试。"
+      ],
+      "published_at": "2026-12-06T00:51:40+08:00",
+      "collected_at": "2026-12-06T11:07:02+08:00"
+    },
     {
       "event_id": "sglang-deepseek-v41-ascend-mhc-infra-hardware-2026-12-05",
       "event_type": "infra_hardware",
@@ -478,6 +1038,38 @@
       ],
       "published_at": "2026-12-05T00:02:12+08:00",
       "collected_at": "2026-12-05T11:00:12+08:00"
+    },
+    {
+      "event_id": "vidraft-coldweight-benchmark-update-2026-12-05",
+      "event_type": "benchmark_update",
+      "title": "ColdWeight 以外置知识提升 Darwin-35B 事实问答",
+      "org": "VIDraft",
+      "model": "Darwin-35B-ColdWeight",
+      "summary": "VIDraft 发布 ColdWeight 实验与 Darwin-35B 模型权重，不改模型参数，而在回答时从外部知识库注入证据。作者报告 MultiLoKo 开发集精确匹配率由二十提升至五十六，HotpotQA 小样本由三十三点三升至七十四点七；评测规模有限，检索流水线未开源，不能视为裸模型能力。",
+      "key_points": [
+        "不改权重而在推理时注入外部证据",
+        "公开三十五 B 模型的 BF16 与 GGUF 权重",
+        "MultiLoKo 开发集精确匹配率由二十升至五十六",
+        "检索流水线专有且评测样本有限"
+      ],
+      "importance": 2,
+      "confidence": "medium",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "ColdWeight 作者技术文章",
+          "type": "official_author_blog"
+        },
+        {
+          "name": "Darwin-35B-ColdWeight 模型卡",
+          "type": "official_model_card"
+        }
+      ],
+      "evidence": [
+        "作者文章与模型卡给出实验条件、权重内容、公开数据集结果及限制说明。"
+      ],
+      "published_at": "2026-12-05",
+      "collected_at": "2026-12-06T11:07:02+08:00"
     },
     {
       "event_id": "vllm-rust-kv-events-agent-tooling-2026-12-04",
@@ -6728,392 +7320,6 @@
       ],
       "published_at": "2026-11-22T11:25:13+08:00",
       "collected_at": "2026-11-23T11:02:54+08:00"
-    },
-    {
-      "event_id": "sglang-minimax-h3-vae-overlap-infra-hardware-2026-11-22",
-      "event_type": "infra_hardware",
-      "title": "SGLang 优化 MiniMax-H3 视频 VAE 并并行解码音频",
-      "org": "SGLang",
-      "model": "MiniMax-H3",
-      "summary": "SGLang 针对 MI355X 的 gfx950 路径重写 MiniMax-H3 视频 VAE 热点，将归一化、缩放残差和旋转位置编码等步骤融合为 ROCm Triton 内核，并绕开会破坏结果的特定融合注意力路径。流水线还把音频解码安排到视频分块解码旁路并行执行，以隐藏串行等待；提交未公布端到端加速比例，收益依赖分块与并行配置。",
-      "key_points": [
-        "为gfx950融合多项视频VAE归一化与位置编码操作",
-        "音频解码与视频分块解码重叠执行",
-        "保留数值一致性与多并行模式测试"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "SGLang GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "SGLang 官方连续提交新增 ROCm 专用 VAE 内核、音视频重叠调度、并行计划以及正确性和顺序测试。"
-      ],
-      "published_at": "2026-11-22T08:47:03+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "sglang-speculative-row-penalties-github-2026-11-22",
-      "event_type": "github",
-      "title": "SGLang 在投机验证阶段精确应用逐行采样惩罚",
-      "org": "SGLang",
-      "model": "SGLang Speculative Decoding",
-      "summary": "SGLang 为投机解码验证新增逐行频率、存在与重复惩罚计算，把历史计数、候选树路径和屏蔽令牌共同纳入每一行 logits 的修正。CUDA 内核使用对齐向量读写，并让无需遍历树的加载先行以覆盖路径计算延迟，适配 EAGLE、dFlash、dSpark 与分片验证等流程。该变化优先保证采样语义一致，官方没有披露吞吐增幅。",
-      "key_points": [
-        "按验证树每一行精确计算采样惩罚",
-        "CUDA内核使用向量化加载并覆盖树遍历延迟",
-        "覆盖EAGLE、dFlash、dSpark和分片验证"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "SGLang GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "SGLang 官方提交新增惩罚计数与验证 CUDA 内核，接入多种投机工作器，并补充采样惩罚测试套件。"
-      ],
-      "published_at": "2026-11-22T06:28:20+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "sglang-deepseek-v41-mega-mhc-gfx950-github-2026-11-22",
-      "event_type": "infra_hardware",
-      "title": "SGLang 在 MI355X 上用 AITER 执行 DeepSeek V4.1 Mega-mHC 预填充",
-      "org": "SGLang",
-      "model": "DeepSeek V4.1 Mega-mHC",
-      "summary": "SGLang 为 DeepSeek V4.1 在 AMD gfx950 上新增 AITER 的 Mega-mHC 单遍预填充路径，用脑浮点十六位输出连接后续既有激活量化，并在预填充阶段绕开原融合边界；解码和验证仍保持原实现。该分派仅覆盖指定隐藏维度与倍增配置，且不支持上下文并行预填充，提供了 MI355X 对该架构的原生算子入口但未公布性能数字。",
-      "key_points": [
-        "gfx950预填充分派到AITER Mega-mHC算子",
-        "解码与验证继续使用原融合边界",
-        "当前不支持上下文并行预填充"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "SGLang GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "SGLang 官方提交新增 AMD 平台分派、AITER 调用、边界条件判断、部署文档与单元测试。"
-      ],
-      "published_at": "2026-11-22T06:25:52+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "sglang-marlin-mxfp8-moe-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "SGLang Marlin 内核支持 MXFP8 混合专家权重",
-      "org": "SGLang",
-      "model": "Marlin MXFP8 MoE",
-      "summary": "SGLang 扩展 Marlin 混合专家内核，使其可执行采用 E4M3 权重和每组三十二元素 E8M0 缩放的 MXFP8 专家。实现为不同矩阵形状增加专用模板实例，保留浮点八位指数偏置所需的反量化运算，并把格式识别接入 MoE 运行器与量化层。当前激活限定为脑浮点十六位，提交主要扩大可部署格式范围，未报告统一速度数据。",
-      "key_points": [
-        "支持E4M3权重与E8M0组缩放的MXFP8专家",
-        "为多种矩阵形状增加Marlin模板实例",
-        "当前仅支持BF16激活"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "SGLang GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "SGLang 官方提交修改 Marlin MoE 模板、运行器和量化工具，并新增 MXFP8 正确性测试。"
-      ],
-      "published_at": "2026-11-21T23:54:28+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "llamacpp-scale-tensors-lora-correctness-github-2026-11-21",
-      "event_type": "github",
-      "title": "llama.cpp 自动应用缩放张量并修正 LoRA 计算顺序",
-      "org": "llama.cpp",
-      "model": "llama.cpp Model Loader",
-      "summary": "llama.cpp 将伴随低精度权重的点缩放张量从各模型手工接线改为加载器自动识别，并修正缩放与 LoRA 残差相加的运算顺序：基础权重乘法先应用对应缩放，LoRA 增量仍在原始基底上计算。改动覆盖多种稠密与混合专家架构，减少新增模型漏接缩放参数的风险；它属于数值正确性修复，官方未声称性能提升。",
-      "key_points": [
-        "加载器自动识别并应用配套缩放张量",
-        "基础权重缩放与LoRA增量保持正确基底",
-        "覆盖多种稠密和混合专家模型"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "llama.cpp 官方提交修改模型加载、图构建和大量架构实现，明确调整缩放张量与 LoRA 的计算顺序。"
-      ],
-      "published_at": "2026-11-21T23:30:01+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "sglang-paged-experts-precopy-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "SGLang 分页专家在计算旁路预拷贝下一层预测权重",
-      "org": "SGLang",
-      "model": "Paged Experts",
-      "summary": "SGLang 为 Paged Experts 加入下一层预测专家的异步预拷贝，在当前层计算时以受限线程块从主存搬运候选权重，并将驻留管理、磁盘回退与 CUDA Graph 捕获衔接起来。网格规模按设备多处理器数量限制，避免旁路复制抢占过多算力；官方在 RTX 5070 Ti 上测得三十二块配置仅占少量带宽，但未给出完整模型端到端收益。",
-      "key_points": [
-        "当前层计算时预拷贝下一层预测专家",
-        "复制网格按GPU多处理器数量限流",
-        "支持CUDA Graph并与磁盘层级协同"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "SGLang GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "SGLang 官方提交新增预拷贝内核、执行器与驻留逻辑，并提供设备占用测量注释、文档和测试。"
-      ],
-      "published_at": "2026-11-21T22:55:10+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "llamacpp-hibiki-full-duplex-github-2026-11-21",
-      "event_type": "open_source",
-      "title": "llama.cpp 支持 Hibiki 实时全双工语音翻译",
-      "org": "llama.cpp",
-      "model": "Kyutai Hibiki",
-      "summary": "llama.cpp 为 Kyutai Hibiki 增加 Moshi 架构、模型转换器和多模态生成图，把文本、输入音频码与生成音频码作为并行流，并通过 Mimi 编解码器和 Depformer 逐帧产生语音。服务器实时端点每八十毫秒接收法语音频并输出英语语音，支持一十亿与二十亿参数检查点；目前仅覆盖 Hibiki 布局，其他 Moshi 检查点尚未开放。",
-      "key_points": [
-        "把文本与双向音频码建模为并行流",
-        "实时端点每80毫秒处理一帧",
-        "支持Hibiki 1B与2B检查点转换和推理"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "llama.cpp GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "llama.cpp 官方提交新增 Moshi 架构、GGUF 转换、Mimi 与 Depformer 生成链路、实时服务文档和融合测试。"
-      ],
-      "published_at": "2026-11-21T21:25:19+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "llamacpp-sycl-gdn-column-kernel-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "llama.cpp 为 SYCL 重写列分块 Gated Delta Net 内核",
-      "org": "llama.cpp",
-      "model": "SYCL Gated Delta Net",
-      "summary": "llama.cpp 将 SYCL 的 Gated Delta Net 状态更新改为列分块内核，让每个子组同时处理多列，并预取下一令牌的查询与键以隐藏访存延迟。实现会按值维度和头数选择每组列数及工作组数量，在 Arc Pro B70 的特定配置中两组工作线程比四组快约百分之十三。该优化主要改善 Intel GPU 上的递归层执行，尚未提供整模吞吐数据。",
-      "key_points": [
-        "每个SYCL子组同时处理多列状态",
-        "预取下一令牌的查询与键",
-        "Arc Pro B70特定配置下线程组方案快约13%"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "llama.cpp 官方提交重写 SYCL GDN 内核与调度策略，并在代码注释和性能测试中记录设备级测量。"
-      ],
-      "published_at": "2026-11-21T20:38:00+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "llamacpp-sycl-add-rmsnorm-mul-fusion-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "llama.cpp 在 SYCL 融合残差加法、RMSNorm 与乘法",
-      "org": "llama.cpp",
-      "model": "llama.cpp SYCL",
-      "summary": "llama.cpp 的 SYCL 后端新增残差加法、均方根归一化与逐元素乘法三算子融合，并对独立 RMSNorm 路径进行向量化。图匹配会确认形状、广播和后续残差读取条件，只在语义可保持时用单个内核替代多次读写，从而减少中间张量和启动开销。提交包含融合正确性与基线测试，但未披露跨模型的统一延迟或吞吐提升。",
-      "key_points": [
-        "融合ADD、RMSNorm与MUL三类操作",
-        "RMSNorm路径加入向量化实现",
-        "仅在图形状和广播条件满足时启用"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "llama.cpp 官方提交新增 SYCL 图融合判定、融合内核、向量化归一化和后端算子测试。"
-      ],
-      "published_at": "2026-11-21T20:20:22+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "vllm-gdn-16bit-mtp-kernel-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "vLLM 为十六位递归状态加入融合 GDN 多令牌预测解码内核",
-      "org": "vLLM",
-      "model": "GDN MTP Decode",
-      "summary": "vLLM 为半精度与脑浮点十六位递归状态新增专用融合 GDN 多令牌预测解码内核，以单个线程块处理请求与值头，使用一百二十八位寄存器直读状态、共享内存重排及成对浮点运算。实现保持原未拆分路径的逐位一致语义，并减少状态拆分与中间访问开销；提交未给出统一吞吐数字，实际收益取决于架构和批量。",
-      "key_points": [
-        "为FP16与BF16递归状态新增专用CUDA内核",
-        "每个请求和值头由单个256线程块处理",
-        "与原未拆分路径保持逐位一致语义"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "vLLM GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "vLLM 官方提交新增融合内核、主机分派、构建配置和正确性测试，并在代码注释中说明状态布局与归约顺序。"
-      ],
-      "published_at": "2026-11-21T16:55:33+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "vllm-qwen3-audio-encoder-cudagraph-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "vLLM 为 Qwen3 Omni 与 ASR 音频编码器启用 CUDA Graph",
-      "org": "vLLM",
-      "model": "Qwen3-Omni / Qwen3-ASR",
-      "summary": "vLLM 将 Qwen3-Omni 与 Qwen3-ASR 的音频塔改造成固定形状、可捕获的编码器路径，并按令牌预算选择可回放的多模态输入，使音频编码阶段能够进入 CUDA Graph。实现复用急切执行的计算逻辑，补充输出一致性和批次选择测试，目标是降低重复启动开销；目前官方仅验证部分注意力后端与 Blackwell，未披露通用加速比例。",
-      "key_points": [
-        "音频塔改为固定形状的CUDA Graph可捕获路径",
-        "支持按令牌预算选择回放输入",
-        "当前验证FlashAttention与FlashInfer后端"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "vLLM 官方提交修改两类模型音频编码器，新增 CUDA Graph 选择逻辑、设计文档和输出一致性测试。"
-      ],
-      "published_at": "2026-11-21T13:33:40+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "vllm-diffusiongemma-mixed-attention-github-2026-11-21",
-      "event_type": "infra_hardware",
-      "title": "vLLM 用 FlashInfer TRTLLM-Gen 执行 DiffusionGemma 混合注意力",
-      "org": "vLLM",
-      "model": "DiffusionGemma",
-      "summary": "vLLM 为 DiffusionGemma 接入 FlashInfer 的 TRTLLM-Gen 上下文注意力，使同一批请求可按窗口元数据混合因果与双向注意力，并为完整 CUDA Graph 回放准备固定地址边界缓冲区。在纯文本的 SM100 与 SM103 GPU 上该路径成为默认选择；量化 KV、量化注意力输出及解码上下文并行暂不支持，官方也未给出整体统一性能增幅。",
-      "key_points": [
-        "同批请求支持因果与双向混合注意力",
-        "为完整CUDA Graph回放固定窗口元数据地址",
-        "纯文本SM100与SM103默认选择TRTLLM-Gen路径"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "vLLM 官方提交新增混合注意力测试、FlashInfer 元数据缓冲与后端选择逻辑，并列明当前不支持的量化和并行组合。"
-      ],
-      "published_at": "2026-11-21T12:00:37+08:00",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "thinking-machines-inkling-2-mini-model-release-2026-11-20",
-      "event_type": "model_release",
-      "title": "Thinking Machines Lab 发布 Inkling 2 Mini 多模态循环 MoE 模型",
-      "org": "Thinking Machines Lab",
-      "model": "Inkling 2 Mini",
-      "summary": "Inkling 2 Mini 采用约二百六十亿物理参数、每个令牌激活约三十亿参数的多模态混合专家架构，并让中间十二层重复执行三次，以共享权重交换学习到的消息。模型支持百万级上下文及多种低精度格式，官方同时提供可变循环版本和主流推理框架支持，便于研究按算力调节推理深度；性能数字需结合官方基准口径理解。",
-      "key_points": [
-        "约260亿物理参数，每个令牌激活约30亿参数",
-        "中间12层循环三次，形成48次逻辑层访问",
-        "支持100万上下文及可变循环研究版本"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "type": "official_blog"
-        },
-        {
-          "name": "vLLM GitHub",
-          "type": "official_github"
-        },
-        {
-          "name": "Transformers GitHub",
-          "type": "official_github"
-        }
-      ],
-      "evidence": [
-        "Hugging Face 官方文章披露模型规模、循环层结构、专家路由、量化格式和框架支持；vLLM 与 Transformers 官方提交加入原生实现。"
-      ],
-      "published_at": "2026-11-20T00:00:00Z",
-      "collected_at": "2026-11-22T11:00:15+08:00"
-    },
-    {
-      "event_id": "huggingface-harness-adapters-qwen38-agent-tooling-2026-11-20",
-      "event_type": "agent_tooling",
-      "title": "Hugging Face 将 Harness Adapters 扩展到二百七十亿级编码代理强化学习",
-      "org": "Hugging Face",
-      "model": "Qwen3.8-27B Harness Adapters",
-      "summary": "Hugging Face 在 Qwen3.8-27B 上分别为 Pi、Hermes Agent 和 OpenCode 训练 LoRA，通过代理框架内的强化学习同时优化任务正确率与工具调用效率，并把三个近乎正交的更新按秩拼接为统一适配器。官方评测显示专用适配器在两类编码基准均超过基座，工具调用减少过半；合并版本便于多框架部署，但跨域收益仍不明确。",
-      "key_points": [
-        "使用AsyncGRPOTrainer在代理框架内训练三个LoRA",
-        "将三个适配器按秩拼接并以二分之一权重合并",
-        "专用适配器在两类编码基准同时提高准确率和效率"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "Hugging Face Blog",
-          "type": "official_blog"
-        }
-      ],
-      "evidence": [
-        "Hugging Face 官方技术文章披露训练数据、奖励、基础设施、合并方法及成对评测结果，并明确跨域测试限制。"
-      ],
-      "published_at": "2026-11-20T00:00:00Z",
-      "collected_at": "2026-11-22T11:00:15+08:00"
     }
   ]
 }
