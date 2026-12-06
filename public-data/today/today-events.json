@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-06T09:41:50Z",
-  "windowStart": "2026-12-05T09:41:50Z",
+  "generatedAt": "2026-12-06T18:14:45Z",
+  "windowStart": "2026-12-05T18:14:45Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -52,49 +52,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
           "observedAt": "2026-12-06T09:41:50Z",
-          "contentHash": "c5ac8745475c99c8b3f820db97a0a8d702986c36da91f3c48e9e2c4ae9b49486",
+          "contentHash": "41c03ead620fafc0b32b0e20c1bb121290aaf59fe2ef2be6ccfd2c444c8f94b3",
           "sourceType": "official_benchmark"
         }
       ]
@@ -143,7 +143,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -182,7 +182,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -221,7 +221,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -260,7 +260,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -299,7 +299,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -338,7 +338,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -377,7 +377,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -416,7 +416,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -455,7 +455,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -494,7 +494,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     },
     {
@@ -530,13 +530,13 @@
       "modelIdentity": "aa_briefcase_v1_1:GLM-5.4 (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "5104bc1fbf1da7e521219bc479bacf8d5394d21e818debb0472227f6b7285747"
+        "contentHash": "c87980bca5cee939f75181a89676b181e3bce1c116954b22060505c84530c9db"
       }
     }
   ],
   "eventCount": 11,
   "provenance": {
-    "workflowRunId": "47634470398",
+    "workflowRunId": "47684014916",
     "mainCommit": "6d1e61a95def9c3dc1fa297c0df3c330494e7bf0"
   }
 }
