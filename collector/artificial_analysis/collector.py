@@ -8,6 +8,7 @@ import re
 import urllib.error
 import urllib.request
 from typing import Any
+from urllib.parse import parse_qs, urlsplit
 
 from collector.base import BenchmarkCollector
 from collector.models import FetchContext, FetchResult, ModelScore, SourceRef
@@ -17,6 +18,15 @@ _SCRIPT_RE = re.compile(
     r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
     re.IGNORECASE | re.DOTALL,
 )
+
+
+# These evaluation pages expose the board's primary metric as initialModels[].score.
+# Do not apply this fallback to the Intelligence Index or a generic models catalog.
+_GENERIC_BOARD_SCORE_FIELDS = frozenset({
+    "hle", "gpqa", "scicode", "lcr", "critpt", "gdpval", "ifbench", "mmmuPro",
+    "mlcrOverall", "briefcaseElo", "automationBenchPartialScore", "frontierCode20",
+    "omniscience", "gdpPdfAllPass", "hleDiamond", "critptAgenticHard",
+})
 
 
 class ArtificialAnalysisCollector(BenchmarkCollector):
@@ -42,13 +52,26 @@ class ArtificialAnalysisCollector(BenchmarkCollector):
             raw = _read_url(self.source["endpoint"], context)
             heading, total_models = _page_metadata(raw)
             dynamic_index = self.source.get("release_tracking") == "official_index_heading"
-            release = index_release_from_heading(heading) if dynamic_index else self.source.get("release_id")
+            release = (
+                index_release_from_heading(heading)
+                if dynamic_index
+                else self.source.get("release_id")
+            )
             expected_heading = self.source.get("expected_page_heading")
             if expected_heading and heading != expected_heading:
                 raise ValueError(
                     f"AA page version changed: expected {expected_heading!r}, got {heading!r}"
                 )
-            page_models = _extract_page_models(raw, str(self.source.get("evaluation_field") or ""))
+            endpoint = urlsplit(self.source["endpoint"])
+            board_slug = endpoint.path.rstrip("/").rsplit("/", 1)[-1]
+            subset = parse_qs(endpoint.query).get("critpt-subset")
+            if board_slug == "critpt-v2" and subset == ["hard"]:
+                board_slug = "critpt-v2-hard"
+            page_models = _extract_page_models(
+                raw,
+                str(self.source.get("evaluation_field") or ""),
+                board_slug=board_slug,
+            )
             if dynamic_index:
                 validate_index_rows(page_models, total_models)
             documents = [] if page_models else _extract_jsonld_datasets(raw)
@@ -369,7 +392,9 @@ def _read_url(url: str, context: FetchContext) -> bytes:
         return response.read()
 
 
-def _extract_page_models(raw: bytes, evaluation_field: str) -> list[dict[str, Any]]:
+def _extract_page_models(
+    raw: bytes, evaluation_field: str, *, board_slug: str = ""
+) -> list[dict[str, Any]]:
     """Read the leaderboard embedded in the current Next.js page payload.
 
     Dataset JSON-LD on these pages no longer carries rows. Each evaluation page
@@ -392,40 +417,58 @@ def _extract_page_models(raw: bytes, evaluation_field: str) -> list[dict[str, An
     # ``initialModels`` is the board shown on an evaluation page. The Intelligence
     # Index page has no such array; its scored catalog is the ``models`` array.
     # A later, larger ``models`` array on that page is only names and releases.
-    for name in ("initialModels", "models"):
-        for rows in _json_arrays_named(blob, name):
-            if not rows or not isinstance(rows[0], dict):
+    initial = _json_arrays_named(blob, "initialModels")
+    if len(initial) > 1:
+        # Some pages hydrate multiple variants (e.g. CritPt v2 full and hard).
+        # Never choose the first array when it may refer to a different benchmark.
+        initial = _json_arrays_named(blob, "initialModels", board_slug=board_slug)
+        if len(initial) != 1:
+            initial = []
+    for candidates, allow_generic in (
+        (initial, field in _GENERIC_BOARD_SCORE_FIELDS),
+        (_json_arrays_named(blob, "models"), False),
+    ):
+        for rows in candidates:
+            if not rows or not all(isinstance(row, dict) for row in rows):
                 continue
-            if field and any(_page_model_score(row, field) is not None for row in rows):
-                return [
-                    {
-                        "name": row.get("name"),
-                        "slug": row.get("slug"),
-                        field: _page_model_score(row, field),
-                        "creator": {"name": row["creator"].get("name")}
-                        if isinstance(row.get("creator"), dict)
-                        else None,
-                        "modelCreatorName": row.get("modelCreatorName"),
-                    }
-                    for row in rows
-                    if isinstance(row, dict) and row.get("name")
-                ]
+            if not field:
+                continue
+            # Pick one column for the whole board; never mix metrics row by row.
+            score_key = field
+            if not any(_page_model_score(row, score_key) is not None for row in rows):
+                if not allow_generic:
+                    continue
+                score_key = "score"
+                if not any(_page_model_score(row, score_key) is not None for row in rows):
+                    continue
+            return [
+                {
+                    "name": row.get("name"),
+                    "slug": row.get("slug"),
+                    field: _page_model_score(row, score_key),
+                    "creator": {"name": row["creator"].get("name")}
+                    if isinstance(row.get("creator"), dict)
+                    else None,
+                    "modelCreatorName": row.get("modelCreatorName"),
+                }
+                for row in rows
+                if row.get("name")
+            ]
     return []
 
 
-def _json_arrays_named(blob: str, name: str) -> list[list[Any]]:
+def _json_arrays_named(
+    blob: str, name: str, *, board_slug: str | None = None
+) -> list[list[Any]]:
     found: list[list[Any]] = []
-    key = f'"{name}":'
-    start = 0
-    while True:
-        index = blob.find(key, start)
-        if index < 0:
-            return found
-        position = index + len(key)
-        while position < len(blob) and blob[position].isspace():
-            position += 1
+    key = re.escape(json.dumps(name)) + r"\s*:\s*"
+    if board_slug is not None:
+        if not board_slug:
+            return []
+        key = r'"slug"\s*:\s*' + re.escape(json.dumps(board_slug)) + r"\s*,\s*" + key
+    for match in re.finditer(key, blob):
+        position = match.end()
         if position >= len(blob) or blob[position] != "[":
-            start = index + len(key)
             continue
         depth = 0
         in_string = False
@@ -456,7 +499,6 @@ def _json_arrays_named(blob: str, name: str) -> list[list[Any]]:
                 value = None
             if isinstance(value, list):
                 found.append(value)
-        start = index + len(key)
     return found
 
 
@@ -510,7 +552,9 @@ def _page_model_field(evaluation_field: str) -> str | None:
 
 def _page_model_score(record: dict[str, Any], field: str) -> Any:
     value = record.get(field)
-    return value if isinstance(value, (int, float)) and not isinstance(value, bool) else None
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return value if math.isfinite(value) else None
 
 
 def _extract_jsonld_datasets(raw: bytes) -> list[dict[str, Any]]:
