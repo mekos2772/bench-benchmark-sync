@@ -82,15 +82,17 @@ def test_current_index_version_collects_scores(monkeypatch, version):
 ])
 def test_dynamic_index_rejects_unknown_heading_or_score_field(monkeypatch, heading, field):
     from pathlib import Path
+
     from collector.registry import CollectorRegistry
 
-    collector = CollectorRegistry(Path(__file__).resolve().parents[1] / "config/sources.yaml").create(
-        "artificial_analysis_intelligence_index"
-    )
+    source = Path(__file__).resolve().parents[1] / "config/sources.yaml"
+    collector = CollectorRegistry(source).create("artificial_analysis_intelligence_index")
     frame = '1:["$","div",null,{"initialModels":' + json.dumps([{"name": "Unit", field: 62}]) + '}]'
     raw = (f"<h1>{heading}</h1><script>self.__next_f.push("
            + json.dumps([1, frame]) + ")</script>").encode()
-    monkeypatch.setattr("collector.artificial_analysis.collector._read_url", lambda url, context: raw)
+    monkeypatch.setattr(
+        "collector.artificial_analysis.collector._read_url", lambda url, context: raw
+    )
     result = collector.fetch()
     assert result.status == "failed"
     assert result.payload is None
@@ -482,3 +484,49 @@ def test_jsonld_name_match_tolerates_version_v_prefix():
         raise AssertionError("expected ValueError for unrelated dataset name")
     except ValueError as exc:
         assert "no data[]" in str(exc)
+
+
+@pytest.mark.parametrize(
+    ("boards", "expected"),
+    [
+        ([{"initialModels": [{"name": "Model", "score": 0.765}]}], 0.765),
+        ([
+            {"slug": "critpt-v2", "initialModels": [{"name": "Model", "score": 0.86}]},
+            {"slug": "critpt-v2-hard", "initialModels": [{"name": "Model", "score": 0.765}]},
+        ], 0.765),
+        ([
+            {"slug": "critpt-v2", "initialModels": [{"name": "Model", "score": 0.86}]},
+            {"slug": "unrelated", "initialModels": [{"name": "Model", "score": 0.10}]},
+        ], None),
+        ([{"models": [{"name": "Other catalog", "score": 0.10}]}], None),
+        (
+            [{"initialModels": [{"name": "Model", "score": 0.86, "critptAgenticHard": 0.765}]}],
+            0.765,
+        ),
+    ],
+)
+def test_primary_board_score_does_not_mix_variants(monkeypatch, boards, expected):
+    from pathlib import Path
+
+    from collector.registry import CollectorRegistry
+
+    c = CollectorRegistry(Path(__file__).resolve().parents[1] / "config/sources.yaml").create(
+        "critpt_v2_hard"
+    )
+    payload = json.dumps([1, json.dumps(boards, separators=(",", ":"))])
+    raw = (
+        '<h1>CritPt v2 Benchmark</h1><div>1 of 2 models</div>'
+        '<script type="application/ld+json">{"@type":"Dataset"}</script>'
+        f'<script>self.__next_f.push({payload})</script>'
+    ).encode()
+    monkeypatch.setattr("collector.artificial_analysis.collector._read_url", lambda *_: raw)
+    result = c.fetch()
+    if expected is None:
+        with pytest.raises(ValueError, match=r"has no data\[\]"):
+            c.parse(result.payload)
+    else:
+        [row] = c.normalize(c.parse(result.payload))
+        assert row.score == expected
+        assert row.extra["coverage"] == {
+            "collectedModels": 1, "totalModels": 2, "isComplete": False,
+        }
