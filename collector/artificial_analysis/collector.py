@@ -26,6 +26,7 @@ _GENERIC_BOARD_SCORE_FIELDS = frozenset({
     "hle", "gpqa", "scicode", "lcr", "critpt", "gdpval", "ifbench", "mmmuPro",
     "mlcrOverall", "briefcaseElo", "automationBenchPartialScore", "frontierCode20",
     "omniscience", "gdpPdfAllPass", "hleDiamond", "critptAgenticHard",
+    "terminalBenchScience", "terminalbenchHard", "terminalBench21", "terminalBench40",
 })
 
 
