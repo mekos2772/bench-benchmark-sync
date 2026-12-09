@@ -1,8 +1,641 @@
 {
   "schemaVersion": 1,
-  "latestArchiveDate": "2026-12-08",
-  "eventCount": 276,
+  "latestArchiveDate": "2026-12-09",
+  "eventCount": 282,
   "events": [
+    {
+      "event_id": "sglang-hicache-page-unified-github-2026-12-09",
+      "event_type": "github",
+      "title": "SGLang HiCache 为 DeepSeek V4 系列启用统一分页",
+      "org": "SGLang",
+      "model": "HiCache page_unified",
+      "summary": "SGLang 扩展 HiCache 的 page_unified 模式，使 DeepSeek V4 与 V4.1 的常规 KV 池和 DSA 池可按统一分页参与主机缓存与远端传输。实现同步调整缓存控制器、Mooncake 连接和内存池测试，减少不同缓存布局的专用分支，便于大模型分层 KV 管理。",
+      "key_points": [
+        "统一处理常规 KV 池与 DSA 池分页",
+        "接入 HiCache 主机缓存和远端传输",
+        "更新缓存控制器、Mooncake 与测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改统一分页主机池、DSA 缓存、Mooncake 连接器和缓存控制测试"
+      ],
+      "published_at": "2026-12-09T11:01:23+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "llamacpp-openvino-npu-gdn-open-source-2026-12-09",
+      "event_type": "open_source",
+      "title": "llama.cpp 扩展 OpenVINO 的 NPU 与 GDN 支持",
+      "org": "llama.cpp",
+      "model": "OpenVINO backend",
+      "summary": "llama.cpp 合入 OpenVINO 后端升级，新增 NPU 嵌入与重排模型、GPU GDN、Qwen3.5 MTP 和 Whisper 支持，并修正 Gemma 3 残差精度、共享 KV 布局及 Windows 内存溢出路径。改动兼顾模型覆盖和正确性，扩展异构 Intel 设备部署范围。",
+      "key_points": [
+        "NPU 支持嵌入与重排模型",
+        "GPU 后端加入 GDN 与 Qwen3.5 MTP",
+        "加入 Whisper 并修正 Gemma 3 残差精度",
+        "修复共享 KV 布局和 Windows 内存溢出路径"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "llama.cpp 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者主分支提交列出 OpenVINO NPU、GPU GDN、Qwen3.5 MTP、Whisper 与多项正确性改动"
+      ],
+      "published_at": "2026-12-09T10:32:28+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-beam-mixed-width-graphs-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang CUDA 图支持混合宽度 Beam 解码",
+      "org": "SGLang",
+      "model": "Beam decoding graph replay",
+      "summary": "SGLang 的 Beam 解码 CUDA 图重放现可在同一批次容纳任意 Beam 宽度组合，不再要求图内请求使用一致宽度。实现调整变宽注意力内核、图运行器与调度元数据，并新增多组合测试；这可提升动态 Beam 工作负载的图复用率，降低重新捕获与退化执行概率。",
+      "key_points": [
+        "同批次支持任意 Beam 宽度组合",
+        "调整变宽注意力内核与 CUDA 图运行器",
+        "新增混合宽度图重放测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "主分支提交修改 Beam 注意力内核、CUDA 图运行器与多宽度测试，确认图重放支持扩展"
+      ],
+      "published_at": "2026-12-09T10:15:18+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-nemotron-decision-model-release-2026-12-09",
+      "event_type": "model_release",
+      "title": "vLLM 增加 Nemotron 决策模型双向读取支持",
+      "org": "vLLM",
+      "model": "NemotronForDecision",
+      "summary": "vLLM 新增 NemotronForDecision 模型实现，使服务端能够处理双向决策读取，并把结构化决策结果贯通到协议、请求解析和生成流程。提交同时加入模型注册、配置与端到端测试，面向需要在上下文中读取并返回离散决策的工作负载提供正式推理支持。",
+      "key_points": [
+        "新增 NemotronForDecision 模型类与注册",
+        "服务协议支持结构化决策字段",
+        "覆盖请求解析、模型加载和生成测试"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "项目维护者提交同时修改模型实现、结构化决策协议及测试，证明该能力已进入主分支"
+      ],
+      "published_at": "2026-12-09T10:00:06+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-unified-memory-dflash-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 统一内存分离式推理接入 DFLASH 草稿池",
+      "org": "SGLang",
+      "model": "Unified-memory PD with DFLASH",
+      "summary": "SGLang 在统一内存的预填充—解码分离部署中加入 DFLASH 草稿缓存，将目标模型窗口的子池用于草稿 KV 布局，并由统一配置器协调容量与地址。该改动使推测解码可复用分离式推理的共享内存规划，降低重复分配风险；提交未披露端到端性能数据。",
+      "key_points": [
+        "DFLASH 草稿缓存进入统一内存规划",
+        "在目标模型窗口内分配草稿子池",
+        "统一配置器协调 KV 容量与地址",
+        "未披露端到端性能数字"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "官方提交修改 KV 缓存配置器与融合草稿窗口的子池放置逻辑"
+      ],
+      "published_at": "2026-12-09T09:37:14+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-cpu-penalties-fastpath-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "vLLM 为 CPU 频率与存在惩罚增加快速路径",
+      "org": "vLLM",
+      "model": "CPU logits processor",
+      "summary": "vLLM 为仅启用频率惩罚或存在惩罚的 CPU logits 处理增加专用快速路径，避免进入包含重复惩罚等额外分支的通用流程。实现同步补充组合参数测试，用于验证数值行为不变；这项改动降低了纯 CPU 采样阶段的无关计算，适合高并发解码服务。",
+      "key_points": [
+        "识别仅频率或存在惩罚的参数组合",
+        "绕过通用惩罚处理中的无关分支",
+        "新增数值一致性与组合参数测试"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 1,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 CPU logits 处理器并新增针对频率与存在惩罚组合的测试"
+      ],
+      "published_at": "2026-12-09T09:29:04+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-kimik3-kda-dwdp-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 为 Kimi-K3 切分 MLA 与 MoE 门控",
+      "org": "SGLang",
+      "model": "Kimi-K3 KDA-DWDP",
+      "summary": "SGLang 为 Kimi-K3 的 KDA-DWDP 并行布局加入更细粒度切分，覆盖 MLA 潜变量投影、注意力相关张量与 MoE 门控，并更新并行管理器和模型实现。该方案让不同设备维度分别承担密集注意力与稀疏专家计算，为超大 MoE 模型扩展提供新的通信和负载组织方式。",
+      "key_points": [
+        "切分 MLA 潜变量投影与注意力张量",
+        "MoE 门控纳入 KDA-DWDP 并行",
+        "更新并行管理器和 Kimi-K3 模型实现"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交同步修改 KDA-DWDP 管理器和 Kimi-K3 模型中的 MLA、投影与 MoE 门控代码"
+      ],
+      "published_at": "2026-12-09T09:23:51+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "llamacpp-hexagon-inkling2-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 优化 Hexagon 上的 Inkling 2 Mini",
+      "org": "llama.cpp",
+      "model": "Inkling 2 Mini",
+      "summary": "llama.cpp 为 Hexagon 后端加入一组 Inkling 2 Mini 专项优化，包括带索引偏置的融合注意力、小 K 维 HVX 路径、HMX 填充、分块状态空间卷积和快速半精度 sigmoid。提交覆盖多个算子与调度分支，目标是在移动端 DSP 上减少通用回退和中间张量开销。",
+      "key_points": [
+        "加入索引偏置融合注意力",
+        "小 K 维使用 HVX 专用路径",
+        "增加 HMX 填充与分块 SSM 卷积",
+        "提供快速半精度 sigmoid"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "llama.cpp 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交逐项说明 Hexagon 上针对 Inkling 2 Mini 的融合注意力、HVX、HMX、SSM 与激活优化"
+      ],
+      "published_at": "2026-12-09T09:12:22+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-nccl-m2n-partitioned-trainers-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "vLLM 为 NCCL M2N 增加分区训练器源组",
+      "org": "vLLM",
+      "model": "NCCL M2N weight transfer",
+      "summary": "vLLM 的 NCCL M2N 权重传输新增分区训练器源组，可把多个训练器划分到独立通信组，并按来源管理推理侧的权重接收。实现更新传输引擎、配置与强化学习示例，同时补充部署文档，为多训练作业向推理集群同步参数提供更清晰的拓扑控制。",
+      "key_points": [
+        "支持多个分区训练器源组",
+        "权重传输引擎按来源建立通信",
+        "更新强化学习示例与部署文档"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "主分支提交修改权重传输引擎、训练器源组配置、强化学习示例和相关文档"
+      ],
+      "published_at": "2026-12-09T09:10:48+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-ultraquant-mtp-verify-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "vLLM 在 AMD ultraquant 中加入 MTP 校验解码",
+      "org": "vLLM",
+      "model": "DeepSeek-V4.1 ultraquant",
+      "summary": "vLLM 的 AMD ultraquant 路径加入多 Token 预测校验解码，扩展量化注意力与 FlyDSL 解码内核，使草稿 Token 可在量化执行链路中批量验证。提交还覆盖动态形状和模型集成测试，为 DeepSeek-V4.1 等模型在 ROCm 上组合推测解码与低精度内核提供基础。",
+      "key_points": [
+        "ultraquant 路径支持多 Token 预测校验",
+        "扩展 FlyDSL 量化解码内核",
+        "新增动态形状与模型集成测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 ultraquant 注意力、FlyDSL 解码内核及配套测试，明确目标为 MTP 校验解码"
+      ],
+      "published_at": "2026-12-09T09:10:08+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-asyncpp-host-prefetch-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang AsyncPP 提前接收流水线主机消息",
+      "org": "SGLang",
+      "model": "AsyncPP",
+      "summary": "SGLang 的 AsyncPP 流水线并行新增后台接收线程，可提前获取上游阶段发送的主机控制消息，并在计算线程需要时从同步窗口消费。实现更新并行状态与消息同步测试，旨在重叠主机通信和设备计算，减少流水线阶段等待；官方提交未给出具体延迟改善数字。",
+      "key_points": [
+        "后台线程预取流水线主机消息",
+        "同步窗口向计算线程交付已接收消息",
+        "更新并行状态和通信测试",
+        "未披露具体延迟改善数字"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "项目提交修改流水线并行状态、同步窗口及测试，明确提前接收主机消息的机制"
+      ],
+      "published_at": "2026-12-09T09:07:27+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "llamacpp-sycl-nvfp4-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 优化 SYCL 的 NVFP4 解码",
+      "org": "llama.cpp",
+      "model": "SYCL NVFP4",
+      "summary": "llama.cpp 优化 SYCL 后端的 NVFP4 解码专用路径，改进 UE4M3 缩放因子的位级解码并调整向量点积实现。该改动聚焦逐 Token 解码，不改变预填充路径，旨在减少低精度权重展开和缩放转换的指令开销；官方提交尚未披露跨设备性能数据。",
+      "key_points": [
+        "优化 UE4M3 缩放因子的位级解码",
+        "调整 SYCL 向量点积实现",
+        "仅作用于逐 Token 解码路径",
+        "未披露跨设备性能数据"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "llama.cpp 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "官方提交明确标注 SYCL NVFP4 decode-only 优化，并修改缩放解码与向量点积代码"
+      ],
+      "published_at": "2026-12-09T09:05:36+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-ulysses-two-wave-tiles-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 将 Ulysses 头组流水为两波注意力块",
+      "org": "SGLang",
+      "model": "Pipeline Ulysses",
+      "summary": "SGLang 优化多 GPU Ulysses 注意力，把头组组织为两波计算块，并以流水方式重叠设备间交换与注意力执行。提交修改 IPC 通信器、调度与测试，目标是在长序列张量并行中减少通信暴露时间；维护者未提供统一硬件上的吞吐或延迟对比。",
+      "key_points": [
+        "头组被组织为两波注意力计算块",
+        "重叠多 GPU 交换与注意力执行",
+        "更新 IPC 通信器和多卡测试",
+        "未给出统一硬件性能对比"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改多 GPU IPC 通信器与 Ulysses 注意力调度，并补充对应测试"
+      ],
+      "published_at": "2026-12-09T08:32:16+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-muse-bf16-verify-tile-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 为 AMD Muse 增加小批 BF16 MoE 校验块",
+      "org": "SGLang",
+      "model": "Muse Spark MoE",
+      "summary": "SGLang 在 AMD Muse Spark 的 FlyDSL MoE 内核中加入 BM32、BN64 的 BF16 校验块，专门覆盖不超过 320 行的小批量推测验证场景。实现同时增加内核选择和正确性测试，使短批次无需落入更通用的矩阵块配置，改善低延迟验证路径的硬件利用率。",
+      "key_points": [
+        "新增 BM32、BN64 的 BF16 MoE 块",
+        "面向不超过 320 行的小批校验",
+        "接入内核选择并增加正确性测试"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "官方提交修改 AMD FlyDSL MoE 内核与测试，明确新增小批 BF16 verify tile"
+      ],
+      "published_at": "2026-12-09T08:26:09+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-nemotron-replayssm-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 为 Nemotron-H 接入 ReplaySSM 推测验证",
+      "org": "SGLang",
+      "model": "Nemotron-H ReplaySSM",
+      "summary": "SGLang 为 Nemotron-H 的 Mamba2 层接入 ReplaySSM 推测验证，在 FlashInfer 后端中增加状态空间模型所需的缓存、配置和校验内核。改动同步扩展投机解码流程与测试，使非纯 Transformer 架构也能批量验证草稿序列，为混合注意力模型降低解码成本提供基础。",
+      "key_points": [
+        "Mamba2 层支持 ReplaySSM 草稿验证",
+        "增加状态空间缓存与校验内核",
+        "接入 FlashInfer 投机解码流程",
+        "覆盖 Nemotron-H 集成测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 Mamba2 内核、缓存配置、投机解码与测试，明确支持 Nemotron-H ReplaySSM"
+      ],
+      "published_at": "2026-12-09T07:59:44+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "llamacpp-gdn-nonwarp32-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "llama.cpp 为非 32 线程 Warp 融合 GDN 前处理",
+      "org": "llama.cpp",
+      "model": "CUDA and HIP GDN",
+      "summary": "llama.cpp 在 CUDA 与 HIP 后端为非 32 线程 Warp 的设备加入 GDN 前处理融合，把门控所需的预计算并入后续内核，减少单独启动和中间内存写回。实现补充不同 Warp 宽度的条件分支，主要面向 AMD 等架构；维护者未提供统一模型上的性能提升数字。",
+      "key_points": [
+        "CUDA 与 HIP 共享 GDN 前处理融合",
+        "覆盖非 32 线程 Warp 设备",
+        "减少独立内核启动和中间写回",
+        "未披露统一模型性能数字"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "llama.cpp 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 CUDA 与 HIP 的 GDN 执行路径，明确新增 non-warp32 prolog fusion"
+      ],
+      "published_at": "2026-12-09T07:31:29+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-qsa-fa3-paged-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 以 FA3 分页注意力实现 QSA 稀疏解码",
+      "org": "SGLang",
+      "model": "QSA sparse decode",
+      "summary": "SGLang 为 SM90 GPU 的 QSA 稀疏解码增加 FlashAttention 3 分页注意力后端，可直接在 KV 内存池上读取被选择的稀疏块。实现补充后端注册、索引转换与测试，避免把稀疏 KV 重新整理为连续张量，为长上下文稀疏注意力降低数据搬运开销。",
+      "key_points": [
+        "SM90 上采用 FlashAttention 3 分页后端",
+        "直接读取 KV 池中的稀疏选择块",
+        "增加后端注册、索引转换和测试"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "主分支提交新增 QSA 的 FA3 paged attention 后端及配套测试，目标平台为 SM90"
+      ],
+      "published_at": "2026-12-09T07:10:59+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "transformers-inkling2-quantization-open-source-2026-12-09",
+      "event_type": "open_source",
+      "title": "Transformers 修正 Inkling 2 量化边界",
+      "org": "Hugging Face",
+      "model": "Inkling 2 Loop",
+      "summary": "Transformers 调整 Inkling 2 Loop 的量化边界，将门控模块的 down_proj 排除在量化之外，并在视觉塔已经量化时按计算需要转换像素张量类型。提交同时补充模型测试，避免权重格式与输入精度不匹配引发推理偏差，为该多模态架构的低比特加载提供更稳妥路径。",
+      "key_points": [
+        "门控 down_proj 明确排除量化",
+        "量化视觉塔按需转换像素张量类型",
+        "新增低比特加载与模型测试"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "Transformers 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "项目维护者提交修改 Inkling 2 模型与量化测试，明确两处量化边界处理"
+      ],
+      "published_at": "2026-12-09T07:06:52+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-forced-tool-json-schema-api-update-2026-12-09",
+      "event_type": "api_update",
+      "title": "SGLang 将强制工具调用降为 JSON Schema 约束",
+      "org": "SGLang",
+      "model": "OpenAI-compatible tool calling",
+      "summary": "SGLang 的兼容接口现可在未配置专用工具解析器时处理强制工具调用，把指定函数的参数定义直接转换为 JSON Schema 生成约束。Rust 请求处理器与测试样例同步更新，使模型仍能输出结构有效的参数对象；这提升了不同模型接入工具调用时的可移植性。",
+      "key_points": [
+        "无专用解析器也可执行强制工具调用",
+        "函数参数定义转换为 JSON Schema 约束",
+        "Rust 请求处理器和测试样例同步更新"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 1,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 Rust 兼容接口处理器，并新增 JSON Schema 强制工具调用测试"
+      ],
+      "published_at": "2026-12-09T06:57:57+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-dsv41-mono-decode-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "vLLM 加速 DeepSeek-V4.1 ROCm 单体解码",
+      "org": "vLLM",
+      "model": "DeepSeek-V4.1",
+      "summary": "vLLM 重构 DeepSeek-V4.1 的 AMD 单体解码路径，引入 FP8 E4M3 KV、合并注意力阶段、草稿融合与步间调度胶水，并加入融合语言模型头。提交覆盖多处 ROCm 内核和回归测试，目标是减少解码阶段的内存往返与内核启动开销；官方未披露统一性能数字。",
+      "key_points": [
+        "KV 缓存采用 FP8 E4M3 路径",
+        "合并注意力阶段并加入草稿融合",
+        "增加融合语言模型头与回归测试",
+        "官方提交未给出统一吞吐提升数字"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交集中修改 DeepSeek-V4.1 AMD 单体注意力、草稿融合、调度与语言模型头实现"
+      ],
+      "published_at": "2026-12-09T06:40:28+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "transformers-bloom-sdpa-open-source-2026-12-09",
+      "event_type": "open_source",
+      "title": "Transformers 为 BLOOM 接入统一注意力与 SDPA",
+      "org": "Hugging Face",
+      "model": "BLOOM",
+      "summary": "Transformers 将 BLOOM 迁移到统一注意力接口并加入 SDPA，把 ALiBi 融入未缩放的加性掩码，同时保留 eager 路径的 FP32 softmax。因加性偏置限制，提交暂不支持 Flash Attention；这使 BLOOM 可使用原生 SDPA，并保持旧实现数值语义。",
+      "key_points": [
+        "BLOOM 接入统一注意力接口",
+        "新增框架原生 SDPA 后端",
+        "ALiBi 融入未缩放的加性掩码",
+        "eager 保留 FP32 softmax且暂不支持 Flash Attention"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "Transformers 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改 BLOOM 注意力实现与测试，并明确 SDPA、ALiBi 和 Flash Attention 限制"
+      ],
+      "published_at": "2026-12-09T05:30:34+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "sglang-kimik3-side-stream-infra-hardware-2026-12-09",
+      "event_type": "infra_hardware",
+      "title": "SGLang 在 Kimi-K3 中重叠注意力 TP 与共享专家通信",
+      "org": "SGLang",
+      "model": "Kimi-K3",
+      "summary": "SGLang 调整 Kimi-K3 的并行执行，把注意力张量并行通信与共享专家集合通信放到侧流并发推进，并增加事件同步以保证依赖关系。改动集中于集合通信和模型调度，旨在隐藏两类通信的串行等待，为大规模 MoE 推理提高流水并行度；官方未披露性能数字。",
+      "key_points": [
+        "注意力 TP 通信与共享专家集合通信并发",
+        "侧流事件同步维护计算依赖",
+        "修改集合通信和 Kimi-K3 调度",
+        "未披露具体性能数字"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 3,
+      "sources": [
+        {
+          "name": "SGLang 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "维护者提交修改集合通信器和 Kimi-K3 模型，明确使用 side stream 重叠两类通信"
+      ],
+      "published_at": "2026-12-09T03:33:40+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
+    {
+      "event_id": "vllm-rocm-mxfp4a16-open-source-2026-12-09",
+      "event_type": "open_source",
+      "title": "vLLM 在 ROCm 支持 MXFP4A16 权重量化",
+      "org": "vLLM",
+      "model": "compressed-tensors MXFP4A16",
+      "summary": "vLLM 的 compressed-tensors 后端新增 ROCm 上的 MXFP4A16 仅权重量化方案，将四位浮点权重与十六位激活结合，并提供模拟实现与覆盖测试。该能力把模型压缩格式接入 AMD 推理路径，便于开发者加载对应检查点；提交未给出跨模型精度或吞吐基准。",
+      "key_points": [
+        "新增 MXFP4A16 量化方案注册",
+        "面向 ROCm 的四位权重十六位激活执行",
+        "提供模拟实现和覆盖测试",
+        "未披露跨模型精度与吞吐数据"
+      ],
+      "importance": 2,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "vLLM 官方仓库提交",
+          "type": "official_github"
+        }
+      ],
+      "evidence": [
+        "官方提交修改 compressed-tensors 量化方案、模拟路径与测试，明确支持 ROCm MXFP4A16"
+      ],
+      "published_at": "2026-12-09T02:16:13+08:00",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
+    },
     {
       "event_id": "vllm-umbp-pipeline-prefill-github-2026-12-08",
       "event_type": "github",
@@ -674,6 +1307,39 @@
       ],
       "published_at": "2026-12-08T00:02:10+08:00",
       "collected_at": "2026-12-08T10:58:14+08:00"
+    },
+    {
+      "event_id": "google-nano-banana-3-model-release-2026-12-08",
+      "event_type": "model_release",
+      "title": "Google 发布 Nano Banana 3 图像生成模型",
+      "org": "Google",
+      "model": "Nano Banana 3",
+      "summary": "Google 正式发布 Nano Banana 3，重点增强空间理解、对象隔离、透明背景与多轮主体一致性，并在开发者接口中提供可编辑文字的 SVG 输出。模型支持多参考图和多种画幅，可原生生成 1K、2K 并放大至 4K、8K，便于设计与本地化生产流程直接使用。",
+      "key_points": [
+        "利用空间理解分离画面对象与图层",
+        "开发者接口可输出包含可编辑文字的 SVG",
+        "支持多参考图、透明背景及多轮主体一致性",
+        "提供 1K、2K 原生生成与 4K、8K 放大"
+      ],
+      "importance": 3,
+      "confidence": "high",
+      "research_level": 2,
+      "sources": [
+        {
+          "name": "Google 官方发布",
+          "type": "official_blog"
+        },
+        {
+          "name": "Gemini 开发者接口说明",
+          "type": "official_docs"
+        }
+      ],
+      "evidence": [
+        "官方发布页明确列出空间理解、对象隔离、透明背景与多轮一致性能力",
+        "官方开发者说明确认 SVG 输出、多参考图、分辨率和画幅支持"
+      ],
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-09T11:08:03.925+08:00"
     },
     {
       "event_id": "sglang-dflash2-sm100-candidate-selection-infra-hardware-2026-12-07",
@@ -7041,249 +7707,6 @@
       "collected_at": "2026-11-26T11:00:00+08:00"
     },
     {
-      "event_id": "vllm-minimax-m31-fp4-allgather-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "vLLM 为 MiniMax-M3.1 张量并行引入 FP4 量化聚合通信",
-      "org": "vLLM",
-      "model": "MiniMax-M3.1",
-      "summary": "vLLM 在 MiniMax-M3.1 的张量并行路径中，将残差相加、Gemma RMSNorm 与 MXFP8 处理融合，并在全聚合通信前把激活量化为 FP4，使传输量约为 BF16 的 0.52 倍。MI355X 四卡测试在较大行数下缩短约 12% 至 26% 的相关耗时，但五百行小批量反而变慢。该方案适合通信占比较高的并行部署，不能据此推断所有批量均有收益。",
-      "key_points": [
-        "通信前将激活量化为 FP4",
-        "融合残差、RMSNorm 与 MXFP8 处理",
-        "大行数测试改善明显，小批量可能回退"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM MiniMax-M3.1 FP4 All-Gather Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交说明数据路径、通信量比例，并附 MI355X 四卡在多种行数下的对照结果。"
-      ],
-      "published_at": "2026-11-25T10:21:07+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "vllm-muse-spark-native-moe-routes-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "vLLM 为 Muse Spark ROCm 解码接入原生 MoE 路由",
-      "org": "vLLM",
-      "model": "Muse Spark MXFP4 MoE",
-      "summary": "vLLM 为 Muse Spark 的 ROCm 解码路径增加原生 MoE 路由，使 MXFP4 专家计算可直接使用融合后的路由表示，减少在通用逐路由实现之间转换的需要。提交覆盖从单令牌到两千余令牌的多组等价性测试，验证原生与既有结果一致。官方未提供吞吐或延迟数字，因此其价值首先是统一后端路径并为后续内核优化奠定接口基础。",
-      "key_points": [
-        "MXFP4 专家解码接入原生路由路径",
-        "覆盖 1 至 2047 令牌的等价性测试",
-        "官方未披露性能测试结果"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM Muse Spark Native MoE Routes Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交增加原生路由实现及跨多种令牌规模的结果等价测试。"
-      ],
-      "published_at": "2026-11-25T09:55:16+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "vllm-dspark-fused-markov-sampling-agent-tooling-2026-11-25",
-      "event_type": "agent_tooling",
-      "title": "vLLM 为 DSpark 推测解码融合 Markov 采样步骤",
-      "org": "vLLM",
-      "model": "DSpark",
-      "summary": "vLLM 在 DSpark 推测解码中加入融合 Markov 采样，将原先顺序执行的多个采样步骤合并到同一路径，同时保持随机过程和缓存逻辑不变。测试确认新旧实现生成令牌完全一致，缓存 logits 的差异控制在一个末位单位内。提交未披露端到端加速幅度，因此当前可确认的是减少调度与中间操作的优化基础，而非已证明整体吞吐提升。",
-      "key_points": [
-        "融合连续的 Markov 采样步骤",
-        "新旧路径生成令牌完全一致",
-        "缓存 logits 差异控制在一个末位单位内"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM DSpark Fused Markov Sampling Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交描述融合路径，并以固定随机过程验证令牌与缓存 logits 的一致性。"
-      ],
-      "published_at": "2026-11-25T09:55:03+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "llama-cpp-qualcomm-opencl-moe-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "llama.cpp 为高通 OpenCL 增加协作矩阵 MoE 预填充内核",
-      "org": "ggml-org",
-      "model": "llama.cpp OpenCL MoE",
-      "summary": "llama.cpp 为高通 OpenCL 后端加入基于协作矩阵的 MoE 预填充内核，覆盖 q4、q5、q6、K 量化与 MXFP4 等多种权重格式，并增加权重重排和运行时分派逻辑。当前实现仅在披露的 A850 平台路径中启用，提交没有给出速度或功耗数据。其实际意义是让移动端专家模型获得专用预填充计算路径，但收益仍需设备实测。",
-      "key_points": [
-        "协作矩阵内核覆盖多种量化格式",
-        "增加权重重排与运行时分派",
-        "当前仅披露 A850 路径且无性能数据"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp Qualcomm OpenCL MoE Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交列出支持的量化格式、权重重排逻辑、运行时分派与目标平台。"
-      ],
-      "published_at": "2026-11-25T08:42:30+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "sglang-zigzag-cp-metadata-copy-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "SGLang 将 Zigzag 上下文并行元数据合并为单次异步拷贝",
-      "org": "SGLang",
-      "model": "Zigzag Context Parallelism",
-      "summary": "SGLang 优化 Zigzag 上下文并行的元数据准备，将多组小型元数据打包进固定页内存缓冲区，再以一次非阻塞主机到设备拷贝提交，减少零散传输和潜在同步点。改动不改变并行划分与计算结果，重点降低每步控制面开销。官方提交未披露单步延迟或吞吐增益，实际效果将取决于序列长度、设备数量和批量规模。",
-      "key_points": [
-        "多组元数据合并到固定页内存",
-        "使用一次非阻塞主机到设备拷贝",
-        "不改变 Zigzag 并行划分和计算语义"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "SGLang Zigzag Metadata Copy Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交将多次元数据传输重构为固定页缓冲区上的单次异步拷贝。"
-      ],
-      "published_at": "2026-11-25T06:47:28+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "sglang-mooncake-egm-nvlink-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "SGLang 为 Mooncake Store 增加基于 EGM 的 NVLink 内存池",
-      "org": "SGLang、Mooncake",
-      "model": "Mooncake Store EGM Pool",
-      "summary": "SGLang 为 Mooncake Store 接入 EGM 内存池，在 GB200 与 GB300 NVL72 系统上通过 CUDA 内存句柄映射主机 NUMA 内存，并利用跨托盘 NVLink 访问，面向分离式推理中的缓存交换。功能要求较新 Mooncake 版本且需显式启用。提交未给出带宽或端到端吞吐数据，因此实际收益仍需结合机器拓扑、NUMA 绑定、缓存命中率与工作负载验证。",
-      "key_points": [
-        "通过 EGM 映射主机 NUMA 内存",
-        "利用 NVLink 支持跨托盘访问",
-        "功能需显式启用且未披露性能数字"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "SGLang Mooncake EGM Pool Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交列出硬件范围、内存创建方式、Mooncake 版本要求与启用条件。"
-      ],
-      "published_at": "2026-11-25T06:40:27+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "vllm-replayssm-gdn-cache-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "vLLM 用 ReplaySSM 缓存 GDN 输入以加速标准解码",
-      "org": "vLLM",
-      "model": "ReplaySSM、Qwen3.5、Qwen4Exp",
-      "summary": "vLLM 为 GDN 标准解码加入 ReplaySSM 环形缓存，复用此前的 SSM 输入以减少重复计算，并支持 Qwen3.5、Qwen4Exp 与 Triton 后端。GB300 上高并发测试可获得约 1.1 至 1.3 倍加速，但单请求会慢 3% 至 7%；缓存还增加状态内存并略压缩可用 KV 容量。它更适合并发吞吐优先的服务，低并发或内存紧张的部署应保留基准对照并评估容量代价。",
-      "key_points": [
-        "环形缓存复用 GDN 的 SSM 输入",
-        "高并发测试获得约 1.1 至 1.3 倍加速",
-        "单请求延迟和缓存容量存在代价"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "vLLM ReplaySSM GDN Cache Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交披露支持模型、缓存开销，以及 GB300 不同并发下的性能和容量影响。"
-      ],
-      "published_at": "2026-11-25T06:18:57+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "transformers-liger-rmsnorm-v4-github-2026-11-25",
-      "event_type": "github",
-      "title": "Transformers 切换至 Liger RMSNorm v4 以保留残差梯度",
-      "org": "Hugging Face",
-      "model": "Transformers、Liger RMSNorm",
-      "summary": "Transformers 将 Liger 加速路径中的 RMSNorm 更新到 v4 内核，以修正残差连接下的梯度保留行为，避免训练时因融合归一化实现而丢失应传播的梯度信息。改动针对训练正确性而不是新增模型能力，并沿用现有 Liger 集成接口。官方提交未披露速度、显存或收敛曲线，因此可确认的收益是更可靠的反向传播语义。",
-      "key_points": [
-        "Liger RMSNorm 切换到 v4 内核",
-        "修正残差路径的梯度保留",
-        "官方未披露速度或收敛数据"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "Transformers Liger RMSNorm v4 Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交明确更新 Liger RMSNorm 内核版本，目的为保留残差梯度。"
-      ],
-      "published_at": "2026-11-25T04:42:26+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "llama-cpp-inkling2-dspark-agent-tooling-2026-11-25",
-      "event_type": "agent_tooling",
-      "title": "llama.cpp 增加 Inkling 2 DSpark 推测解码支持",
-      "org": "ggml-org",
-      "model": "Inkling 2、DSpark",
-      "summary": "llama.cpp 增加 Inkling 2 的 DSpark 推测解码实现，引入 Markov 上下文状态、逐请求重新播种、锚点与草稿令牌逻辑，并补齐模型转换所需元数据，使该模型可进入完整的投机生成流程。提交重点是功能接入与状态一致性，未披露接受率、吞吐或显存测试。部署者因此获得新的草稿策略选择，但仍应按目标模型验证收益。",
-      "key_points": [
-        "加入 Markov 上下文与逐请求重新播种",
-        "实现锚点和草稿令牌流程",
-        "补齐模型转换元数据"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp Inkling 2 DSpark Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交增加 DSpark 状态结构、随机种子处理、锚点草稿逻辑和转换元数据。"
-      ],
-      "published_at": "2026-11-25T04:11:46+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
       "event_id": "draft-calibration-speculative-decoding-paper-2026-11-25",
       "event_type": "paper",
       "title": "论文提出用草稿分布校准提高推测解码接受长度",
@@ -7309,33 +7732,6 @@
       ],
       "published_at": "2026-11-25T02:41:59+08:00",
       "collected_at": "2026-11-26T11:00:00+08:00"
-    },
-    {
-      "event_id": "sglang-replayssm-verify-stages-infra-hardware-2026-11-25",
-      "event_type": "infra_hardware",
-      "title": "SGLang 允许为 ReplaySSM 验证流程配置流水线阶段数",
-      "org": "SGLang",
-      "model": "ReplaySSM",
-      "summary": "SGLang 将 ReplaySSM 的 GDN 目标验证流程改为可配置流水线阶段数，默认保持两阶段，并允许在特定硬件上尝试三阶段以重叠更多工作。提交记录三阶段在 Rubin 配方上降低验证延迟，但 GB300 的 FP32 场景出现部分回退，因而未全局启用。该配置为部署侧按 GPU 与精度调优提供开关，同时避免把单一硬件结果泛化。",
-      "key_points": [
-        "GDN 目标验证流水线阶段数可配置",
-        "默认仍为两阶段",
-        "三阶段在不同硬件和精度上表现不一致"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "SGLang ReplaySSM Verify Stages Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交说明默认值、Rubin 配方收益及 GB300 FP32 回退，因而保留可配置策略。"
-      ],
-      "published_at": "2026-11-25T00:34:52+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
     },
     {
       "event_id": "recap-context-compaction-paper-2026-11-25",
@@ -7448,222 +7844,6 @@
       ],
       "published_at": "2026-11-25T00:00:00+08:00",
       "collected_at": "2026-11-26T11:00:00+08:00"
-    },
-    {
-      "event_id": "llama-cpp-cuda-rmsnorm-rope-fusion-infra-hardware-2026-11-24",
-      "event_type": "infra_hardware",
-      "title": "llama.cpp 在 CUDA 中融合 RMSNorm、乘法与多模态 RoPE",
-      "org": "ggml-org",
-      "model": "llama.cpp CUDA",
-      "summary": "llama.cpp 新增 CUDA 融合内核，把 RMSNorm、逐元素乘法与 MROPE 或 IMROPE 位置编码放入一次内核执行，并支持多模态分段与逆向 RoPE 参数。实现使用可配置线程块模板以适配不同张量形状，目标是减少中间张量读写和内核启动。官方提交未给出延迟或吞吐数字，因此性能提升幅度仍需按模型和 GPU 验证。",
-      "key_points": [
-        "融合 RMSNorm、乘法与多模态 RoPE",
-        "支持分段与逆向 RoPE 参数",
-        "减少中间读写和内核启动是设计目标"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp CUDA RMSNorm RoPE Fusion Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交新增融合 CUDA 内核及图算子匹配，覆盖 MROPE 和 IMROPE 参数。"
-      ],
-      "published_at": "2026-11-24T22:20:58+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "transformers-kolibri-11-model-release-2026-11-24",
-      "event_type": "model_release",
-      "title": "Transformers 增加 Kolibri 1.1 稀疏注意力模型支持",
-      "org": "Hugging Face",
-      "model": "Kolibri 1.1",
-      "summary": "Transformers 增加 Kolibri 1.1 支持，保留 MoE 与滑动窗口结构，并在每第五层使用稀疏全局注意力：固定保留前八个、最近一百二十八个及评分最高的两千零四十八个键。键值与路由查询键采用 NVFP4 舍入。参考实现目前仅支持 Eager 与 SDPA，显式掩码仍呈二次复杂度，超长上下文部署需谨慎评估内存。",
-      "key_points": [
-        "每第五层采用稀疏全局注意力",
-        "固定窗口与评分最高键组合选择",
-        "当前参考实现的显式掩码仍具二次复杂度"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "Transformers Kolibri 1.1 Support Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交给出稀疏选择规则、NVFP4 舍入方式、支持后端及超长上下文内存限制。"
-      ],
-      "published_at": "2026-11-24T19:43:08+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "llama-cpp-cuda-nvfp4-dequant-infra-hardware-2026-11-24",
-      "event_type": "infra_hardware",
-      "title": "llama.cpp 将 CUDA NVFP4 反量化改为每个线程块处理八个数据块",
-      "org": "ggml-org",
-      "model": "llama.cpp CUDA NVFP4",
-      "summary": "llama.cpp 重构 CUDA NVFP4 反量化的线程组织方式，从每个三十二线程 CTA 处理一个量化块，改为二维线程块一次并行处理八个块，以提高单次调度中的工作量并摊薄启动开销。数据格式和反量化数学保持不变，影响集中在 GPU 执行布局。官方未披露带宽、延迟或不同架构结果，实际收益仍取决于张量规模和显卡。",
-      "key_points": [
-        "每个 CTA 由处理一个块改为并行处理八个块",
-        "反量化数学和数据格式保持不变",
-        "官方未披露跨架构性能结果"
-      ],
-      "importance": 2,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "llama.cpp CUDA NVFP4 Dequant Commit",
-          "type": "official_github_commit"
-        }
-      ],
-      "evidence": [
-        "项目提交将线程块配置改为二维布局，并让每个 CTA 处理八个 NVFP4 数据块。"
-      ],
-      "published_at": "2026-11-24T19:38:47+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "openai-healthcare-api-configs-api-update-2026-11-24",
-      "event_type": "api_update",
-      "title": "OpenAI 为医疗工作流推出专用 Responses API 模型配置",
-      "org": "OpenAI",
-      "model": "GPT-6.2 Astra Healthcare、GPT-6.2 Sol Healthcare、GPT-6 Astra Healthcare、GPT-6.1 Sol Healthcare",
-      "summary": "OpenAI 在 Responses API 中提供四个面向医疗工作流的模型配置，使用临床任务定制评测框架，并接入独立的医学网页检索索引，以改善证据查找与回答可靠性。官方未披露训练结构、延迟或价格变化，因此当前意义主要在于开发者可用同一接口构建更可控的临床辅助流程，而非证明其可替代专业判断。",
-      "key_points": [
-        "四个医疗配置通过 Responses API 提供",
-        "采用临床任务定制评测框架与医学检索索引",
-        "官方未披露训练结构、延迟和价格数据"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "OpenAI Healthcare Models Announcement",
-          "type": "official_blog"
-        }
-      ],
-      "evidence": [
-        "官方公告列出四个医疗模型配置，并说明临床评测框架与专用医学检索索引。"
-      ],
-      "published_at": "2026-11-24T00:00:00+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "openai-gpt6-protein-design-paper-2026-11-24",
-      "event_type": "paper",
-      "title": "OpenAI 报告 GPT-6 通用推理与代码工具用于蛋白质设计实验",
-      "org": "OpenAI、Onava",
-      "model": "GPT-6 系列",
-      "summary": "OpenAI 与 Onava 将通用 GPT-6 模型的推理和代码执行用于蛋白质小型结合体设计，首轮不依赖专门生物模型生成候选，再以专业模型做序列筛选。实验合成了五个靶点的三百二十二个设计，其中三十五个确认结合。结果说明通用工具型模型可参与湿实验闭环，但样本规模、靶点范围和对照条件仍限制泛化结论。",
-      "key_points": [
-        "通用模型以推理和代码执行生成初始设计",
-        "322 个设计中确认 35 个结合体",
-        "专业模型仍用于序列与候选筛选"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "OpenAI Protein Design Research",
-          "type": "original_research"
-        }
-      ],
-      "evidence": [
-        "原始研究报告披露五个靶点、322 个设计与 35 个确认结合体，并区分通用模型和专业筛选模型的角色。"
-      ],
-      "published_at": "2026-11-24T00:00:00+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "nvidia-cosmos3-memory-offload-infra-hardware-2026-11-24",
-      "event_type": "infra_hardware",
-      "title": "NVIDIA 为 Cosmos 3 增加系统内存卸载与本地低显存部署方案",
-      "org": "NVIDIA",
-      "model": "Cosmos 3",
-      "summary": "NVIDIA 为 Cosmos 3 本地推理加入按模块流式传输的系统内存卸载，并重叠数据搬运与计算，使十二吉字节显存的消费级显卡也能运行视频生成；同时提供原生 FP8 路径。官方在 RTX 5070 上的七百二十行文本生成视频测试中，FP8 比 BF16 更快且峰值显存更低，但仍需约一百二十八吉字节主存，速度远非交互级。",
-      "key_points": [
-        "模块流式传输与计算重叠降低峰值显存",
-        "支持 12GB 显存设备与原生 FP8 路径",
-        "低显存方案仍依赖大容量系统内存"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "NVIDIA Cosmos 3 Local Deployment Guide",
-          "type": "official_technical_blog"
-        }
-      ],
-      "evidence": [
-        "官方技术文章给出卸载机制、显存门槛、FP8 路径以及 RTX 5070 的耗时和显存测试。"
-      ],
-      "published_at": "2026-11-24T00:00:00+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "huggingface-fineproofenvs-open-source-2026-11-24",
-      "event_type": "open_source",
-      "title": "Hugging Face 开源 FineProofEnvs 形式证明强化学习环境",
-      "org": "Hugging Face",
-      "model": "FineProofEnvs、Qwen3.5-2B",
-      "summary": "Hugging Face 开源 FineProofEnvs，用约二百八十行自定义训练框架直接对 Qwen3.5-2B 基座模型进行五百步强化学习，不经过监督微调。留出评测的规则评分由 0.217 提升至 0.407，满分比例从 12% 增至 25%。项目公开环境和训练配方，便于研究者复现实验与替换奖励设计，但这些数字仅适用于披露的数据、模型规模和训练设置。",
-      "key_points": [
-        "不经监督微调直接进行 500 步强化学习",
-        "留出规则评分由 0.217 提升到 0.407",
-        "公开环境、训练框架和复现配方"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 3,
-      "sources": [
-        {
-          "name": "Hugging Face FineProofEnvs Release",
-          "type": "official_blog"
-        }
-      ],
-      "evidence": [
-        "官方发布披露基座模型、训练步数、框架规模以及留出评测前后结果。"
-      ],
-      "published_at": "2026-11-24T00:00:00+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
-    },
-    {
-      "event_id": "google-humanitys-first-exam-benchmark-update-2026-11-24",
-      "event_type": "benchmark_update",
-      "title": "Google 发布 Humanity’s First Exam 基础能力可靠性评测",
-      "org": "Google DeepMind、Google",
-      "model": "Humanity’s First Exam",
-      "summary": "Google 发布 Humanity’s First Exam，以五百四十四道小学难度的文本与图像题覆盖二十项基础能力，并通过轻微改写和扰动测试模型是否稳定保持正确答案，而不是只在高难题上取巧。评测同时开放 Kaggle 动态榜单与竞赛入口，便于持续比较。它补足了传统高难基准对基础可靠性关注不足，但官方尚未给出所有模型的统一成本和延迟对照。",
-      "key_points": [
-        "544 道文本和图像题覆盖 20 项基础能力",
-        "轻微扰动用于检验答案稳定性",
-        "开放动态榜单和竞赛入口"
-      ],
-      "importance": 3,
-      "confidence": "high",
-      "research_level": 2,
-      "sources": [
-        {
-          "name": "Humanity’s First Exam Official Announcement",
-          "type": "benchmark_official"
-        }
-      ],
-      "evidence": [
-        "官方页面说明题目规模、能力范围、扰动式可靠性测试以及动态榜单安排。"
-      ],
-      "published_at": "2026-11-24T00:00:00+08:00",
-      "collected_at": "2026-11-25T11:06:00+08:00"
     }
   ]
 }
