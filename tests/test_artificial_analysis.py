@@ -530,3 +530,40 @@ def test_primary_board_score_does_not_mix_variants(monkeypatch, boards, expected
         assert row.extra["coverage"] == {
             "collectedModels": 1, "totalModels": 2, "isComplete": False,
         }
+
+
+@pytest.mark.parametrize(
+    ("benchmark_id", "heading"),
+    [
+        ("terminal_bench_science_v0_1", "Terminal-Bench-Science 0.1 Benchmark"),
+        ("terminalbench_hard", "Terminal-Bench Hard Benchmark"),
+        ("terminalbench_v2_1", "Terminal-Bench 2.1 Benchmark"),
+        ("terminal_bench_v4_0", "Terminal-Bench 4.0 Benchmark"),
+    ],
+)
+def test_terminal_bench_reads_primary_board_score(monkeypatch, benchmark_id, heading):
+    from pathlib import Path
+
+    from collector.registry import CollectorRegistry
+
+    registry = CollectorRegistry(Path(__file__).resolve().parents[1] / "config/sources.yaml")
+    c = registry.create(benchmark_id)
+    boards = {
+        "models": [{"name": "Unrelated catalog", "score": 0.99}],
+        "initialModels": [
+            {"name": "First model", "score": 0.625},
+            {"name": "Second model", "score": 0.75},
+        ],
+    }
+    payload = json.dumps([1, json.dumps(boards, separators=(",", ":"))])
+    raw = (
+        f'<h1>{heading}</h1><div>2 of 3 models</div>'
+        '<script type="application/ld+json">{"@type":"Dataset"}</script>'
+        f'<script>self.__next_f.push({payload})</script>'
+    ).encode()
+    monkeypatch.setattr("collector.artificial_analysis.collector._read_url", lambda *_: raw)
+    rows = c.normalize(c.parse(c.fetch().payload))
+    assert sorted(row.score for row in rows) == [0.625, 0.75]
+    assert all(row.extra["coverage"] == {
+        "collectedModels": 2, "totalModels": 3, "isComplete": False,
+    } for row in rows)
