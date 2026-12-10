@@ -4,22 +4,22 @@
   "datasets": {
     "benchmark": {
       "path": "benchmark/livebench-ranking.json",
-      "generatedAt": "2026-12-08T14:18:42Z",
-      "sourceCommit": "6d1e61a95def9c3dc1fa297c0df3c330494e7bf0",
-      "sourceRunId": "48079490290",
+      "generatedAt": "2026-12-09T20:16:21Z",
+      "sourceCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb",
+      "sourceRunId": "48394834185",
       "families": 3,
       "boards": 31
     },
     "today": {
       "path": "today/today-events.json",
       "collectorStatePath": "today/today-state.json",
-      "generatedAt": "2026-12-09T04:17:01Z",
-      "collectorStatus": "ok",
-      "eventCount": 73
+      "generatedAt": "2026-12-09T17:57:27Z",
+      "collectorStatus": "partial",
+      "eventCount": 67
     },
     "usage": {
       "path": "usage/usage-rankings.json",
-      "generatedAt": "2026-12-08T11:54:13Z",
+      "generatedAt": "2026-12-09T12:51:47Z",
       "collectorStatus": "partial"
     },
     "intelligence": {

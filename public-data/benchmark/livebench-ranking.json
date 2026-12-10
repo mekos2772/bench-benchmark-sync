@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "dataSource": "benchmark-sync-static",
   "exporterVersion": "0.6.0",
-  "workflowRunId": "48079490290",
-  "mainCommit": "6d1e61a95def9c3dc1fa297c0df3c330494e7bf0",
-  "generatedAt": "2026-12-08T14:18:42Z",
+  "workflowRunId": "48394834185",
+  "mainCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb",
+  "generatedAt": "2026-12-09T20:16:21Z",
   "families": [
     {
       "familyId": "livebench",
@@ -16,56 +16,56 @@
           "title": "LiveBench Overall",
           "stale": false,
           "isOverall": true,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_coding",
           "title": "LiveBench Coding",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_reasoning",
           "title": "LiveBench Reasoning",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_data_analysis",
           "title": "LiveBench Data Analysis",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_long_horizon",
           "title": "LiveBench Long Agentic",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_browser",
           "title": "LiveBench Browser",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_research",
           "title": "LiveBench Research",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         },
         {
           "id": "livebench_design",
           "title": "LiveBench Design",
           "stale": false,
           "isOverall": false,
-          "modelCount": 45
+          "modelCount": 46
         }
       ]
     },
@@ -219,7 +219,7 @@
           "title": "Artificial Analysis Openness Index",
           "stale": false,
           "isOverall": false,
-          "modelCount": 25
+          "modelCount": 361
         },
         {
           "id": "aa_mlcr_overall",
@@ -258,9 +258,9 @@
       "unit": "score",
       "comparisonKey": "live_bench:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:08Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:55Z",
       "taskCount": 7,
       "source": {
         "name": "LiveBench dated official leaderboard CSV",
@@ -388,6 +388,13 @@
           "deepseek-v4.1-flash-1017",
           "deepseek-v4.1-flash-1017",
           70.26,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          69.88,
           null,
           null
         ],
@@ -601,9 +608,9 @@
       "unit": "score",
       "comparisonKey": "coding:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:01Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:45Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Coding dated official leaderboard CSV",
@@ -745,6 +752,13 @@
           "gemini-4-hydrogen",
           "gemini-4-hydrogen",
           78.5,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          78.2,
           null,
           null
         ],
@@ -944,9 +958,9 @@
       "unit": "score",
       "comparisonKey": "reasoning:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:21Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:16:01Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Reasoning dated official leaderboard CSV",
@@ -1052,6 +1066,13 @@
         [
           "gpt-6.2-sol",
           "gpt-6.2-sol",
+          90.6,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
           90.6,
           null,
           null
@@ -1287,9 +1308,9 @@
       "unit": "score",
       "comparisonKey": "data_analysis:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:05Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:48Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Data Analysis dated official leaderboard CSV",
@@ -1396,6 +1417,13 @@
           "claude-opus-5.5",
           "claude-opus-5.5",
           80.3,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          80.0,
           null,
           null
         ],
@@ -1630,9 +1658,9 @@
       "unit": "score",
       "comparisonKey": "long_horizon:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:08Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:52Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Long-Horizon dated official leaderboard CSV",
@@ -1788,6 +1816,13 @@
           "glm-5.4",
           "glm-5.4",
           41.3,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          40.1,
           null,
           null
         ],
@@ -1973,9 +2008,9 @@
       "unit": "score",
       "comparisonKey": "browser:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:02Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:42Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Browser dated official leaderboard CSV",
@@ -2156,6 +2191,13 @@
           null
         ],
         [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          63.7,
+          null,
+          null
+        ],
+        [
           "muse-wonder-1.0",
           "muse-wonder-1.0",
           60.0,
@@ -2316,9 +2358,9 @@
       "unit": "score",
       "comparisonKey": "research:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:25Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:59Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Research dated official leaderboard CSV",
@@ -2362,6 +2404,13 @@
           "gpt-6.2-astra",
           "gpt-6.2-astra",
           91.5,
+          null,
+          null
+        ],
+        [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          90.9,
           null,
           null
         ],
@@ -2659,9 +2708,9 @@
       "unit": "score",
       "comparisonKey": "design:2026-11-06",
       "stale": false,
-      "snapshotId": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "contentHash": "e43b00bef7a4e5dccb15be3887385ac8eec33699e3c01dc0dd416e871cce6f46",
-      "generatedAt": "2026-12-08T14:18:04Z",
+      "snapshotId": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "contentHash": "3b791914aee0e21f9bae67521972a3ff106afb00cd67473e9e30172647e4f3da",
+      "generatedAt": "2026-12-09T20:15:48Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Design dated official leaderboard CSV",
@@ -2905,6 +2954,13 @@
           null
         ],
         [
+          "muse-ember-1.1",
+          "muse-ember-1.1",
+          70.8,
+          null,
+          null
+        ],
+        [
           "step-5-preview",
           "step-5-preview",
           70.8,
@@ -3002,9 +3058,9 @@
       "unit": "score",
       "comparisonKey": "aa_intelligence_index:v5.0.2",
       "stale": false,
-      "snapshotId": "4f438b83a3f99e996f5ddd06d3eba946cba1eac08a691ca5fa24e07cacd790b8",
-      "contentHash": "4f438b83a3f99e996f5ddd06d3eba946cba1eac08a691ca5fa24e07cacd790b8",
-      "generatedAt": "2026-12-08T14:17:21Z",
+      "snapshotId": "7a7a5d1a2fd5ce8d2a8cd29b42ac1b8f144bcbbf0d32510cc964b1671c69b1c1",
+      "contentHash": "7a7a5d1a2fd5ce8d2a8cd29b42ac1b8f144bcbbf0d32510cc964b1671c69b1c1",
+      "generatedAt": "2026-12-09T20:15:15Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Intelligence Index official public page",
@@ -3017,7 +3073,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 169
+        "totalModels": 172
       },
       "entries": [
         [
@@ -3126,11 +3182,11 @@
           "max"
         ],
         [
-          "Step 5",
-          "Step 5",
-          40.4,
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          40.76,
           null,
-          null
+          "max"
         ],
         [
           "Amazon Ergo",
@@ -3143,13 +3199,6 @@
           "Claude Haiku 5.5 (Max)",
           "Claude Haiku 5.5",
           36.54,
-          null,
-          "max"
-        ],
-        [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          36.09,
           null,
           "max"
         ],
@@ -3210,6 +3259,13 @@
           "xhigh"
         ],
         [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          24.45,
+          null,
+          null
+        ],
+        [
           "K2 Horizon 375B A23B",
           "K2 Horizon 375B A23B",
           17.79,
@@ -3244,9 +3300,9 @@
       "unit": "raw",
       "comparisonKey": "aa_briefcase_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "2c4b34ce85232cda07ac1f09df871320758cc76f21641810e5b32faa2499c5c8",
-      "contentHash": "2c4b34ce85232cda07ac1f09df871320758cc76f21641810e5b32faa2499c5c8",
-      "generatedAt": "2026-12-08T14:17:28Z",
+      "snapshotId": "bd6813bc204b5cf205e8e9ea328dba5b74ca5ab6651e630129c0a6327e30fefb",
+      "contentHash": "bd6813bc204b5cf205e8e9ea328dba5b74ca5ab6651e630129c0a6327e30fefb",
+      "generatedAt": "2026-12-09T20:15:16Z",
       "taskCount": null,
       "source": {
         "name": "AA-Briefcase v1.1 official public page",
@@ -3259,7 +3315,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 305
+        "totalModels": 308
       },
       "entries": [
         [
@@ -3321,7 +3377,7 @@
         [
           "GLM-5.4 (Max)",
           "GLM-5.4",
-          1652.85,
+          1652.87,
           null,
           "max"
         ],
@@ -3368,6 +3424,13 @@
           "max"
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          1571.03,
+          null,
+          "max"
+        ],
+        [
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017",
           1570.42,
@@ -3403,25 +3466,11 @@
           null
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          1516.29,
-          null,
-          "max"
-        ],
-        [
           "Qwen4 35B A3B (Xhigh)",
           "Qwen4 35B A3B",
           1485.08,
           null,
           "xhigh"
-        ],
-        [
-          "Step 5",
-          "Step 5",
-          1477.9,
-          null,
-          null
         ],
         [
           "Tencent Hy4",
@@ -3450,6 +3499,13 @@
           1334.71,
           null,
           "max"
+        ],
+        [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          1322.33,
+          null,
+          null
         ],
         [
           "K2 Horizon 375B A23B",
@@ -3486,9 +3542,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_automationbench:page",
       "stale": false,
-      "snapshotId": "cebe9f0a78e840702f88e36ab473c51f90240262e8a6a64a9f23bb143c46d9fb",
-      "contentHash": "cebe9f0a78e840702f88e36ab473c51f90240262e8a6a64a9f23bb143c46d9fb",
-      "generatedAt": "2026-12-08T14:17:24Z",
+      "snapshotId": "6c9b55d43f6291f61ce45eb1e3af352059c3cc8691c693f1f8e687c2e782366b",
+      "contentHash": "6c9b55d43f6291f61ce45eb1e3af352059c3cc8691c693f1f8e687c2e782366b",
+      "generatedAt": "2026-12-09T20:15:04Z",
       "taskCount": null,
       "source": {
         "name": "AutomationBench-AA official public page",
@@ -3501,7 +3557,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 299
+        "totalModels": 302
       },
       "entries": [
         [
@@ -3568,6 +3624,13 @@
           "max with fallback"
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.7159,
+          null,
+          "max"
+        ],
+        [
           "Muse Wonder Full (Max)",
           "Muse Wonder Full",
           0.7133,
@@ -3617,13 +3680,6 @@
           "max"
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.6808,
-          null,
-          "max"
-        ],
-        [
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017",
           0.6664,
@@ -3645,16 +3701,16 @@
           "xhigh"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.6548,
+          "Ling 3.2 Flash",
+          "Ling 3.2 Flash",
+          0.6438,
           null,
           null
         ],
         [
-          "Ling 3.2 Flash",
-          "Ling 3.2 Flash",
-          0.6438,
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.6367,
           null,
           null
         ],
@@ -3735,9 +3791,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_frontiercode_v2_0:v2.0",
       "stale": false,
-      "snapshotId": "abb55750d98fe1c5aec7a1ecaafa8823fe6b8850d534124611d020d2e2e2b6b1",
-      "contentHash": "abb55750d98fe1c5aec7a1ecaafa8823fe6b8850d534124611d020d2e2e2b6b1",
-      "generatedAt": "2026-12-08T14:17:47Z",
+      "snapshotId": "282d8cea5b4653480ae491ab6d6cd8731f2affbe4209fb842985a73190cd6575",
+      "contentHash": "282d8cea5b4653480ae491ab6d6cd8731f2affbe4209fb842985a73190cd6575",
+      "generatedAt": "2026-12-09T20:15:26Z",
       "taskCount": null,
       "source": {
         "name": "FrontierCode-AA 2.0 official public page",
@@ -3750,7 +3806,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 171
+        "totalModels": 174
       },
       "entries": [
         [
@@ -3845,6 +3901,13 @@
           null
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.2973,
+          null,
+          "max"
+        ],
+        [
           "Grok 4.7 (Xhigh)",
           "Grok 4.7",
           0.2888,
@@ -3880,13 +3943,6 @@
           "max"
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.2697,
-          null,
-          "max"
-        ],
-        [
           "Qwen4 Max",
           "Qwen4 Max",
           0.2645,
@@ -3915,16 +3971,16 @@
           "max"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.2505,
+          "Ling 3.2 Flash",
+          "Ling 3.2 Flash",
+          0.1739,
           null,
           null
         ],
         [
-          "Ling 3.2 Flash",
-          "Ling 3.2 Flash",
-          0.1739,
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.1678,
           null,
           null
         ],
@@ -3977,9 +4033,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_gdp_pdf:page",
       "stale": false,
-      "snapshotId": "eac6fac8cf8cb1602d2962e11947bd545b719159f09deb078ce79c8aa77b0ca5",
-      "contentHash": "eac6fac8cf8cb1602d2962e11947bd545b719159f09deb078ce79c8aa77b0ca5",
-      "generatedAt": "2026-12-08T14:17:38Z",
+      "snapshotId": "62b084042481a16912f8f89c348b40d41370f839e9faebdc1ac8f923a97ff5a4",
+      "contentHash": "62b084042481a16912f8f89c348b40d41370f839e9faebdc1ac8f923a97ff5a4",
+      "generatedAt": "2026-12-09T20:15:29Z",
       "taskCount": null,
       "source": {
         "name": "GDP.pdf official public page",
@@ -3992,7 +4048,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 299
+        "totalModels": 302
       },
       "entries": [
         [
@@ -4066,6 +4122,13 @@
           "max"
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.274,
+          null,
+          "max"
+        ],
+        [
           "Claude Opus 5.5 (Max, Default Fallback)",
           "Claude Opus 5.5",
           0.262,
@@ -4108,13 +4171,6 @@
           "max with fallback"
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.228,
-          null,
-          "max"
-        ],
-        [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.228,
@@ -4150,13 +4206,6 @@
           "xhigh"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.178,
-          null,
-          null
-        ],
-        [
           "Mistral Large 4 (High)",
           "Mistral Large 4",
           0.176,
@@ -4183,6 +4232,13 @@
           0.156,
           null,
           "xhigh"
+        ],
+        [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.13,
+          null,
+          null
         ],
         [
           "Beam 1.0",
@@ -4219,9 +4275,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_hle_diamond:page",
       "stale": false,
-      "snapshotId": "27e8fb9f5d942df4abd03dfa7cb3a6c430d0120d42c5dc1b7e20a57960103fb0",
-      "contentHash": "27e8fb9f5d942df4abd03dfa7cb3a6c430d0120d42c5dc1b7e20a57960103fb0",
-      "generatedAt": "2026-12-08T14:17:50Z",
+      "snapshotId": "fbe4ce1288257f47db9868686d0e36bcb4d29c300414c9a406cc1afe6e556883",
+      "contentHash": "fbe4ce1288257f47db9868686d0e36bcb4d29c300414c9a406cc1afe6e556883",
+      "generatedAt": "2026-12-09T20:15:33Z",
       "taskCount": null,
       "source": {
         "name": "HLE-Diamond official public page",
@@ -4234,7 +4290,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 211
+        "totalModels": 214
       },
       "entries": [
         [
@@ -4322,13 +4378,6 @@
           "max"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.435,
-          null,
-          null
-        ],
-        [
           "Muse Wonder (Max)",
           "Muse Wonder",
           0.39,
@@ -4364,6 +4413,13 @@
           "max"
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.29,
+          null,
+          "max"
+        ],
+        [
           "Inkling 2 Small",
           "Inkling 2 Small",
           0.287,
@@ -4374,13 +4430,6 @@
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017",
           0.253,
-          null,
-          "max"
-        ],
-        [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.251,
           null,
           "max"
         ],
@@ -4418,6 +4467,13 @@
           0.173,
           null,
           "high"
+        ],
+        [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.164,
+          null,
+          null
         ],
         [
           "Beam 1.0",
@@ -4461,9 +4517,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_critpt_v2_hard:v2:hard",
       "stale": false,
-      "snapshotId": "f570c6e85cb1a5dcb0b8da90a80ab9d01079497791cb25f77eadd46bbef961c9",
-      "contentHash": "f570c6e85cb1a5dcb0b8da90a80ab9d01079497791cb25f77eadd46bbef961c9",
-      "generatedAt": "2026-12-08T14:17:35Z",
+      "snapshotId": "994e840644ef58caa60e758fbe805bb2924a3743bf980faefd40f7c9e405463a",
+      "contentHash": "994e840644ef58caa60e758fbe805bb2924a3743bf980faefd40f7c9e405463a",
+      "generatedAt": "2026-12-09T20:15:17Z",
       "taskCount": null,
       "source": {
         "name": "CritPt v2 (Hard Subset) official public page",
@@ -4476,7 +4532,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 176
+        "totalModels": 179
       },
       "entries": [
         [
@@ -4585,11 +4641,11 @@
           "max"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.47,
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.465,
           null,
-          null
+          "max"
         ],
         [
           "Claude Haiku 5.5 (Max)",
@@ -4609,13 +4665,6 @@
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.425,
-          null,
-          "max"
-        ],
-        [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.39,
           null,
           "max"
         ],
@@ -4669,6 +4718,13 @@
           null
         ],
         [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.255,
+          null,
+          null
+        ],
+        [
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017",
           0.25,
@@ -4710,9 +4766,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_terminal_bench_science_v0_1:v0.1",
       "stale": false,
-      "snapshotId": "761ed05ab4bcb6ba1de45c2ad8061f471b60c672d14fba8de8934f738f8f8372",
-      "contentHash": "761ed05ab4bcb6ba1de45c2ad8061f471b60c672d14fba8de8934f738f8f8372",
-      "generatedAt": "2026-12-08T14:18:33Z",
+      "snapshotId": "2dc2a91ce33e3b3ecae9dd363390e86d34fbb2f01b9f8fd563a2d920510b8e9f",
+      "contentHash": "2dc2a91ce33e3b3ecae9dd363390e86d34fbb2f01b9f8fd563a2d920510b8e9f",
+      "generatedAt": "2026-12-09T20:16:15Z",
       "taskCount": null,
       "source": {
         "name": "Terminal-Bench-Science 0.1 official public page",
@@ -4725,7 +4781,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 184
+        "totalModels": 187
       },
       "entries": [
         [
@@ -4813,6 +4869,13 @@
           null
         ],
         [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.2714,
+          null,
+          "max"
+        ],
+        [
           "Muse Wonder (Max)",
           "Muse Wonder",
           0.2571,
@@ -4834,22 +4897,8 @@
           null
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.2286,
-          null,
-          null
-        ],
-        [
           "Claude Haiku 5.5 (Max)",
           "Claude Haiku 5.5",
-          0.2,
-          null,
-          "max"
-        ],
-        [
-          "Muse Ember (Max)",
-          "Muse Ember",
           0.2,
           null,
           "max"
@@ -4918,6 +4967,13 @@
           "high"
         ],
         [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          0.0333,
+          null,
+          null
+        ],
+        [
           "Beam 1.0",
           "Beam 1.0",
           0.0048,
@@ -4952,9 +5008,9 @@
       "unit": "ratio",
       "comparisonKey": "terminal_bench_v4_0:page_jsonld",
       "stale": false,
-      "snapshotId": "232e2cf10d5246e8b4fecef6c9f9f5826067428a00fa37c703864e27d8051987",
-      "contentHash": "232e2cf10d5246e8b4fecef6c9f9f5826067428a00fa37c703864e27d8051987",
-      "generatedAt": "2026-12-08T14:18:37Z",
+      "snapshotId": "b4ceddca14ed3abb6f7495c242d5431b2768db5c9d01ab597835b48a2ae88827",
+      "contentHash": "b4ceddca14ed3abb6f7495c242d5431b2768db5c9d01ab597835b48a2ae88827",
+      "generatedAt": "2026-12-09T20:16:19Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
@@ -5062,6 +5118,13 @@
           "max"
         ],
         [
+          "Claude Fable 5.1 (Xhigh, Default Fallback)",
+          "Claude Fable 5.1",
+          0.5505,
+          null,
+          "xhigh with fallback"
+        ],
+        [
           "Gemini 4 Hydrogen (Xhigh)",
           "Gemini 4 Hydrogen",
           0.5354,
@@ -5081,13 +5144,6 @@
           0.4848,
           null,
           null
-        ],
-        [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          0.4091,
-          null,
-          "max"
         ],
         [
           "Tencent Hy4",
@@ -5175,7 +5231,7 @@
       "stale": false,
       "snapshotId": "140f35c5b1843221d3155e7f5616aef5162cf23822e398b8dd6d096190ea6e92",
       "contentHash": "140f35c5b1843221d3155e7f5616aef5162cf23822e398b8dd6d096190ea6e92",
-      "generatedAt": "2026-12-08T14:17:52Z",
+      "generatedAt": "2026-12-09T20:15:38Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Humanity's Last Exam official public Dataset page",
@@ -5396,7 +5452,7 @@
       "stale": false,
       "snapshotId": "7e61f1dd4200766e071ed9ba0a78d3bf886a3c3aa96bfa303b541b42e17086a5",
       "contentHash": "7e61f1dd4200766e071ed9ba0a78d3bf886a3c3aa96bfa303b541b42e17086a5",
-      "generatedAt": "2026-12-08T14:17:49Z",
+      "generatedAt": "2026-12-09T20:15:34Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GPQA Diamond official public Dataset page",
@@ -5617,7 +5673,7 @@
       "stale": false,
       "snapshotId": "3ffcb33e4d47780dfbb29cc9815e90b8096e3cbfd4fac197a3a2a78b67e86f41",
       "contentHash": "3ffcb33e4d47780dfbb29cc9815e90b8096e3cbfd4fac197a3a2a78b67e86f41",
-      "generatedAt": "2026-12-08T14:18:20Z",
+      "generatedAt": "2026-12-09T20:16:09Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis SciCode official public Dataset page",
@@ -5838,7 +5894,7 @@
       "stale": false,
       "snapshotId": "4309dbb7e7925262b52325801238789444ace252b1d7bb64fc6cf9641cb65dfc",
       "contentHash": "4309dbb7e7925262b52325801238789444ace252b1d7bb64fc6cf9641cb65dfc",
-      "generatedAt": "2026-12-08T14:17:21Z",
+      "generatedAt": "2026-12-09T20:15:03Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis AA LCR official public Dataset page",
@@ -6057,9 +6113,9 @@
       "unit": "score",
       "comparisonKey": "aa_omniscience_index_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "253b628a97b5a14ae0099d47da88dfc0e248fba28865e40aa37c1e31fc6a63ab",
-      "contentHash": "253b628a97b5a14ae0099d47da88dfc0e248fba28865e40aa37c1e31fc6a63ab",
-      "generatedAt": "2026-12-08T14:17:22Z",
+      "snapshotId": "4ff49b7b3d02e14d594f72f6f8dab0952c95765b72146ecaacdd218763500438",
+      "contentHash": "4ff49b7b3d02e14d594f72f6f8dab0952c95765b72146ecaacdd218763500438",
+      "generatedAt": "2026-12-09T20:15:03Z",
       "taskCount": null,
       "source": {
         "name": "AA-Omniscience v1.1 official public page",
@@ -6072,7 +6128,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 185
+        "totalModels": 188
       },
       "entries": [
         [
@@ -6123,13 +6179,6 @@
           40.37,
           null,
           "max"
-        ],
-        [
-          "Step 5",
-          "Step 5",
-          32.13,
-          null,
-          null
         ],
         [
           "Grok 4.7 (Xhigh)",
@@ -6223,9 +6272,9 @@
           null
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
-          7.37,
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          6.83,
           null,
           "max"
         ],
@@ -6242,6 +6291,13 @@
           5.13,
           null,
           "high"
+        ],
+        [
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
+          4.97,
+          null,
+          null
         ],
         [
           "Qwen4 35B A3B (Xhigh)",
@@ -6301,7 +6357,7 @@
       "stale": false,
       "snapshotId": "33dab622697abad8d0b394b81288df5c6730a678f8039c6f9a127e2231ee4323",
       "contentHash": "33dab622697abad8d0b394b81288df5c6730a678f8039c6f9a127e2231ee4323",
-      "generatedAt": "2026-12-08T14:17:36Z",
+      "generatedAt": "2026-12-09T20:15:16Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis CritPt official public Dataset page",
@@ -6522,7 +6578,7 @@
       "stale": false,
       "snapshotId": "6849f962fc89afb404a076ae0b38e13e6393a64f29625622afeeb5bde4857477",
       "contentHash": "6849f962fc89afb404a076ae0b38e13e6393a64f29625622afeeb5bde4857477",
-      "generatedAt": "2026-12-08T14:17:46Z",
+      "generatedAt": "2026-12-09T20:15:30Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
@@ -6743,7 +6799,7 @@
       "stale": false,
       "snapshotId": "8e016d2b797c2316bcc39120d82700bd4ffa86dc6206386d7c5c5b2e02f42f1e",
       "contentHash": "8e016d2b797c2316bcc39120d82700bd4ffa86dc6206386d7c5c5b2e02f42f1e",
-      "generatedAt": "2026-12-08T14:18:39Z",
+      "generatedAt": "2026-12-09T20:16:21Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
@@ -6964,7 +7020,7 @@
       "stale": false,
       "snapshotId": "81827c5d5652875a20de6407fa53b8854bf63693593f393a3c7361b5fafecb79",
       "contentHash": "81827c5d5652875a20de6407fa53b8854bf63693593f393a3c7361b5fafecb79",
-      "generatedAt": "2026-12-08T14:18:42Z",
+      "generatedAt": "2026-12-09T20:16:21Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v2.1 official public Dataset page",
@@ -7185,7 +7241,7 @@
       "stale": false,
       "snapshotId": "48d57f017e309e9a67b48a9985b0883fb4736d6fbda91cfff852d874cee41dea",
       "contentHash": "48d57f017e309e9a67b48a9985b0883fb4736d6fbda91cfff852d874cee41dea",
-      "generatedAt": "2026-12-08T14:17:56Z",
+      "generatedAt": "2026-12-09T20:15:53Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis IFBench official public Dataset page",
@@ -7404,9 +7460,9 @@
       "unit": "ratio",
       "comparisonKey": "mmmu_pro:page_jsonld",
       "stale": false,
-      "snapshotId": "13e4dab6ffab5f97a169dff3c9e7889828f0b7e03346e723dbef2d143fd7f5df",
-      "contentHash": "13e4dab6ffab5f97a169dff3c9e7889828f0b7e03346e723dbef2d143fd7f5df",
-      "generatedAt": "2026-12-08T14:18:16Z",
+      "snapshotId": "4395255c16f1f89e3611a7aca5e33abf0a4f192034a6579a7defd583f9b7ab1d",
+      "contentHash": "4395255c16f1f89e3611a7aca5e33abf0a4f192034a6579a7defd583f9b7ab1d",
+      "generatedAt": "2026-12-09T20:16:08Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MMMU-Pro official public Dataset page",
@@ -7577,6 +7633,13 @@
           "max"
         ],
         [
+          "GPT-5.5 (Medium)",
+          "GPT-5.5",
+          0.8116,
+          null,
+          "medium"
+        ],
+        [
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017",
           0.8064,
@@ -7603,13 +7666,6 @@
           0.763,
           null,
           "xhigh"
-        ],
-        [
-          "Step 5",
-          "Step 5",
-          0.7601,
-          null,
-          null
         ]
       ]
     },
@@ -7625,9 +7681,9 @@
       "unit": "score",
       "comparisonKey": "artificial_analysis_openness_index:page_jsonld",
       "stale": false,
-      "snapshotId": "69ebf9dfcc1334e4921bb86cfe62c41c6fb3fbde2b9c9255d1e77ddfad4c31d7",
-      "contentHash": "69ebf9dfcc1334e4921bb86cfe62c41c6fb3fbde2b9c9255d1e77ddfad4c31d7",
-      "generatedAt": "2026-12-08T14:17:25Z",
+      "snapshotId": "ab184f21238db7535ec5ab57e32690a0b9b0ef06efb46c4c01e1ab4703bff518",
+      "contentHash": "ab184f21238db7535ec5ab57e32690a0b9b0ef06efb46c4c01e1ab4703bff518",
+      "generatedAt": "2026-12-09T20:15:06Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Artificial Analysis Openness Index official Data API",
@@ -7638,9 +7694,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 25,
-        "isComplete": false,
-        "totalModels": 359
+        "collectedModels": 361,
+        "isComplete": true,
+        "totalModels": 361
       },
       "entries": [
         [
@@ -7665,6 +7721,20 @@
           null
         ],
         [
+          "OLMo 2 32B",
+          "OLMo 2 32B",
+          88.89,
+          null,
+          null
+        ],
+        [
+          "K2 Think V2",
+          "K2 Think V2",
+          88.89,
+          null,
+          null
+        ],
+        [
           "Apertus 8B Instruct",
           "Apertus 8B Instruct",
           88.89,
@@ -7686,8 +7756,43 @@
           null
         ],
         [
+          "K2-V2 (High)",
+          "K2-V2",
+          88.89,
+          null,
+          "high"
+        ],
+        [
           "Molmo 7B-D",
           "Molmo 7B-D",
+          88.89,
+          null,
+          null
+        ],
+        [
+          "Olmo 3 32B Think",
+          "Olmo 3 32B Think",
+          88.89,
+          null,
+          null
+        ],
+        [
+          "K2-V2 (Low)",
+          "K2-V2",
+          88.89,
+          null,
+          "low"
+        ],
+        [
+          "K2-V2 (Medium)",
+          "K2-V2",
+          88.89,
+          null,
+          "medium"
+        ],
+        [
+          "OLMo 2 7B",
+          "OLMo 2 7B",
           88.89,
           null,
           null
@@ -7723,6 +7828,13 @@
         [
           "NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)",
           "NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)",
+          83.33,
+          null,
+          null
+        ],
+        [
+          "Nemotron 3 Super 120B A12B (Reasoning)",
+          "Nemotron 3 Super 120B A12B (Reasoning)",
           83.33,
           null,
           null
@@ -7817,6 +7929,2302 @@
           72.22,
           null,
           null
+        ],
+        [
+          "NVIDIA Nemotron Nano 9B V2 (Reasoning)",
+          "NVIDIA Nemotron Nano 9B V2 (Reasoning)",
+          72.22,
+          null,
+          null
+        ],
+        [
+          "MiniCPM5-15B-A2.5B",
+          "MiniCPM5-15B-A2.5B",
+          66.67,
+          null,
+          null
+        ],
+        [
+          "MiniCPM5-2B",
+          "MiniCPM5-2B",
+          66.67,
+          null,
+          null
+        ],
+        [
+          "Kimi Linear 48B A3B Instruct",
+          "Kimi Linear 48B A3B Instruct",
+          61.11,
+          null,
+          null
+        ],
+        [
+          "Granite 4.1 8B",
+          "Granite 4.1 8B",
+          61.11,
+          null,
+          null
+        ],
+        [
+          "Granite 4.1 3B",
+          "Granite 4.1 3B",
+          61.11,
+          null,
+          null
+        ],
+        [
+          "Granite 4.1 30B",
+          "Granite 4.1 30B",
+          61.11,
+          null,
+          null
+        ],
+        [
+          "GLM-4.5 (Reasoning)",
+          "GLM-4.5 (Reasoning)",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 Micro",
+          "Granite 4.0 Micro",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 350M",
+          "Granite 4.0 350M",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "GLM-4.5-Air",
+          "GLM-4.5-Air",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 H Small",
+          "Granite 4.0 H Small",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Nemotron 3.5 Bolt E4B 4GB (Reasoning)",
+          "Nemotron 3.5 Bolt E4B 4GB (Reasoning)",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Nemotron 3 Nano Omni 30B A3B Reasoning",
+          "Nemotron 3 Nano Omni 30B A3B Reasoning",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 1B",
+          "Granite 4.0 1B",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 H 350M",
+          "Granite 4.0 H 350M",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "ERNIE 4.5 300B A47B",
+          "ERNIE 4.5 300B A47B",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "Granite 4.0 H 1B",
+          "Granite 4.0 H 1B",
+          55.56,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2.6-Pro",
+          "MiMo-V2.6-Pro",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2.6-Flash",
+          "MiMo-V2.6-Flash",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "GLM-4.5V (Non-reasoning)",
+          "GLM-4.5V (Non-reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama 3.3 Nemotron Super 49B v1 (Reasoning)",
+          "Llama 3.3 Nemotron Super 49B v1 (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama Nemotron Super 49B v1.5 (Non-reasoning)",
+          "Llama Nemotron Super 49B v1.5 (Non-reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "GLM-4.5V (Reasoning)",
+          "GLM-4.5V (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2-Flash (Non-reasoning)",
+          "MiMo-V2-Flash (Non-reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama 3.1 Nemotron Nano 4B v1.1 (Reasoning)",
+          "Llama 3.1 Nemotron Nano 4B v1.1 (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2-Flash (Reasoning)",
+          "MiMo-V2-Flash (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama 3.3 Nemotron Super 49B v1 (Non-reasoning)",
+          "Llama 3.3 Nemotron Super 49B v1 (Non-reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama 3.1 Nemotron Ultra 253B v1 (Reasoning)",
+          "Llama 3.1 Nemotron Ultra 253B v1 (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "Llama Nemotron Super 49B v1.5 (Reasoning)",
+          "Llama Nemotron Super 49B v1.5 (Reasoning)",
+          52.78,
+          null,
+          null
+        ],
+        [
+          "ERNIE 5.5 Flash Preview",
+          "ERNIE 5.5 Flash Preview",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "A.X-K2",
+          "A.X-K2",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2-Flash (Feb 2026)",
+          "MiMo-V2-Flash (Feb 2026)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3 4B Instruct",
+          "Gemma 3 4B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3 27B Instruct",
+          "Gemma 3 27B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Phi-4 Multimodal Instruct",
+          "Phi-4 Multimodal Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3 12B Instruct",
+          "Gemma 3 12B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 8B Instruct",
+          "Qwen3 VL 8B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "GLM-5 (Reasoning)",
+          "GLM-5 (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 30B A3B Instruct",
+          "Qwen3 VL 30B A3B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Pro 0424 (High)",
+          "DeepSeek V4 Pro 0424",
+          50.0,
+          null,
+          "high"
+        ],
+        [
+          "Qwen3 VL 32B Instruct",
+          "Qwen3 VL 32B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Pro 0424 (Non-reasoning)",
+          "DeepSeek V4 Pro 0424 (Non-reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Magistral Small 1.2",
+          "Magistral Small 1.2",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Flash 0420 (High)",
+          "DeepSeek V4 Flash 0420",
+          50.0,
+          null,
+          "high"
+        ],
+        [
+          "Phi-4 Mini Instruct",
+          "Phi-4 Mini Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Apriel-v1.6-15B-Thinker",
+          "Apriel-v1.6-15B-Thinker",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3n E4B Instruct",
+          "Gemma 3n E4B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 235B A22B (Reasoning)",
+          "Qwen3 VL 235B A22B (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek R1 0528 (May '25)",
+          "DeepSeek R1 0528 (May '25)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3n E2B Instruct",
+          "Gemma 3n E2B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Flash 0420 (Non-reasoning)",
+          "DeepSeek V4 Flash 0420 (Non-reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Pro 0424 (Max)",
+          "DeepSeek V4 Pro 0424",
+          50.0,
+          null,
+          "max"
+        ],
+        [
+          "Step 3.5 Flash",
+          "Step 3.5 Flash",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 30B A3B (Reasoning)",
+          "Qwen3 VL 30B A3B (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Gemma 3 1B Instruct",
+          "Gemma 3 1B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 32B (Reasoning)",
+          "Qwen3 VL 32B (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 235B A22B Instruct",
+          "Qwen3 VL 235B A22B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Flash 0420 (Max)",
+          "DeepSeek V4 Flash 0420",
+          50.0,
+          null,
+          "max"
+        ],
+        [
+          "Qwen3 VL 8B (Reasoning)",
+          "Qwen3 VL 8B (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Phi-4",
+          "Phi-4",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "GLM-5 (Non-reasoning)",
+          "GLM-5 (Non-reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 4B Instruct",
+          "Qwen3 VL 4B Instruct",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Qwen3 VL 4B (Reasoning)",
+          "Qwen3 VL 4B (Reasoning)",
+          50.0,
+          null,
+          null
+        ],
+        [
+          "Hermes 4 - Llama-3.1 70B (Non-reasoning)",
+          "Hermes 4 - Llama-3.1 70B (Non-reasoning)",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "DeepSeek R1 0528 Qwen3 8B",
+          "DeepSeek R1 0528 Qwen3 8B",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "Hermes 4 - Llama-3.1 70B (Reasoning)",
+          "Hermes 4 - Llama-3.1 70B (Reasoning)",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "Hermes 4 - Llama-3.1 405B (Reasoning)",
+          "Hermes 4 - Llama-3.1 405B (Reasoning)",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "Apriel-v1.5-15B-Thinker",
+          "Apriel-v1.5-15B-Thinker",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "Hermes 4 - Llama-3.1 405B (Non-reasoning)",
+          "Hermes 4 - Llama-3.1 405B (Non-reasoning)",
+          47.22,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (Max)",
+          "DeepSeek V4.1 Flash 1017",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (High)",
+          "DeepSeek V4.1 Flash 1017",
+          44.44,
+          null,
+          "high"
+        ],
+        [
+          "GLM-5.3-Flash (Max)",
+          "GLM-5.3-Flash",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (Max)",
+          "DeepSeek V4 Pro 0813",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (High)",
+          "DeepSeek V4 Pro 0813",
+          44.44,
+          null,
+          "high"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
+          "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Nanbeige4.3-3B",
+          "Nanbeige4.3-3B",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (Non-reasoning)",
+          "DeepSeek V4 Pro 0813 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "K-EXAONE 2.0",
+          "K-EXAONE 2.0",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Muse Glimmer (High)",
+          "Muse Glimmer",
+          44.44,
+          null,
+          "high"
+        ],
+        [
+          "Gemma 3 270M",
+          "Gemma 3 270M",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V3.2 Exp (Non-reasoning)",
+          "DeepSeek V3.2 Exp (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Coder 480B A35B Instruct",
+          "Qwen3 Coder 480B A35B Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Omni 30B A3B Instruct",
+          "Qwen3 Omni 30B A3B Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Ling-1T",
+          "Ling-1T",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Next 80B A3B Instruct",
+          "Qwen3 Next 80B A3B Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 4B 2507 (Reasoning)",
+          "Qwen3 4B 2507 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.7-Flash (Reasoning)",
+          "GLM-4.7-Flash (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "LingSante-3.1-flash",
+          "LingSante-3.1-flash",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 235B A22B 2507 Instruct",
+          "Qwen3 235B A22B 2507 Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Ling-mini-2.0",
+          "Ling-mini-2.0",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Ling-3.0-flash-VL",
+          "Ling-3.0-flash-VL",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "MiniCPM-V 4.6 1.3B",
+          "MiniCPM-V 4.6 1.3B",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Kimi K2",
+          "Kimi K2",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-5.1 (Reasoning)",
+          "GLM-5.1 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Seed-OSS-36B-Instruct",
+          "Seed-OSS-36B-Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 30B A3B 2507 (Reasoning)",
+          "Qwen3 30B A3B 2507 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "LongCat Flash Lite",
+          "LongCat Flash Lite",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Tri-21B-think Preview",
+          "Tri-21B-think Preview",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.6 (Reasoning)",
+          "GLM-4.6 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Ling-3.0-flash-Fin",
+          "Ling-3.0-flash-Fin",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.7 (Reasoning)",
+          "GLM-4.7 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Llama 3.1 Nemotron Instruct 70B",
+          "Llama 3.1 Nemotron Instruct 70B",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4.1 Flash (Non-reasoning)",
+          "DeepSeek V4.1 Flash (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 30B A3B 2507 Instruct",
+          "Qwen3 30B A3B 2507 Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.7 (Non-reasoning)",
+          "GLM-4.7 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Ling-flash-2.0",
+          "Ling-flash-2.0",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-5.1 (Non-reasoning)",
+          "GLM-5.1 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.6 (Non-reasoning)",
+          "GLM-4.6 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Devstral Small (Jul '25)",
+          "Devstral Small (Jul '25)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V3.2 Exp (Reasoning)",
+          "DeepSeek V3.2 Exp (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Motif 3",
+          "Motif 3",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 4B 2507 Instruct",
+          "Qwen3 4B 2507 Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Hy3",
+          "Hy3",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Trinity Large Thinking",
+          "Trinity Large Thinking",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Omni 30B A3B (Reasoning)",
+          "Qwen3 Omni 30B A3B (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DiffusionGemma 26B A4B",
+          "DiffusionGemma 26B A4B",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Falcon-H1R-7B",
+          "Falcon-H1R-7B",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-4.7-Flash (Non-reasoning)",
+          "GLM-4.7-Flash (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Next 80B A3B (Reasoning)",
+          "Qwen3 Next 80B A3B (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Coder 30B A3B Instruct",
+          "Qwen3 Coder 30B A3B Instruct",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V4.1 Flash (Max)",
+          "DeepSeek V4.1 Flash",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "Ling 3.0 Flash",
+          "Ling 3.0 Flash",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-5.2 (Non-reasoning)",
+          "GLM-5.2 (Non-reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "Qwen3 235B A22B 2507 (Reasoning)",
+          "Qwen3 235B A22B 2507 (Reasoning)",
+          44.44,
+          null,
+          null
+        ],
+        [
+          "GLM-5.2 (Max)",
+          "GLM-5.2",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4 Flash 0731 (Max)",
+          "DeepSeek V4 Flash 0731",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "North Mini Code",
+          "North Mini Code",
+          41.67,
+          null,
+          null
+        ],
+        [
+          "Nanbeige4.1-3B",
+          "Nanbeige4.1-3B",
+          41.67,
+          null,
+          null
+        ],
+        [
+          "Step3 VL 10B",
+          "Step3 VL 10B",
+          41.67,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Coder Next",
+          "Qwen3 Coder Next",
+          41.67,
+          null,
+          null
+        ],
+        [
+          "Ling 3.2 Flash",
+          "Ling 3.2 Flash",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Inkling 2 Small",
+          "Inkling 2 Small",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ling 3.1 Flash 1019",
+          "Ling 3.1 Flash 1019",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.8-Flash-Next",
+          "Qwen3.8-Flash-Next",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Large 4 (High)",
+          "Mistral Large 4",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "Qwen4 35B A3B (Xhigh)",
+          "Qwen4 35B A3B",
+          38.89,
+          null,
+          "xhigh"
+        ],
+        [
+          "Tencent Hy4 Flash",
+          "Tencent Hy4 Flash",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ling-3.2-air",
+          "Ling-3.2-air",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Large 4 (Medium)",
+          "Mistral Large 4",
+          38.89,
+          null,
+          "medium"
+        ],
+        [
+          "Nanbeige4.3-33B",
+          "Nanbeige4.3-33B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Inkling 2 Mini",
+          "Inkling 2 Mini",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.8 27B (Xhigh)",
+          "Qwen3.8 27B",
+          38.89,
+          null,
+          "xhigh"
+        ],
+        [
+          "Beam 1.0",
+          "Beam 1.0",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.8 27B (Medium)",
+          "Qwen3.8 27B",
+          38.89,
+          null,
+          "medium"
+        ],
+        [
+          "Kimi K3 (Low)",
+          "Kimi K3",
+          38.89,
+          null,
+          "low"
+        ],
+        [
+          "Qwen3.8 27B (Low)",
+          "Qwen3.8 27B",
+          38.89,
+          null,
+          "low"
+        ],
+        [
+          "Inkling (Xhigh)",
+          "Inkling",
+          38.89,
+          null,
+          "xhigh"
+        ],
+        [
+          "Inkling (High)",
+          "Inkling",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "Qwen3.8 27B (Non-reasoning)",
+          "Qwen3.8 27B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Command A+",
+          "Command A+",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "LFM3-1.7B",
+          "LFM3-1.7B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 E4B (Reasoning)",
+          "Gemma 4 E4B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 31B (Reasoning)",
+          "Gemma 4 31B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Small 4 (Reasoning)",
+          "Mistral Small 4 (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 26B A4B (Reasoning)",
+          "Gemma 4 26B A4B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "gpt-oss-120b (High)",
+          "gpt-oss-120b",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "LFM3-VL-2B",
+          "LFM3-VL-2B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2.5-Pro (Reasoning)",
+          "MiMo-V2.5-Pro (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 122B A10B (Non-reasoning)",
+          "Qwen3.5 122B A10B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 12B (Non-reasoning)",
+          "Gemma 4 12B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 2B (Non-reasoning)",
+          "Qwen3.5 2B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V3.1 Terminus (Reasoning)",
+          "DeepSeek V3.1 Terminus (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 397B A17B (Reasoning)",
+          "Qwen3.5 397B A17B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Small 4 (Non-reasoning)",
+          "Mistral Small 4 (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "gpt-oss-20b (Low)",
+          "gpt-oss-20b",
+          38.89,
+          null,
+          "low"
+        ],
+        [
+          "Qwen3.5 27B (Reasoning)",
+          "Qwen3.5 27B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 9B (Non-reasoning)",
+          "Qwen3.5 9B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 122B A10B (Reasoning)",
+          "Qwen3.5 122B A10B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2.5",
+          "MiMo-V2.5",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 9B (Reasoning)",
+          "Qwen3.5 9B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ling-2.6-1T",
+          "Ling-2.6-1T",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 4B (Non-reasoning)",
+          "Qwen3.5 4B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 397B A17B (Non-reasoning)",
+          "Qwen3.5 397B A17B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "HyperNova 60B 2605 (High, Based on gpt-oss-120b)",
+          "HyperNova 60B 2605 (High, Based on gpt-oss-120b)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "gpt-oss-20b (High)",
+          "gpt-oss-20b",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "Qwen3.6 27B (Non-reasoning)",
+          "Qwen3.6 27B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
+          "Nex-N2-Pro (Based on Qwen3.5-397B-A17B)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 0.8B (Non-reasoning)",
+          "Qwen3.5 0.8B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Small 3.2",
+          "Mistral Small 3.2",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Sarvam 105B (High)",
+          "Sarvam 105B",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "Llama 3.1 Instruct 405B",
+          "Llama 3.1 Instruct 405B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 35B A3B (Reasoning)",
+          "Qwen3.5 35B A3B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "MiMo-V2.5-Pro (Non-reasoning)",
+          "MiMo-V2.5-Pro (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ring-flash-2.0",
+          "Ring-flash-2.0",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Mistral Large 3",
+          "Mistral Large 3",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 27B (Non-reasoning)",
+          "Qwen3.5 27B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 E4B (Non-reasoning)",
+          "Gemma 4 E4B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "LongCat 2.0",
+          "LongCat 2.0",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 2B (Reasoning)",
+          "Qwen3.5 2B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Tri-21B-Think",
+          "Tri-21B-Think",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Llama 3.2 Instruct 11B (Vision)",
+          "Llama 3.2 Instruct 11B (Vision)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 4B (Reasoning)",
+          "Qwen3.5 4B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.6 35B A3B (Non-reasoning)",
+          "Qwen3.6 35B A3B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ministral 3 3B",
+          "Ministral 3 3B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Step 3.7 Flash",
+          "Step 3.7 Flash",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 26B A4B (Non-reasoning)",
+          "Gemma 4 26B A4B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ministral 3 14B",
+          "Ministral 3 14B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 E2B (Non-reasoning)",
+          "Gemma 4 E2B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Sarvam 30B (High)",
+          "Sarvam 30B",
+          38.89,
+          null,
+          "high"
+        ],
+        [
+          "Ling 3.0 Tiny",
+          "Ling 3.0 Tiny",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.6 35B A3B (Reasoning)",
+          "Qwen3.6 35B A3B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.6 27B (Reasoning)",
+          "Qwen3.6 27B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ling 2.6 Flash",
+          "Ling 2.6 Flash",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ministral 3 8B",
+          "Ministral 3 8B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Llama 3.3 Instruct 70B",
+          "Llama 3.3 Instruct 70B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "R1 1776",
+          "R1 1776",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Llama 3.2 Instruct 90B (Vision)",
+          "Llama 3.2 Instruct 90B (Vision)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ring-1T",
+          "Ring-1T",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ling 3.1 Flash",
+          "Ling 3.1 Flash",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 0.8B (Reasoning)",
+          "Qwen3.5 0.8B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "DeepHermes 3 - Mistral 24B Preview (Non-reasoning)",
+          "DeepHermes 3 - Mistral 24B Preview (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Gemma 4 E2B (Reasoning)",
+          "Gemma 4 E2B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "G9v3-39A5B",
+          "G9v3-39A5B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "gpt-oss-120b (Low)",
+          "gpt-oss-120b",
+          38.89,
+          null,
+          "low"
+        ],
+        [
+          "Gemma 4 31B (Non-reasoning)",
+          "Gemma 4 31B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Reka Flash 3",
+          "Reka Flash 3",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "DeepSeek V3.1 Terminus (Non-reasoning)",
+          "DeepSeek V3.1 Terminus (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "LFM2.5-2.6B",
+          "LFM2.5-2.6B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Cogito v2.1 (Reasoning)",
+          "Cogito v2.1 (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Ring-2.6-1T",
+          "Ring-2.6-1T",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Qwen3.5 35B A3B (Non-reasoning)",
+          "Qwen3.5 35B A3B (Non-reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Jamba Reasoning 3B",
+          "Jamba Reasoning 3B",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "Kimi K3 (Max)",
+          "Kimi K3",
+          38.89,
+          null,
+          "max"
+        ],
+        [
+          "Gemma 4 12B (Reasoning)",
+          "Gemma 4 12B (Reasoning)",
+          38.89,
+          null,
+          null
+        ],
+        [
+          "DeepSeek R1 Distill Llama 70B",
+          "DeepSeek R1 Distill Llama 70B",
+          36.11,
+          null,
+          null
+        ],
+        [
+          "Tiny Aya Global",
+          "Tiny Aya Global",
+          36.11,
+          null,
+          null
+        ],
+        [
+          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Amazon Ergo",
+          "Amazon Ergo",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Tencent Hy4",
+          "Tencent Hy4",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "GLM-5.3 (Max)",
+          "GLM-5.3",
+          33.33,
+          null,
+          "max"
+        ],
+        [
+          "Step 5 Preview",
+          "Step 5 Preview",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "GLM-5.3 (Low)",
+          "GLM-5.3",
+          33.33,
+          null,
+          "low"
+        ],
+        [
+          "MiniMax-M3",
+          "MiniMax-M3",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Inkling Small",
+          "Inkling Small",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Inkling Small (High)",
+          "Inkling Small",
+          33.33,
+          null,
+          "high"
+        ],
+        [
+          "Mistral Medium 3.5",
+          "Mistral Medium 3.5",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Kimi K2.6 (Reasoning)",
+          "Kimi K2.6 (Reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "LFM2 1.2B",
+          "LFM2 1.2B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Kimi K2.6 (Non-reasoning)",
+          "Kimi K2.6 (Non-reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "G9v3-3B",
+          "G9v3-3B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Command A",
+          "Command A",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "LFM2 8B A1B",
+          "LFM2 8B A1B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "LFM2 2.6B",
+          "LFM2 2.6B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Solar Open2 250B",
+          "Solar Open2 250B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Hy3-preview (Reasoning)",
+          "Hy3-preview (Reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Kimi K2.5 (Reasoning)",
+          "Kimi K2.5 (Reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Hy3-preview (Non-reasoning)",
+          "Hy3-preview (Non-reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "DeepHermes 3 - Llama-3.1 8B Preview (Non-reasoning)",
+          "DeepHermes 3 - Llama-3.1 8B Preview (Non-reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "Kimi K2.5 (Non-reasoning)",
+          "Kimi K2.5 (Non-reasoning)",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "LFM2.5-8B-A1B",
+          "LFM2.5-8B-A1B",
+          33.33,
+          null,
+          null
+        ],
+        [
+          "HyperCLOVA X SEED Think (32B)",
+          "HyperCLOVA X SEED Think (32B)",
+          30.56,
+          null,
+          null
+        ],
+        [
+          "MiniMax-M3.1-Flash",
+          "MiniMax-M3.1-Flash",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Muse Spark Open (Xhigh)",
+          "Muse Spark Open",
+          27.78,
+          null,
+          "xhigh"
+        ],
+        [
+          "Devstral 2",
+          "Devstral 2",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "MiniMax-M2.5",
+          "MiniMax-M2.5",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "MiniMax-M2.1",
+          "MiniMax-M2.1",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "EXAONE 4.0 32B (Non-reasoning)",
+          "EXAONE 4.0 32B (Non-reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "EXAONE 4.5 33B (Non-reasoning)",
+          "EXAONE 4.5 33B (Non-reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "LFM2.5-VL-1.6B",
+          "LFM2.5-VL-1.6B",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "EXAONE 4.0 32B (Reasoning)",
+          "EXAONE 4.0 32B (Reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "LFM2.5-1.2B-Instruct",
+          "LFM2.5-1.2B-Instruct",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "EXAONE 4.5 33B (Reasoning)",
+          "EXAONE 4.5 33B (Reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Solar Open 100B (Reasoning)",
+          "Solar Open 100B (Reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "LFM2.5-1.2B-Thinking",
+          "LFM2.5-1.2B-Thinking",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Kimi K2 0905",
+          "Kimi K2 0905",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "K-EXAONE (Reasoning)",
+          "K-EXAONE (Reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Exaone 4.0 1.2B (Non-reasoning)",
+          "Exaone 4.0 1.2B (Non-reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Magistral Medium 1.2",
+          "Magistral Medium 1.2",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Kimi K2.7 Code",
+          "Kimi K2.7 Code",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Qwen3.8 2.4T A95B",
+          "Qwen3.8 2.4T A95B",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Llama 4 Maverick",
+          "Llama 4 Maverick",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "K-EXAONE (Non-reasoning)",
+          "K-EXAONE (Non-reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Llama 4 Scout",
+          "Llama 4 Scout",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Kimi K2 Thinking",
+          "Kimi K2 Thinking",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Devstral Small 2",
+          "Devstral Small 2",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "Exaone 4.0 1.2B (Reasoning)",
+          "Exaone 4.0 1.2B (Reasoning)",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "MiniMax-M2",
+          "MiniMax-M2",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "LFM2 24B A2B",
+          "LFM2 24B A2B",
+          27.78,
+          null,
+          null
+        ],
+        [
+          "MiniMax-M2.7",
+          "MiniMax-M2.7",
+          22.22,
+          null,
+          null
+        ],
+        [
+          "Jamba 1.7 Large",
+          "Jamba 1.7 Large",
+          22.22,
+          null,
+          null
+        ],
+        [
+          "Jamba 1.7 Mini",
+          "Jamba 1.7 Mini",
+          22.22,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Max",
+          "Qwen3 Max",
+          16.67,
+          null,
+          null
+        ],
+        [
+          "Qwen3 Max Thinking (Preview)",
+          "Qwen3 Max Thinking (Preview)",
+          16.67,
+          null,
+          null
+        ],
+        [
+          "Claude 4.5 Haiku (Reasoning)",
+          "Claude 4.5 Haiku (Reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Mistral Medium 3.1",
+          "Mistral Medium 3.1",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Claude Opus 4.5 (Reasoning)",
+          "Claude Opus 4.5 (Reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Nova Micro",
+          "Nova Micro",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Claude Opus 4.5 (Non-reasoning)",
+          "Claude Opus 4.5 (Non-reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Solar Pro 2 (Non-reasoning)",
+          "Solar Pro 2 (Non-reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Doubao Seed Code",
+          "Doubao Seed Code",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Nova Pro",
+          "Nova Pro",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Nova Lite",
+          "Nova Lite",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Claude 4.5 Sonnet (Reasoning)",
+          "Claude 4.5 Sonnet (Reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Claude 4.5 Sonnet (Non-reasoning)",
+          "Claude 4.5 Sonnet (Non-reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Devstral Medium",
+          "Devstral Medium",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Claude 4.5 Haiku (Non-reasoning)",
+          "Claude 4.5 Haiku (Non-reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Nova Premier",
+          "Nova Premier",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "GPT-5 (ChatGPT)",
+          "GPT-5 (ChatGPT)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Solar Pro 2 (Reasoning)",
+          "Solar Pro 2 (Reasoning)",
+          11.11,
+          null,
+          null
+        ],
+        [
+          "Grok 3 mini Reasoning (High)",
+          "Grok 3 mini Reasoning",
+          11.11,
+          null,
+          "high"
+        ],
+        [
+          "GPT-5 nano (Minimal)",
+          "GPT-5 nano",
+          5.56,
+          null,
+          "minimal"
+        ],
+        [
+          "o3",
+          "o3",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Grok 4.1 Fast (Reasoning)",
+          "Grok 4.1 Fast (Reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Gemini 2.5 Pro",
+          "Gemini 2.5 Pro",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5 mini (High)",
+          "GPT-5 mini",
+          5.56,
+          null,
+          "high"
+        ],
+        [
+          "Grok 4 Fast (Non-reasoning)",
+          "Grok 4 Fast (Non-reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5 (High)",
+          "GPT-5",
+          5.56,
+          null,
+          "high"
+        ],
+        [
+          "Grok 4.1 Fast (Non-reasoning)",
+          "Grok 4.1 Fast (Non-reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5.1 (High)",
+          "GPT-5.1",
+          5.56,
+          null,
+          "high"
+        ],
+        [
+          "Grok 4 Fast (Reasoning)",
+          "Grok 4 Fast (Reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5 Codex (High)",
+          "GPT-5 Codex",
+          5.56,
+          null,
+          "high"
+        ],
+        [
+          "GPT-5 (Medium)",
+          "GPT-5",
+          5.56,
+          null,
+          "medium"
+        ],
+        [
+          "Grok 4",
+          "Grok 4",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Gemini 2.5 Flash-Lite Preview (Sep '25) (Non-reasoning)",
+          "Gemini 2.5 Flash-Lite Preview (Sep '25) (Non-reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5 (Low)",
+          "GPT-5",
+          5.56,
+          null,
+          "low"
+        ],
+        [
+          "Gemini 2.5 Flash-Lite Preview (Sep '25) (Reasoning)",
+          "Gemini 2.5 Flash-Lite Preview (Sep '25) (Reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning)",
+          "Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5 nano (Medium)",
+          "GPT-5 nano",
+          5.56,
+          null,
+          "medium"
+        ],
+        [
+          "Grok Code Fast 1",
+          "Grok Code Fast 1",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Gemini 3 Pro Preview (Low)",
+          "Gemini 3 Pro Preview",
+          5.56,
+          null,
+          "low"
+        ],
+        [
+          "GPT-5 mini (Minimal)",
+          "GPT-5 mini",
+          5.56,
+          null,
+          "minimal"
+        ],
+        [
+          "GPT-5 mini (Medium)",
+          "GPT-5 mini",
+          5.56,
+          null,
+          "medium"
+        ],
+        [
+          "GPT-5 (Minimal)",
+          "GPT-5",
+          5.56,
+          null,
+          "minimal"
+        ],
+        [
+          "Gemini 2.5 Flash Preview (Sep '25) (Reasoning)",
+          "Gemini 2.5 Flash Preview (Sep '25) (Reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "GPT-5.1 (Non-reasoning)",
+          "GPT-5.1 (Non-reasoning)",
+          5.56,
+          null,
+          null
+        ],
+        [
+          "Gemini 3 Pro Preview (High)",
+          "Gemini 3 Pro Preview",
+          5.56,
+          null,
+          "high"
+        ],
+        [
+          "GPT-5 nano (High)",
+          "GPT-5 nano",
+          5.56,
+          null,
+          "high"
         ]
       ]
     },
@@ -7832,9 +10240,9 @@
       "unit": "ratio",
       "comparisonKey": "mlcr_overall:page_jsonld",
       "stale": false,
-      "snapshotId": "157e2a1630543c6b486f7592a78a1e03fbfe85f21fc1e1070446aac0b6a7b64a",
-      "contentHash": "157e2a1630543c6b486f7592a78a1e03fbfe85f21fc1e1070446aac0b6a7b64a",
-      "generatedAt": "2026-12-08T14:18:16Z",
+      "snapshotId": "5b34cc5d466f5a57bd742b9b0c0c9bc8704c3036ccbbd4baca7ffdc053a4c60f",
+      "contentHash": "5b34cc5d466f5a57bd742b9b0c0c9bc8704c3036ccbbd4baca7ffdc053a4c60f",
+      "generatedAt": "2026-12-09T20:16:00Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MLCR Overall official public Dataset page",
@@ -7847,7 +10255,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 212
+        "totalModels": 214
       },
       "entries": [
         [
@@ -7907,13 +10315,6 @@
           "max"
         ],
         [
-          "Step 5",
-          "Step 5",
-          0.3278,
-          null,
-          null
-        ],
-        [
           "Tencent Hy4",
           "Tencent Hy4",
           0.3278,
@@ -7959,6 +10360,13 @@
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.2611,
+          null,
+          "max"
+        ],
+        [
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          0.2278,
           null,
           "max"
         ],
@@ -8019,11 +10427,11 @@
           null
         ],
         [
-          "Muse Ember (Max)",
-          "Muse Ember",
+          "Solar Mini 4.5",
+          "Solar Mini 4.5",
           0.1833,
           null,
-          "max"
+          null
         ],
         [
           "Mistral Large 4 (High)",
@@ -8083,7 +10491,7 @@
       "stale": false,
       "snapshotId": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
       "contentHash": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
-      "generatedAt": "2026-12-08T14:17:40Z",
+      "generatedAt": "2026-12-09T20:15:22Z",
       "taskCount": null,
       "source": {
         "name": "DeepSWE v1.1 official leaderboard JSON",
