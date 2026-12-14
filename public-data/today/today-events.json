@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-13T10:03:42Z",
-  "windowStart": "2026-12-12T10:03:42Z",
+  "generatedAt": "2026-12-14T01:44:01Z",
+  "windowStart": "2026-12-13T01:44:01Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,1074 +10,6 @@
     "benchmark"
   ],
   "models": {
-    "benchmark:Claude Fable 5.2 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Fable 5.2 (Max, Default Fallback)",
-      "provider": null,
-      "modelId": "Claude Fable 5.2 (Max, Default Fallback)",
-      "displayName": "Claude Fable 5.2 (Max, Default Fallback)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "72829778866debc01f85c824bbc56498adef0ed911caf3e4eb4935a487507c77",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Haiku 5.5 (Max)": {
-      "canonicalId": "benchmark:Claude Haiku 5.5 (Max)",
-      "provider": null,
-      "modelId": "Claude Haiku 5.5 (Max)",
-      "displayName": "Claude Haiku 5.5 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "6ddfe28257c648430b9cda1367a74cc5775edfa0e126bc0129f0309c498742f0",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Opus 5.5 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Opus 5.5 (Max, Default Fallback)",
-      "provider": null,
-      "modelId": "Claude Opus 5.5 (Max, Default Fallback)",
-      "displayName": "Claude Opus 5.5 (Max, Default Fallback)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "925666cda61c3119db3b8fe5ffef32e489bd027448f1b186df4d8f5536fd1e60",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GLM-5.4 (Max)": {
-      "canonicalId": "benchmark:GLM-5.4 (Max)",
-      "provider": null,
-      "modelId": "GLM-5.4 (Max)",
-      "displayName": "GLM-5.4 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "a988bd974dc4b85672408e6642bc386c3441efdf6dd29641b4784023fa61719c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6 Luna (Max)": {
-      "canonicalId": "benchmark:GPT-6 Luna (Max)",
-      "provider": null,
-      "modelId": "GPT-6 Luna (Max)",
-      "displayName": "GPT-6 Luna (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ea2ed56ee0fbeec8365436fb25c5274789a39d885fd4fe2f1b23c85a45f6da67",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6.2 Sol (Max)": {
-      "canonicalId": "benchmark:GPT-6.2 Sol (Max)",
-      "provider": null,
-      "modelId": "GPT-6.2 Sol (Max)",
-      "displayName": "GPT-6.2 Sol (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "d8003f2b9ced1b08580f0a3116f2a183f099593b23657b2824d6a469eeae4eeb",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6.3 Astra (Max)": {
-      "canonicalId": "benchmark:GPT-6.3 Astra (Max)",
-      "provider": null,
-      "modelId": "GPT-6.3 Astra (Max)",
-      "displayName": "GPT-6.3 Astra (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ae5a9df15e6f973920ab6bb8529effb4bc12eafede20f3dfa9edd22d682d9fa3",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Hydrogen (Xhigh)": {
-      "canonicalId": "benchmark:Gemini 4 Hydrogen (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini 4 Hydrogen (Xhigh)",
-      "displayName": "Gemini 4 Hydrogen (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "4a9bb26e0edeaac0c6a747c284802b501c4b9f749ec7663d85a19038b293a0eb",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Neon (Xhigh)": {
-      "canonicalId": "benchmark:Gemini 4 Neon (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini 4 Neon (Xhigh)",
-      "displayName": "Gemini 4 Neon (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "bdd4ece0047f715bb066cdf62067368e61a2f7b9f6ba5cc9619e864080769c85",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Grok 4.7 (Xhigh)": {
-      "canonicalId": "benchmark:Grok 4.7 (Xhigh)",
-      "provider": null,
-      "modelId": "Grok 4.7 (Xhigh)",
-      "displayName": "Grok 4.7 (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "8f2451264675cc7c80bacc34ae9de5a087d7db18759eb1b82b9203880fb93f0b",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Kimi K3.1 Pro": {
-      "canonicalId": "benchmark:Kimi K3.1 Pro",
-      "provider": null,
-      "modelId": "Kimi K3.1 Pro",
-      "displayName": "Kimi K3.1 Pro",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "590de8c6a695f141a9cdac055b52c43047571d6d2011d2c131ca8a00b002e741",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Muse Ember 1.1 (Max)": {
-      "canonicalId": "benchmark:Muse Ember 1.1 (Max)",
-      "provider": null,
-      "modelId": "Muse Ember 1.1 (Max)",
-      "displayName": "Muse Ember 1.1 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "45394f31f9ad556412bb1c8a8e8a7340dea5e33e395e69ccdabbaaa3d0603082",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
     "benchmark:Qwen4 Max": {
       "canonicalId": "benchmark:Qwen4 Max",
       "provider": null,
@@ -1120,55 +52,144 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
           "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ba9523c1f064c7e8db25bcbc25b9f900a9c2c5ba4301ff755bd0aa14fe63827d",
+          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "sourceType": "official_benchmark"
+        }
+      ]
+    },
+    "benchmark:Claude Sonnet 5.5 (Max, Default Fallback)": {
+      "canonicalId": "benchmark:Claude Sonnet 5.5 (Max, Default Fallback)",
+      "provider": null,
+      "modelId": "Claude Sonnet 5.5 (Max, Default Fallback)",
+      "displayName": "Claude Sonnet 5.5 (Max, Default Fallback)",
+      "version": null,
+      "aliases": [],
+      "releaseDate": null,
+      "status": "unknown",
+      "deprecationDate": null,
+      "releaseType": null,
+      "access": "unknown",
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [],
+      "parameterCount": null,
+      "license": null,
+      "technicalReportUrl": null,
+      "description": null,
+      "contextWindow": null,
+      "maxInputTokens": null,
+      "maxOutputTokens": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": null,
+        "outputPerMillionTokens": null,
+        "cachedInputPerMillionTokens": null
+      },
+      "availability": [],
+      "officialUrl": null,
+      "documentationUrl": null,
+      "modelCardUrl": null,
+      "hubRepo": null,
+      "sourceType": "official_benchmark",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "benchmarkIdentity",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-14T01:44:01Z",
+          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 13,
+  "modelCount": 2,
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
@@ -1186,7 +207,7 @@
       "isOfficial": true,
       "severity": "important",
       "title": "AA-Briefcase v1.1 官方数据更新",
-      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 30 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.88）、Claude Opus 5.5 (Max, Default Fallback)（1790.4）、Claude Fable 5.2 (Max, Default Fallback)（1776.35）。",
+      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 30 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.66）、Claude Opus 5.5 (Max, Default Fallback)（1790.4）、Claude Fable 5.2 (Max, Default Fallback)（1776.35）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -1205,13 +226,13 @@
       "unit": "raw",
       "modelCount": 30,
       "topModels": [
-        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.88）",
+        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.66）",
         "Claude Opus 5.5 (Max, Default Fallback)（1790.4）",
         "Claude Fable 5.2 (Max, Default Fallback)（1776.35）"
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "79c24740024ae438c80951fef3c14eb980d402b84d9a0c8e8c71c80d44d76f6b"
+        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
       }
     },
     {
@@ -1250,7 +271,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "79c24740024ae438c80951fef3c14eb980d402b84d9a0c8e8c71c80d44d76f6b"
+        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
       }
     },
     {
@@ -1286,13 +307,13 @@
       "modelIdentity": "aa_briefcase_v1_1:Qwen4 Max",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "79c24740024ae438c80951fef3c14eb980d402b84d9a0c8e8c71c80d44d76f6b"
+        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
       }
     }
   ],
   "eventCount": 3,
   "provenance": {
-    "workflowRunId": "49096077243",
+    "workflowRunId": "49193617369",
     "mainCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb"
   }
 }
