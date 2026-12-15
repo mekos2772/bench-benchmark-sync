@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-14T01:44:01Z",
-  "windowStart": "2026-12-13T01:44:01Z",
+  "generatedAt": "2026-12-14T16:22:34Z",
+  "windowStart": "2026-12-13T16:22:34Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,11 +10,181 @@
     "benchmark"
   ],
   "models": {
-    "benchmark:Qwen4 Max": {
-      "canonicalId": "benchmark:Qwen4 Max",
+    "openrouter:deepseek/deepseek-v4.1-flash-1214": {
+      "canonicalId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+      "provider": "DeepSeek",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "version": null,
+      "aliases": [],
+      "releaseDate": "2026-12-14T12:23:00Z",
+      "status": "available",
+      "deprecationDate": null,
+      "releaseType": "catalog_addition",
+      "access": "open_weights",
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": [
+        "推理",
+        "结构化输出",
+        "工具调用"
+      ],
+      "parameterCount": null,
+      "license": null,
+      "technicalReportUrl": null,
+      "description": null,
+      "contextWindow": 1048576,
+      "maxInputTokens": null,
+      "maxOutputTokens": 393216,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": 0.15,
+        "outputPerMillionTokens": 0.6,
+        "cachedInputPerMillionTokens": 0.003
+      },
+      "availability": [
+        "OpenRouter"
+      ],
+      "officialUrl": null,
+      "documentationUrl": null,
+      "modelCardUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "hubRepo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "DeepSeek",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "provider",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "releaseDate",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "releaseType",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "contextWindow",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "maxOutputTokens",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "modelCardUrl",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "hubRepo",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "capabilities",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "availability",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "modalities",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "pricing",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        }
+      ]
+    },
+    "benchmark:Amazon Ergo": {
+      "canonicalId": "benchmark:Amazon Ergo",
       "provider": null,
-      "modelId": "Qwen4 Max",
-      "displayName": "Qwen4 Max",
+      "modelId": "Amazon Ergo",
+      "displayName": "Amazon Ergo",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -51,59 +221,59 @@
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-13T10:03:42Z",
-          "contentHash": "ff2da0d616bbf71dba85c84b9565565f7b749a0850ec80f921e28c5f784d50cf",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "34b1ee8e022425b3c2747fffcd0843c210744f26e4c4af53f6ec7301f7823938",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:Claude Sonnet 5.5 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Sonnet 5.5 (Max, Default Fallback)",
+    "benchmark:MiniMax-M4 (Max)": {
+      "canonicalId": "benchmark:MiniMax-M4 (Max)",
       "provider": null,
-      "modelId": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "displayName": "Claude Sonnet 5.5 (Max, Default Fallback)",
+      "modelId": "MiniMax-M4 (Max)",
+      "displayName": "MiniMax-M4 (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -140,60 +310,60 @@
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-14T01:44:01Z",
-          "contentHash": "bb21945ad7723fe2c3f1549a8859158e3fde41b1fcf4c4831284e12a283c644c",
+          "observedAt": "2026-12-14T16:22:34Z",
+          "contentHash": "3cb7455854e7aff19cf8a18539cc8dc05ea37bd380489eff18301f38aca59095",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 2,
+  "modelCount": 3,
   "sourceSummary": {
     "official": 0,
-    "catalog": 0,
-    "benchmark": 3
+    "catalog": 1,
+    "benchmark": 2
   },
   "events": [
     {
@@ -216,13 +386,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-12-13T10:03:42Z",
+      "observedAt": "2026-12-14T16:22:34Z",
       "publishedAt": null,
       "source": "AA-Briefcase v1.1 official public page",
       "benchmarkId": "aa_briefcase_v1_1",
       "benchmarkTitle": "AA-Briefcase v1.1",
       "release": "v1.1",
-      "contentHash": "a16caad5e59c2ab2260c2c9bf2e9c3d56033b5d98bb3448f3f5aaba41230ebbc",
+      "contentHash": "2606df7f29ddbe265dd5b96a1f8d471c145288e08b99a8e9c573602557833e03",
       "unit": "raw",
       "modelCount": 30,
       "topModels": [
@@ -232,46 +402,44 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
+        "contentHash": "eecaec5bf6cd3efba9a2a762cb87a6a41ddc9bb61b78df9dde84c53c873f875d"
       }
     },
     {
-      "eventId": "20c162e15b9cf5acc331493fbc28ae60",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
+      "eventId": "8d4e9df8df50d31ac4ee7f7aaa428975",
+      "family": "model",
+      "eventType": "catalog_model_added",
+      "eventClass": "model_catalog",
+      "trustTier": "catalog",
       "priority": "P1",
       "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Artificial Analysis Openness Index 官方数据更新",
-      "summary": "Artificial Analysis Openness Index 官方数据发生变化；共 364 个模型 · 当前前列：Olmo 3 7B Think（88.89）、Olmo 3.1 32B Think（88.89）、Apertus 70B Instruct（88.89）。",
+      "isOfficial": false,
+      "severity": "normal",
+      "title": "DeepSeek V4.1 Flash 1214 新增可用",
+      "summary": "DeepSeek V4.1 Flash 1214 新增可用：上下文 1,048,576 tokens，价格 $0.15/$0.6 每百万 tokens。",
       "repoId": null,
       "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-      "observedAt": "2026-12-13T10:03:42Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Artificial Analysis Openness Index official Data API",
-      "benchmarkId": "aa_openness_index",
-      "benchmarkTitle": "Artificial Analysis Openness Index",
-      "release": "page_jsonld",
-      "contentHash": "11879bef5f2a9706ba7e3b8f14c58b09b412a80eb09d8db1b3f1093ddc6192b1",
-      "unit": "score",
-      "modelCount": 364,
-      "topModels": [
-        "Olmo 3 7B Think（88.89）",
-        "Olmo 3.1 32B Think（88.89）",
-        "Apertus 70B Instruct（88.89）"
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "modelRef": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "DeepSeek",
+      "evidence": [
+        {
+          "field": "catalogEntry",
+          "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "observedAt": "2026-12-14T12:23:00Z",
+          "contentHash": "e8371399ef10644db5c8b44660e53d7593027a90cd2f1ff27101d7edfbe8cca1",
+          "sourceType": "openrouter_catalog"
+        }
       ],
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "observedAt": "2026-12-14T12:23:00Z",
+      "publishedAt": "2026-12-14T12:23:00Z",
+      "source": "OpenRouter · DeepSeek",
+      "eventIdentity": "catalog:deepseek/deepseek-v4.1-flash-1214",
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
+        "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "contentHash": "eecaec5bf6cd3efba9a2a762cb87a6a41ddc9bb61b78df9dde84c53c873f875d"
       }
     },
     {
@@ -284,36 +452,36 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "normal",
-      "title": "Qwen4 Max 分数变化",
-      "summary": "AA-Briefcase v1.1 分数从 1679.05 变为 1679.3（+0.25）。",
+      "title": "MiniMax-M4 (Max) 分数变化",
+      "summary": "AA-Briefcase v1.1 分数从 1626.76 变为 1627.05（+0.29）。",
       "repoId": null,
       "repo": null,
-      "modelId": "Qwen4 Max",
-      "modelRef": "benchmark:Qwen4 Max",
+      "modelId": "MiniMax-M4 (Max)",
+      "modelRef": "benchmark:MiniMax-M4 (Max)",
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-12-13T10:03:42Z",
+      "observedAt": "2026-12-14T16:22:34Z",
       "publishedAt": null,
       "source": "AA-Briefcase v1.1 official public page",
       "benchmarkId": "aa_briefcase_v1_1",
       "benchmarkTitle": "AA-Briefcase v1.1",
       "release": "v1.1",
-      "previousScore": 1679.05,
-      "score": 1679.3,
-      "delta": 0.25,
+      "previousScore": 1626.76,
+      "score": 1627.05,
+      "delta": 0.2899999999999636,
       "unit": "raw",
-      "modelIdentity": "aa_briefcase_v1_1:Qwen4 Max",
+      "modelIdentity": "aa_briefcase_v1_1:MiniMax-M4 (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "40cbc43d4d79e9c74a91b3340a4a58f54acbab10f57d35849734318e19c9bed7"
+        "contentHash": "eecaec5bf6cd3efba9a2a762cb87a6a41ddc9bb61b78df9dde84c53c873f875d"
       }
     }
   ],
   "eventCount": 3,
   "provenance": {
-    "workflowRunId": "49193617369",
+    "workflowRunId": "49333851135",
     "mainCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb"
   }
 }
