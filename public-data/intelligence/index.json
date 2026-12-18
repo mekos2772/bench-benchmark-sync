@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "latestArchiveDate": "2026-12-17",
-  "archiveDays": 77,
-  "totalRecords": 1211,
+  "latestArchiveDate": "2026-12-18",
+  "archiveDays": 78,
+  "totalRecords": 1233,
   "days": [
     {
       "date": "2026-09-27",
@@ -387,6 +387,11 @@
     {
       "date": "2026-12-17",
       "path": "intelligence/2026-12-17.jsonl",
+      "count": 22
+    },
+    {
+      "date": "2026-12-18",
+      "path": "intelligence/2026-12-18.jsonl",
       "count": 22
     }
   ]
