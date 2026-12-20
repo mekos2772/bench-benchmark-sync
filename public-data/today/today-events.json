@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
   "generatedAt": "2026-12-20T07:54:36Z",
-  "windowStart": "2026-12-19T07:54:36Z",
-  "collectorStatus": "partial",
+  "windowStart": "2026-12-19T13:50:55Z",
+  "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
     "model",
@@ -18,10 +18,6 @@
   },
   "events": [],
   "eventCount": 0,
-  "collectorFailures": [
-    "automationbench_aa:ValueError: AA page version changed: expected 'AutomationBench-AA: Agentic SaaS Workflow Benchmark', got 'AutomationBench-AA v1.5: Agentic SaaS Workflow Benchmark'",
-    "gdp_pdf:ValueError: AA page version changed: expected 'GDP.pdf Benchmark', got 'GDP.pdf v1.1 Benchmark'"
-  ],
   "provenance": {
     "workflowRunId": "50598807208",
     "mainCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb"
