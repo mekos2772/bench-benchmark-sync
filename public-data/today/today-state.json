@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T07:54:36Z",
   "models": {},
   "benchmarks": {
-    "livebench_overall": {
-      "runtimeId": "livebench_overall",
+    "livebench_browser": {
+      "runtimeId": "livebench_browser",
       "familyId": "livebench",
-      "title": "LiveBench Overall",
+      "title": "LiveBench Browser",
       "release": "2026-12-16",
       "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
       "source": {
-        "benchmark_id": "livebench_overall",
+        "benchmark_id": "livebench_browser",
         "status": "enabled",
-        "source_name": "LiveBench dated official leaderboard CSV",
+        "source_name": "LiveBench Browser dated official leaderboard CSV",
         "organization": "LiveBench",
         "source_type": "official_site_dated_csv",
         "official_url": "https://livebench.ai/",
@@ -22,284 +22,284 @@
         "fetch_method": "GET",
         "update_frequency": "release_based",
         "requires_auth": false,
-        "category_selector": "overall",
+        "category_selector": "browser",
         "evidence_url": "https://livebench.ai/",
         "release_tracking": "dated_table_and_categories_files",
         "hash_required": true,
-        "notes": "LiveBench 2.0. Overall is the arithmetic mean of the suite scores available for a model, so every suite counts equally; no rank is inferred. Release discovery reads the official site app bundle; paired CSV and taxonomy JSON are fetched from data/<release>/ with no stale fallback."
+        "notes": "Official LiveBench 2.0 suite Browser; multi-step tasks completed through a real browser. Added by 2.0, replacing the v1 Language suite."
       },
       "records": {
-        "claude-fable-5.2|2026-12-16:overall:weighted_category_average:claude-fable-5.2|2026-12-16": {
+        "claude-fable-5.2|2026-12-16:Browser:category_average:claude-fable-5.2|2026-12-16": {
           "model": "claude-fable-5.2",
-          "score": 85.11666666666666,
+          "score": 86.9,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-fable-5.2",
-          "variant": "2026-12-16",
-          "displayRank": 2
-        },
-        "claude-haiku-5.5|2026-12-16:overall:weighted_category_average:claude-haiku-5.5|2026-12-16": {
-          "model": "claude-haiku-5.5",
-          "score": 67.53888888888889,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-haiku-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 17
-        },
-        "claude-opus-5.5|2026-12-16:overall:weighted_category_average:claude-opus-5.5|2026-12-16": {
-          "model": "claude-opus-5.5",
-          "score": 82.34444444444445,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-opus-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 4
-        },
-        "claude-sonnet-5.5|2026-12-16:overall:weighted_category_average:claude-sonnet-5.5|2026-12-16": {
-          "model": "claude-sonnet-5.5",
-          "score": 75.37777777777778,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-sonnet-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 10
-        },
-        "deepseek-v4.1-flash-1017|2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1017|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1017",
-          "score": 67.60555555555555,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1017",
-          "variant": "2026-12-16",
-          "displayRank": 16
-        },
-        "deepseek-v4.1-flash-1214|2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1214|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1214",
-          "score": 70.24444444444445,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1214",
-          "variant": "2026-12-16",
-          "displayRank": 11
-        },
-        "ergo-1.0|2026-12-16:overall:weighted_category_average:ergo-1.0|2026-12-16": {
-          "model": "ergo-1.0",
-          "score": 60.45000000000001,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:ergo-1.0",
-          "variant": "2026-12-16",
-          "displayRank": 27
-        },
-        "gemini-4-carbon|2026-12-16:overall:weighted_category_average:gemini-4-carbon|2026-12-16": {
-          "model": "gemini-4-carbon",
-          "score": 82.15,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-carbon",
-          "variant": "2026-12-16",
-          "displayRank": 5
-        },
-        "gemini-4-hydrogen|2026-12-16:overall:weighted_category_average:gemini-4-hydrogen|2026-12-16": {
-          "model": "gemini-4-hydrogen",
-          "score": 75.43333333333334,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-hydrogen",
-          "variant": "2026-12-16",
-          "displayRank": 9
-        },
-        "gemini-4-neon|2026-12-16:overall:weighted_category_average:gemini-4-neon|2026-12-16": {
-          "model": "gemini-4-neon",
-          "score": 85.69444444444444,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-neon",
-          "variant": "2026-12-16",
-          "displayRank": 1
-        },
-        "gemini-helium|2026-12-16:overall:weighted_category_average:gemini-helium|2026-12-16": {
-          "model": "gemini-helium",
-          "score": 80.92222222222223,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-helium",
-          "variant": "2026-12-16",
-          "displayRank": 6
-        },
-        "glm-5.3-flash|2026-12-16:overall:weighted_category_average:glm-5.3-flash|2026-12-16": {
-          "model": "glm-5.3-flash",
-          "score": 59.416666666666664,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:glm-5.3-flash",
-          "variant": "2026-12-16",
-          "displayRank": 28
-        },
-        "glm-5.4|2026-12-16:overall:weighted_category_average:glm-5.4|2026-12-16": {
-          "model": "glm-5.4",
-          "score": 66.08888888888889,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:glm-5.4",
-          "variant": "2026-12-16",
-          "displayRank": 20
-        },
-        "gpt-6-luna|2026-12-16:overall:weighted_category_average:gpt-6-luna|2026-12-16": {
-          "model": "gpt-6-luna",
-          "score": 58.300000000000004,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6-luna",
-          "variant": "2026-12-16",
-          "displayRank": 29
-        },
-        "gpt-6.1-terra|2026-12-16:overall:weighted_category_average:gpt-6.1-terra|2026-12-16": {
-          "model": "gpt-6.1-terra",
-          "score": 76.87222222222222,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.1-terra",
+          "comparisonKey": "2026-12-16:Browser:category_average:claude-fable-5.2",
           "variant": "2026-12-16",
           "displayRank": 8
         },
-        "gpt-6.2-sol|2026-12-16:overall:weighted_category_average:gpt-6.2-sol|2026-12-16": {
-          "model": "gpt-6.2-sol",
-          "score": 79.95555555555556,
+        "claude-haiku-5.5|2026-12-16:Browser:category_average:claude-haiku-5.5|2026-12-16": {
+          "model": "claude-haiku-5.5",
+          "score": 69.5,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.2-sol",
-          "variant": "2026-12-16",
-          "displayRank": 7
-        },
-        "gpt-6.3-astra|2026-12-16:overall:weighted_category_average:gpt-6.3-astra|2026-12-16": {
-          "model": "gpt-6.3-astra",
-          "score": 85.03333333333333,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.3-astra",
-          "variant": "2026-12-16",
-          "displayRank": 3
-        },
-        "grok-4.7|2026-12-16:overall:weighted_category_average:grok-4.7|2026-12-16": {
-          "model": "grok-4.7",
-          "score": 64.17222222222222,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:grok-4.7",
-          "variant": "2026-12-16",
-          "displayRank": 23
-        },
-        "inkling-2-mini|2026-12-16:overall:weighted_category_average:inkling-2-mini|2026-12-16": {
-          "model": "inkling-2-mini",
-          "score": 52.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:inkling-2-mini",
-          "variant": "2026-12-16",
-          "displayRank": 32
-        },
-        "inkling-2-small|2026-12-16:overall:weighted_category_average:inkling-2-small|2026-12-16": {
-          "model": "inkling-2-small",
-          "score": 61.338888888888896,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:inkling-2-small",
-          "variant": "2026-12-16",
-          "displayRank": 25
-        },
-        "kimi-k3.1-pro|2026-12-16:overall:weighted_category_average:kimi-k3.1-pro|2026-12-16": {
-          "model": "kimi-k3.1-pro",
-          "score": 66.28333333333335,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:kimi-k3.1-pro",
-          "variant": "2026-12-16",
-          "displayRank": 19
-        },
-        "mimo-v2.6-pro|2026-12-16:overall:weighted_category_average:mimo-v2.6-pro|2026-12-16": {
-          "model": "mimo-v2.6-pro",
-          "score": 62.227777777777774,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:mimo-v2.6-pro",
-          "variant": "2026-12-16",
-          "displayRank": 24
-        },
-        "minimax-m3.1-flash|2026-12-16:overall:weighted_category_average:minimax-m3.1-flash|2026-12-16": {
-          "model": "minimax-m3.1-flash",
-          "score": 61.21666666666667,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:minimax-m3.1-flash",
-          "variant": "2026-12-16",
-          "displayRank": 26
-        },
-        "minimax-m4|2026-12-16:overall:weighted_category_average:minimax-m4|2026-12-16": {
-          "model": "minimax-m4",
-          "score": 69.88888888888889,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:minimax-m4",
-          "variant": "2026-12-16",
-          "displayRank": 13
-        },
-        "mistral-5-flash|2026-12-16:overall:weighted_category_average:mistral-5-flash|2026-12-16": {
-          "model": "mistral-5-flash",
-          "score": 69.96666666666667,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-5-flash",
-          "variant": "2026-12-16",
-          "displayRank": 12
-        },
-        "mistral-5-nano|2026-12-16:overall:weighted_category_average:mistral-5-nano|2026-12-16": {
-          "model": "mistral-5-nano",
-          "score": 64.55,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-5-nano",
-          "variant": "2026-12-16",
-          "displayRank": 22
-        },
-        "mistral-large-4-0|2026-12-16:overall:weighted_category_average:mistral-large-4-0|2026-12-16": {
-          "model": "mistral-large-4-0",
-          "score": 57.00555555555555,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-large-4-0",
-          "variant": "2026-12-16",
-          "displayRank": 31
-        },
-        "muse-ember-1.1|2026-12-16:overall:weighted_category_average:muse-ember-1.1|2026-12-16": {
-          "model": "muse-ember-1.1",
-          "score": 66.29444444444444,
-          "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-ember-1.1",
+          "comparisonKey": "2026-12-16:Browser:category_average:claude-haiku-5.5",
           "variant": "2026-12-16",
           "displayRank": 18
         },
-        "muse-spark-1.3|2026-12-16:overall:weighted_category_average:muse-spark-1.3|2026-12-16": {
-          "model": "muse-spark-1.3",
-          "score": 65.32222222222222,
+        "claude-opus-5.5|2026-12-16:Browser:category_average:claude-opus-5.5|2026-12-16": {
+          "model": "claude-opus-5.5",
+          "score": 88.4,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-spark-1.3",
+          "comparisonKey": "2026-12-16:Browser:category_average:claude-opus-5.5",
           "variant": "2026-12-16",
-          "displayRank": 21
+          "displayRank": 6
         },
-        "muse-wonder-1.0|2026-12-16:overall:weighted_category_average:muse-wonder-1.0|2026-12-16": {
-          "model": "muse-wonder-1.0",
-          "score": 67.76666666666667,
+        "claude-sonnet-5.5|2026-12-16:Browser:category_average:claude-sonnet-5.5|2026-12-16": {
+          "model": "claude-sonnet-5.5",
+          "score": 89.3,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-wonder-1.0",
+          "comparisonKey": "2026-12-16:Browser:category_average:claude-sonnet-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 5
+        },
+        "deepseek-v4.1-flash-1017|2026-12-16:Browser:category_average:deepseek-v4.1-flash-1017|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1017",
+          "score": 67.2,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:deepseek-v4.1-flash-1017",
+          "variant": "2026-12-16",
+          "displayRank": 20
+        },
+        "deepseek-v4.1-flash-1214|2026-12-16:Browser:category_average:deepseek-v4.1-flash-1214|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1214",
+          "score": 70.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:deepseek-v4.1-flash-1214",
           "variant": "2026-12-16",
           "displayRank": 15
         },
-        "nemotron-super-vl-3.5-nvfp4|2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
-          "model": "nemotron-super-vl-3.5-nvfp4",
-          "score": 39.28333333333333,
+        "ergo-1.0|2026-12-16:Browser:category_average:ergo-1.0|2026-12-16": {
+          "model": "ergo-1.0",
+          "score": 0.0,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5-nvfp4",
+          "comparisonKey": "2026-12-16:Browser:category_average:ergo-1.0",
           "variant": "2026-12-16",
           "displayRank": 34
         },
-        "nemotron-super-vl-3.5|2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5|2026-12-16": {
-          "model": "nemotron-super-vl-3.5",
-          "score": 43.67222222222222,
+        "gemini-4-carbon|2026-12-16:Browser:category_average:gemini-4-carbon|2026-12-16": {
+          "model": "gemini-4-carbon",
+          "score": 80.0,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5",
+          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-carbon",
+          "variant": "2026-12-16",
+          "displayRank": 11
+        },
+        "gemini-4-hydrogen|2026-12-16:Browser:category_average:gemini-4-hydrogen|2026-12-16": {
+          "model": "gemini-4-hydrogen",
+          "score": 77.1,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-hydrogen",
+          "variant": "2026-12-16",
+          "displayRank": 13
+        },
+        "gemini-4-neon|2026-12-16:Browser:category_average:gemini-4-neon|2026-12-16": {
+          "model": "gemini-4-neon",
+          "score": 95.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-neon",
+          "variant": "2026-12-16",
+          "displayRank": 3
+        },
+        "gemini-helium|2026-12-16:Browser:category_average:gemini-helium|2026-12-16": {
+          "model": "gemini-helium",
+          "score": 96.1,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gemini-helium",
+          "variant": "2026-12-16",
+          "displayRank": 2
+        },
+        "glm-5.3-flash|2026-12-16:Browser:category_average:glm-5.3-flash|2026-12-16": {
+          "model": "glm-5.3-flash",
+          "score": 59.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:glm-5.3-flash",
+          "variant": "2026-12-16",
+          "displayRank": 24
+        },
+        "glm-5.4|2026-12-16:Browser:category_average:glm-5.4|2026-12-16": {
+          "model": "glm-5.4",
+          "score": 64.5,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:glm-5.4",
+          "variant": "2026-12-16",
+          "displayRank": 21
+        },
+        "gpt-6-luna|2026-12-16:Browser:category_average:gpt-6-luna|2026-12-16": {
+          "model": "gpt-6-luna",
+          "score": 70.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6-luna",
+          "variant": "2026-12-16",
+          "displayRank": 16
+        },
+        "gpt-6.1-terra|2026-12-16:Browser:category_average:gpt-6.1-terra|2026-12-16": {
+          "model": "gpt-6.1-terra",
+          "score": 93.1,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.1-terra",
+          "variant": "2026-12-16",
+          "displayRank": 4
+        },
+        "gpt-6.2-sol|2026-12-16:Browser:category_average:gpt-6.2-sol|2026-12-16": {
+          "model": "gpt-6.2-sol",
+          "score": 88.2,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.2-sol",
+          "variant": "2026-12-16",
+          "displayRank": 7
+        },
+        "gpt-6.3-astra|2026-12-16:Browser:category_average:gpt-6.3-astra|2026-12-16": {
+          "model": "gpt-6.3-astra",
+          "score": 96.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.3-astra",
+          "variant": "2026-12-16",
+          "displayRank": 1
+        },
+        "grok-4.7|2026-12-16:Browser:category_average:grok-4.7|2026-12-16": {
+          "model": "grok-4.7",
+          "score": 49.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:grok-4.7",
+          "variant": "2026-12-16",
+          "displayRank": 27
+        },
+        "inkling-2-mini|2026-12-16:Browser:category_average:inkling-2-mini|2026-12-16": {
+          "model": "inkling-2-mini",
+          "score": 35.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:inkling-2-mini",
+          "variant": "2026-12-16",
+          "displayRank": 29
+        },
+        "inkling-2-small|2026-12-16:Browser:category_average:inkling-2-small|2026-12-16": {
+          "model": "inkling-2-small",
+          "score": 37.1,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:inkling-2-small",
+          "variant": "2026-12-16",
+          "displayRank": 28
+        },
+        "kimi-k3.1-pro|2026-12-16:Browser:category_average:kimi-k3.1-pro|2026-12-16": {
+          "model": "kimi-k3.1-pro",
+          "score": 75.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:kimi-k3.1-pro",
+          "variant": "2026-12-16",
+          "displayRank": 14
+        },
+        "mimo-v2.6-pro|2026-12-16:Browser:category_average:mimo-v2.6-pro|2026-12-16": {
+          "model": "mimo-v2.6-pro",
+          "score": 77.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:mimo-v2.6-pro",
+          "variant": "2026-12-16",
+          "displayRank": 12
+        },
+        "minimax-m3.1-flash|2026-12-16:Browser:category_average:minimax-m3.1-flash|2026-12-16": {
+          "model": "minimax-m3.1-flash",
+          "score": 80.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:minimax-m3.1-flash",
+          "variant": "2026-12-16",
+          "displayRank": 10
+        },
+        "minimax-m4|2026-12-16:Browser:category_average:minimax-m4|2026-12-16": {
+          "model": "minimax-m4",
+          "score": 68.5,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:minimax-m4",
+          "variant": "2026-12-16",
+          "displayRank": 19
+        },
+        "mistral-5-flash|2026-12-16:Browser:category_average:mistral-5-flash|2026-12-16": {
+          "model": "mistral-5-flash",
+          "score": 69.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:mistral-5-flash",
+          "variant": "2026-12-16",
+          "displayRank": 17
+        },
+        "mistral-5-nano|2026-12-16:Browser:category_average:mistral-5-nano|2026-12-16": {
+          "model": "mistral-5-nano",
+          "score": 58.0,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:mistral-5-nano",
+          "variant": "2026-12-16",
+          "displayRank": 25
+        },
+        "mistral-large-4-0|2026-12-16:Browser:category_average:mistral-large-4-0|2026-12-16": {
+          "model": "mistral-large-4-0",
+          "score": 17.4,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:mistral-large-4-0",
           "variant": "2026-12-16",
           "displayRank": 33
         },
-        "qwen4-35b-a3b|2026-12-16:overall:weighted_category_average:qwen4-35b-a3b|2026-12-16": {
-          "model": "qwen4-35b-a3b",
-          "score": 57.361111111111114,
+        "muse-ember-1.1|2026-12-16:Browser:category_average:muse-ember-1.1|2026-12-16": {
+          "model": "muse-ember-1.1",
+          "score": 63.7,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:qwen4-35b-a3b",
+          "comparisonKey": "2026-12-16:Browser:category_average:muse-ember-1.1",
+          "variant": "2026-12-16",
+          "displayRank": 22
+        },
+        "muse-spark-1.3|2026-12-16:Browser:category_average:muse-spark-1.3|2026-12-16": {
+          "model": "muse-spark-1.3",
+          "score": 30.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:muse-spark-1.3",
           "variant": "2026-12-16",
           "displayRank": 30
         },
-        "qwen4-max|2026-12-16:overall:weighted_category_average:qwen4-max|2026-12-16": {
-          "model": "qwen4-max",
-          "score": 69.32777777777778,
+        "muse-wonder-1.0|2026-12-16:Browser:category_average:muse-wonder-1.0|2026-12-16": {
+          "model": "muse-wonder-1.0",
+          "score": 60.0,
           "rank": null,
-          "comparisonKey": "2026-12-16:overall:weighted_category_average:qwen4-max",
+          "comparisonKey": "2026-12-16:Browser:category_average:muse-wonder-1.0",
           "variant": "2026-12-16",
-          "displayRank": 14
+          "displayRank": 23
+        },
+        "nemotron-super-vl-3.5-nvfp4|2026-12-16:Browser:category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
+          "model": "nemotron-super-vl-3.5-nvfp4",
+          "score": 18.0,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:nemotron-super-vl-3.5-nvfp4",
+          "variant": "2026-12-16",
+          "displayRank": 32
+        },
+        "nemotron-super-vl-3.5|2026-12-16:Browser:category_average:nemotron-super-vl-3.5|2026-12-16": {
+          "model": "nemotron-super-vl-3.5",
+          "score": 21.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:nemotron-super-vl-3.5",
+          "variant": "2026-12-16",
+          "displayRank": 31
+        },
+        "qwen4-35b-a3b|2026-12-16:Browser:category_average:qwen4-35b-a3b|2026-12-16": {
+          "model": "qwen4-35b-a3b",
+          "score": 49.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:qwen4-35b-a3b",
+          "variant": "2026-12-16",
+          "displayRank": 26
+        },
+        "qwen4-max|2026-12-16:Browser:category_average:qwen4-max|2026-12-16": {
+          "model": "qwen4-max",
+          "score": 80.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Browser:category_average:qwen4-max",
+          "variant": "2026-12-16",
+          "displayRank": 9
         }
       }
     },
@@ -603,606 +603,6 @@
         }
       }
     },
-    "livebench_long_horizon": {
-      "runtimeId": "livebench_long_horizon",
-      "familyId": "livebench",
-      "title": "LiveBench Long Agentic",
-      "release": "2026-12-16",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "source": {
-        "benchmark_id": "livebench_long_horizon",
-        "status": "enabled",
-        "source_name": "LiveBench Long-Horizon dated official leaderboard CSV",
-        "organization": "LiveBench",
-        "source_type": "official_site_dated_csv",
-        "official_url": "https://livebench.ai/",
-        "endpoint": "https://livebench.ai/",
-        "raw_base_url": "https://livebench.ai",
-        "asset_layout": "release_directory",
-        "fetch_method": "GET",
-        "update_frequency": "release_based",
-        "requires_auth": false,
-        "category_selector": "long_horizon",
-        "evidence_url": "https://livebench.ai/",
-        "release_tracking": "dated_table_and_categories_files",
-        "hash_required": true,
-        "notes": "Official LiveBench 2.0 suite Long-Horizon, introduced by 2.0; the v1 Mathematics suite no longer exists in this taxonomy."
-      },
-      "records": {
-        "claude-fable-5.2|2026-12-16:Long Agentic:category_average:claude-fable-5.2|2026-12-16": {
-          "model": "claude-fable-5.2",
-          "score": 82.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-fable-5.2",
-          "variant": "2026-12-16",
-          "displayRank": 1
-        },
-        "claude-haiku-5.5|2026-12-16:Long Agentic:category_average:claude-haiku-5.5|2026-12-16": {
-          "model": "claude-haiku-5.5",
-          "score": 47.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-haiku-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 12
-        },
-        "claude-opus-5.5|2026-12-16:Long Agentic:category_average:claude-opus-5.5|2026-12-16": {
-          "model": "claude-opus-5.5",
-          "score": 72.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-opus-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 4
-        },
-        "claude-sonnet-5.5|2026-12-16:Long Agentic:category_average:claude-sonnet-5.5|2026-12-16": {
-          "model": "claude-sonnet-5.5",
-          "score": 62.5,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-sonnet-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 8
-        },
-        "deepseek-v4.1-flash-1017|2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1017|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1017",
-          "score": 38.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1017",
-          "variant": "2026-12-16",
-          "displayRank": 23
-        },
-        "deepseek-v4.1-flash-1214|2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1214|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1214",
-          "score": 45.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1214",
-          "variant": "2026-12-16",
-          "displayRank": 17
-        },
-        "ergo-1.0|2026-12-16:Long Agentic:category_average:ergo-1.0|2026-12-16": {
-          "model": "ergo-1.0",
-          "score": 43.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:ergo-1.0",
-          "variant": "2026-12-16",
-          "displayRank": 19
-        },
-        "gemini-4-carbon|2026-12-16:Long Agentic:category_average:gemini-4-carbon|2026-12-16": {
-          "model": "gemini-4-carbon",
-          "score": 71.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-carbon",
-          "variant": "2026-12-16",
-          "displayRank": 6
-        },
-        "gemini-4-hydrogen|2026-12-16:Long Agentic:category_average:gemini-4-hydrogen|2026-12-16": {
-          "model": "gemini-4-hydrogen",
-          "score": 61.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-hydrogen",
-          "variant": "2026-12-16",
-          "displayRank": 9
-        },
-        "gemini-4-neon|2026-12-16:Long Agentic:category_average:gemini-4-neon|2026-12-16": {
-          "model": "gemini-4-neon",
-          "score": 82.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-neon",
-          "variant": "2026-12-16",
-          "displayRank": 2
-        },
-        "gemini-helium|2026-12-16:Long Agentic:category_average:gemini-helium|2026-12-16": {
-          "model": "gemini-helium",
-          "score": 72.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-helium",
-          "variant": "2026-12-16",
-          "displayRank": 5
-        },
-        "glm-5.3-flash|2026-12-16:Long Agentic:category_average:glm-5.3-flash|2026-12-16": {
-          "model": "glm-5.3-flash",
-          "score": 20.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:glm-5.3-flash",
-          "variant": "2026-12-16",
-          "displayRank": 31
-        },
-        "glm-5.4|2026-12-16:Long Agentic:category_average:glm-5.4|2026-12-16": {
-          "model": "glm-5.4",
-          "score": 41.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:glm-5.4",
-          "variant": "2026-12-16",
-          "displayRank": 20
-        },
-        "gpt-6-luna|2026-12-16:Long Agentic:category_average:gpt-6-luna|2026-12-16": {
-          "model": "gpt-6-luna",
-          "score": 24.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6-luna",
-          "variant": "2026-12-16",
-          "displayRank": 28
-        },
-        "gpt-6.1-terra|2026-12-16:Long Agentic:category_average:gpt-6.1-terra|2026-12-16": {
-          "model": "gpt-6.1-terra",
-          "score": 55.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.1-terra",
-          "variant": "2026-12-16",
-          "displayRank": 10
-        },
-        "gpt-6.2-sol|2026-12-16:Long Agentic:category_average:gpt-6.2-sol|2026-12-16": {
-          "model": "gpt-6.2-sol",
-          "score": 63.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.2-sol",
-          "variant": "2026-12-16",
-          "displayRank": 7
-        },
-        "gpt-6.3-astra|2026-12-16:Long Agentic:category_average:gpt-6.3-astra|2026-12-16": {
-          "model": "gpt-6.3-astra",
-          "score": 74.4,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.3-astra",
-          "variant": "2026-12-16",
-          "displayRank": 3
-        },
-        "grok-4.7|2026-12-16:Long Agentic:category_average:grok-4.7|2026-12-16": {
-          "model": "grok-4.7",
-          "score": 45.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:grok-4.7",
-          "variant": "2026-12-16",
-          "displayRank": 18
-        },
-        "inkling-2-mini|2026-12-16:Long Agentic:category_average:inkling-2-mini|2026-12-16": {
-          "model": "inkling-2-mini",
-          "score": 18.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:inkling-2-mini",
-          "variant": "2026-12-16",
-          "displayRank": 32
-        },
-        "inkling-2-small|2026-12-16:Long Agentic:category_average:inkling-2-small|2026-12-16": {
-          "model": "inkling-2-small",
-          "score": 28.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:inkling-2-small",
-          "variant": "2026-12-16",
-          "displayRank": 26
-        },
-        "kimi-k3.1-pro|2026-12-16:Long Agentic:category_average:kimi-k3.1-pro|2026-12-16": {
-          "model": "kimi-k3.1-pro",
-          "score": 38.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:kimi-k3.1-pro",
-          "variant": "2026-12-16",
-          "displayRank": 24
-        },
-        "mimo-v2.6-pro|2026-12-16:Long Agentic:category_average:mimo-v2.6-pro|2026-12-16": {
-          "model": "mimo-v2.6-pro",
-          "score": 36.4,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:mimo-v2.6-pro",
-          "variant": "2026-12-16",
-          "displayRank": 25
-        },
-        "minimax-m3.1-flash|2026-12-16:Long Agentic:category_average:minimax-m3.1-flash|2026-12-16": {
-          "model": "minimax-m3.1-flash",
-          "score": 25.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:minimax-m3.1-flash",
-          "variant": "2026-12-16",
-          "displayRank": 27
-        },
-        "minimax-m4|2026-12-16:Long Agentic:category_average:minimax-m4|2026-12-16": {
-          "model": "minimax-m4",
-          "score": 50.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:minimax-m4",
-          "variant": "2026-12-16",
-          "displayRank": 11
-        },
-        "mistral-5-flash|2026-12-16:Long Agentic:category_average:mistral-5-flash|2026-12-16": {
-          "model": "mistral-5-flash",
-          "score": 46.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-5-flash",
-          "variant": "2026-12-16",
-          "displayRank": 15
-        },
-        "mistral-5-nano|2026-12-16:Long Agentic:category_average:mistral-5-nano|2026-12-16": {
-          "model": "mistral-5-nano",
-          "score": 39.5,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-5-nano",
-          "variant": "2026-12-16",
-          "displayRank": 22
-        },
-        "mistral-large-4-0|2026-12-16:Long Agentic:category_average:mistral-large-4-0|2026-12-16": {
-          "model": "mistral-large-4-0",
-          "score": 24.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-large-4-0",
-          "variant": "2026-12-16",
-          "displayRank": 29
-        },
-        "muse-ember-1.1|2026-12-16:Long Agentic:category_average:muse-ember-1.1|2026-12-16": {
-          "model": "muse-ember-1.1",
-          "score": 40.1,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-ember-1.1",
-          "variant": "2026-12-16",
-          "displayRank": 21
-        },
-        "muse-spark-1.3|2026-12-16:Long Agentic:category_average:muse-spark-1.3|2026-12-16": {
-          "model": "muse-spark-1.3",
-          "score": 47.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-spark-1.3",
-          "variant": "2026-12-16",
-          "displayRank": 13
-        },
-        "muse-wonder-1.0|2026-12-16:Long Agentic:category_average:muse-wonder-1.0|2026-12-16": {
-          "model": "muse-wonder-1.0",
-          "score": 46.2,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-wonder-1.0",
-          "variant": "2026-12-16",
-          "displayRank": 16
-        },
-        "nemotron-super-vl-3.5-nvfp4|2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
-          "model": "nemotron-super-vl-3.5-nvfp4",
-          "score": 11.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5-nvfp4",
-          "variant": "2026-12-16",
-          "displayRank": 34
-        },
-        "nemotron-super-vl-3.5|2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5|2026-12-16": {
-          "model": "nemotron-super-vl-3.5",
-          "score": 12.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5",
-          "variant": "2026-12-16",
-          "displayRank": 33
-        },
-        "qwen4-35b-a3b|2026-12-16:Long Agentic:category_average:qwen4-35b-a3b|2026-12-16": {
-          "model": "qwen4-35b-a3b",
-          "score": 24.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:qwen4-35b-a3b",
-          "variant": "2026-12-16",
-          "displayRank": 30
-        },
-        "qwen4-max|2026-12-16:Long Agentic:category_average:qwen4-max|2026-12-16": {
-          "model": "qwen4-max",
-          "score": 46.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Long Agentic:category_average:qwen4-max",
-          "variant": "2026-12-16",
-          "displayRank": 14
-        }
-      }
-    },
-    "livebench_browser": {
-      "runtimeId": "livebench_browser",
-      "familyId": "livebench",
-      "title": "LiveBench Browser",
-      "release": "2026-12-16",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "source": {
-        "benchmark_id": "livebench_browser",
-        "status": "enabled",
-        "source_name": "LiveBench Browser dated official leaderboard CSV",
-        "organization": "LiveBench",
-        "source_type": "official_site_dated_csv",
-        "official_url": "https://livebench.ai/",
-        "endpoint": "https://livebench.ai/",
-        "raw_base_url": "https://livebench.ai",
-        "asset_layout": "release_directory",
-        "fetch_method": "GET",
-        "update_frequency": "release_based",
-        "requires_auth": false,
-        "category_selector": "browser",
-        "evidence_url": "https://livebench.ai/",
-        "release_tracking": "dated_table_and_categories_files",
-        "hash_required": true,
-        "notes": "Official LiveBench 2.0 suite Browser; multi-step tasks completed through a real browser. Added by 2.0, replacing the v1 Language suite."
-      },
-      "records": {
-        "claude-fable-5.2|2026-12-16:Browser:category_average:claude-fable-5.2|2026-12-16": {
-          "model": "claude-fable-5.2",
-          "score": 86.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:claude-fable-5.2",
-          "variant": "2026-12-16",
-          "displayRank": 8
-        },
-        "claude-haiku-5.5|2026-12-16:Browser:category_average:claude-haiku-5.5|2026-12-16": {
-          "model": "claude-haiku-5.5",
-          "score": 69.5,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:claude-haiku-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 18
-        },
-        "claude-opus-5.5|2026-12-16:Browser:category_average:claude-opus-5.5|2026-12-16": {
-          "model": "claude-opus-5.5",
-          "score": 88.4,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:claude-opus-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 6
-        },
-        "claude-sonnet-5.5|2026-12-16:Browser:category_average:claude-sonnet-5.5|2026-12-16": {
-          "model": "claude-sonnet-5.5",
-          "score": 89.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:claude-sonnet-5.5",
-          "variant": "2026-12-16",
-          "displayRank": 5
-        },
-        "deepseek-v4.1-flash-1017|2026-12-16:Browser:category_average:deepseek-v4.1-flash-1017|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1017",
-          "score": 67.2,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:deepseek-v4.1-flash-1017",
-          "variant": "2026-12-16",
-          "displayRank": 20
-        },
-        "deepseek-v4.1-flash-1214|2026-12-16:Browser:category_average:deepseek-v4.1-flash-1214|2026-12-16": {
-          "model": "deepseek-v4.1-flash-1214",
-          "score": 70.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:deepseek-v4.1-flash-1214",
-          "variant": "2026-12-16",
-          "displayRank": 15
-        },
-        "ergo-1.0|2026-12-16:Browser:category_average:ergo-1.0|2026-12-16": {
-          "model": "ergo-1.0",
-          "score": 0.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:ergo-1.0",
-          "variant": "2026-12-16",
-          "displayRank": 34
-        },
-        "gemini-4-carbon|2026-12-16:Browser:category_average:gemini-4-carbon|2026-12-16": {
-          "model": "gemini-4-carbon",
-          "score": 80.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-carbon",
-          "variant": "2026-12-16",
-          "displayRank": 11
-        },
-        "gemini-4-hydrogen|2026-12-16:Browser:category_average:gemini-4-hydrogen|2026-12-16": {
-          "model": "gemini-4-hydrogen",
-          "score": 77.1,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-hydrogen",
-          "variant": "2026-12-16",
-          "displayRank": 13
-        },
-        "gemini-4-neon|2026-12-16:Browser:category_average:gemini-4-neon|2026-12-16": {
-          "model": "gemini-4-neon",
-          "score": 95.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gemini-4-neon",
-          "variant": "2026-12-16",
-          "displayRank": 3
-        },
-        "gemini-helium|2026-12-16:Browser:category_average:gemini-helium|2026-12-16": {
-          "model": "gemini-helium",
-          "score": 96.1,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gemini-helium",
-          "variant": "2026-12-16",
-          "displayRank": 2
-        },
-        "glm-5.3-flash|2026-12-16:Browser:category_average:glm-5.3-flash|2026-12-16": {
-          "model": "glm-5.3-flash",
-          "score": 59.8,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:glm-5.3-flash",
-          "variant": "2026-12-16",
-          "displayRank": 24
-        },
-        "glm-5.4|2026-12-16:Browser:category_average:glm-5.4|2026-12-16": {
-          "model": "glm-5.4",
-          "score": 64.5,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:glm-5.4",
-          "variant": "2026-12-16",
-          "displayRank": 21
-        },
-        "gpt-6-luna|2026-12-16:Browser:category_average:gpt-6-luna|2026-12-16": {
-          "model": "gpt-6-luna",
-          "score": 70.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6-luna",
-          "variant": "2026-12-16",
-          "displayRank": 16
-        },
-        "gpt-6.1-terra|2026-12-16:Browser:category_average:gpt-6.1-terra|2026-12-16": {
-          "model": "gpt-6.1-terra",
-          "score": 93.1,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.1-terra",
-          "variant": "2026-12-16",
-          "displayRank": 4
-        },
-        "gpt-6.2-sol|2026-12-16:Browser:category_average:gpt-6.2-sol|2026-12-16": {
-          "model": "gpt-6.2-sol",
-          "score": 88.2,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.2-sol",
-          "variant": "2026-12-16",
-          "displayRank": 7
-        },
-        "gpt-6.3-astra|2026-12-16:Browser:category_average:gpt-6.3-astra|2026-12-16": {
-          "model": "gpt-6.3-astra",
-          "score": 96.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:gpt-6.3-astra",
-          "variant": "2026-12-16",
-          "displayRank": 1
-        },
-        "grok-4.7|2026-12-16:Browser:category_average:grok-4.7|2026-12-16": {
-          "model": "grok-4.7",
-          "score": 49.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:grok-4.7",
-          "variant": "2026-12-16",
-          "displayRank": 27
-        },
-        "inkling-2-mini|2026-12-16:Browser:category_average:inkling-2-mini|2026-12-16": {
-          "model": "inkling-2-mini",
-          "score": 35.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:inkling-2-mini",
-          "variant": "2026-12-16",
-          "displayRank": 29
-        },
-        "inkling-2-small|2026-12-16:Browser:category_average:inkling-2-small|2026-12-16": {
-          "model": "inkling-2-small",
-          "score": 37.1,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:inkling-2-small",
-          "variant": "2026-12-16",
-          "displayRank": 28
-        },
-        "kimi-k3.1-pro|2026-12-16:Browser:category_average:kimi-k3.1-pro|2026-12-16": {
-          "model": "kimi-k3.1-pro",
-          "score": 75.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:kimi-k3.1-pro",
-          "variant": "2026-12-16",
-          "displayRank": 14
-        },
-        "mimo-v2.6-pro|2026-12-16:Browser:category_average:mimo-v2.6-pro|2026-12-16": {
-          "model": "mimo-v2.6-pro",
-          "score": 77.3,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:mimo-v2.6-pro",
-          "variant": "2026-12-16",
-          "displayRank": 12
-        },
-        "minimax-m3.1-flash|2026-12-16:Browser:category_average:minimax-m3.1-flash|2026-12-16": {
-          "model": "minimax-m3.1-flash",
-          "score": 80.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:minimax-m3.1-flash",
-          "variant": "2026-12-16",
-          "displayRank": 10
-        },
-        "minimax-m4|2026-12-16:Browser:category_average:minimax-m4|2026-12-16": {
-          "model": "minimax-m4",
-          "score": 68.5,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:minimax-m4",
-          "variant": "2026-12-16",
-          "displayRank": 19
-        },
-        "mistral-5-flash|2026-12-16:Browser:category_average:mistral-5-flash|2026-12-16": {
-          "model": "mistral-5-flash",
-          "score": 69.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:mistral-5-flash",
-          "variant": "2026-12-16",
-          "displayRank": 17
-        },
-        "mistral-5-nano|2026-12-16:Browser:category_average:mistral-5-nano|2026-12-16": {
-          "model": "mistral-5-nano",
-          "score": 58.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:mistral-5-nano",
-          "variant": "2026-12-16",
-          "displayRank": 25
-        },
-        "mistral-large-4-0|2026-12-16:Browser:category_average:mistral-large-4-0|2026-12-16": {
-          "model": "mistral-large-4-0",
-          "score": 17.4,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:mistral-large-4-0",
-          "variant": "2026-12-16",
-          "displayRank": 33
-        },
-        "muse-ember-1.1|2026-12-16:Browser:category_average:muse-ember-1.1|2026-12-16": {
-          "model": "muse-ember-1.1",
-          "score": 63.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:muse-ember-1.1",
-          "variant": "2026-12-16",
-          "displayRank": 22
-        },
-        "muse-spark-1.3|2026-12-16:Browser:category_average:muse-spark-1.3|2026-12-16": {
-          "model": "muse-spark-1.3",
-          "score": 30.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:muse-spark-1.3",
-          "variant": "2026-12-16",
-          "displayRank": 30
-        },
-        "muse-wonder-1.0|2026-12-16:Browser:category_average:muse-wonder-1.0|2026-12-16": {
-          "model": "muse-wonder-1.0",
-          "score": 60.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:muse-wonder-1.0",
-          "variant": "2026-12-16",
-          "displayRank": 23
-        },
-        "nemotron-super-vl-3.5-nvfp4|2026-12-16:Browser:category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
-          "model": "nemotron-super-vl-3.5-nvfp4",
-          "score": 18.0,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:nemotron-super-vl-3.5-nvfp4",
-          "variant": "2026-12-16",
-          "displayRank": 32
-        },
-        "nemotron-super-vl-3.5|2026-12-16:Browser:category_average:nemotron-super-vl-3.5|2026-12-16": {
-          "model": "nemotron-super-vl-3.5",
-          "score": 21.6,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:nemotron-super-vl-3.5",
-          "variant": "2026-12-16",
-          "displayRank": 31
-        },
-        "qwen4-35b-a3b|2026-12-16:Browser:category_average:qwen4-35b-a3b|2026-12-16": {
-          "model": "qwen4-35b-a3b",
-          "score": 49.9,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:qwen4-35b-a3b",
-          "variant": "2026-12-16",
-          "displayRank": 26
-        },
-        "qwen4-max|2026-12-16:Browser:category_average:qwen4-max|2026-12-16": {
-          "model": "qwen4-max",
-          "score": 80.7,
-          "rank": null,
-          "comparisonKey": "2026-12-16:Browser:category_average:qwen4-max",
-          "variant": "2026-12-16",
-          "displayRank": 9
-        }
-      }
-    },
     "livebench_coding": {
       "runtimeId": "livebench_coding",
       "familyId": "livebench",
@@ -1503,6 +903,306 @@
         }
       }
     },
+    "livebench_overall": {
+      "runtimeId": "livebench_overall",
+      "familyId": "livebench",
+      "title": "LiveBench Overall",
+      "release": "2026-12-16",
+      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
+      "source": {
+        "benchmark_id": "livebench_overall",
+        "status": "enabled",
+        "source_name": "LiveBench dated official leaderboard CSV",
+        "organization": "LiveBench",
+        "source_type": "official_site_dated_csv",
+        "official_url": "https://livebench.ai/",
+        "endpoint": "https://livebench.ai/",
+        "raw_base_url": "https://livebench.ai",
+        "asset_layout": "release_directory",
+        "fetch_method": "GET",
+        "update_frequency": "release_based",
+        "requires_auth": false,
+        "category_selector": "overall",
+        "evidence_url": "https://livebench.ai/",
+        "release_tracking": "dated_table_and_categories_files",
+        "hash_required": true,
+        "notes": "LiveBench 2.0. Overall is the arithmetic mean of the suite scores available for a model, so every suite counts equally; no rank is inferred. Release discovery reads the official site app bundle; paired CSV and taxonomy JSON are fetched from data/<release>/ with no stale fallback."
+      },
+      "records": {
+        "claude-fable-5.2|2026-12-16:overall:weighted_category_average:claude-fable-5.2|2026-12-16": {
+          "model": "claude-fable-5.2",
+          "score": 85.11666666666666,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-fable-5.2",
+          "variant": "2026-12-16",
+          "displayRank": 2
+        },
+        "claude-haiku-5.5|2026-12-16:overall:weighted_category_average:claude-haiku-5.5|2026-12-16": {
+          "model": "claude-haiku-5.5",
+          "score": 67.53888888888889,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-haiku-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 17
+        },
+        "claude-opus-5.5|2026-12-16:overall:weighted_category_average:claude-opus-5.5|2026-12-16": {
+          "model": "claude-opus-5.5",
+          "score": 82.34444444444445,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-opus-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 4
+        },
+        "claude-sonnet-5.5|2026-12-16:overall:weighted_category_average:claude-sonnet-5.5|2026-12-16": {
+          "model": "claude-sonnet-5.5",
+          "score": 75.37777777777778,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:claude-sonnet-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 10
+        },
+        "deepseek-v4.1-flash-1017|2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1017|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1017",
+          "score": 67.60555555555555,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1017",
+          "variant": "2026-12-16",
+          "displayRank": 16
+        },
+        "deepseek-v4.1-flash-1214|2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1214|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1214",
+          "score": 70.24444444444445,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:deepseek-v4.1-flash-1214",
+          "variant": "2026-12-16",
+          "displayRank": 11
+        },
+        "ergo-1.0|2026-12-16:overall:weighted_category_average:ergo-1.0|2026-12-16": {
+          "model": "ergo-1.0",
+          "score": 60.45000000000001,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:ergo-1.0",
+          "variant": "2026-12-16",
+          "displayRank": 27
+        },
+        "gemini-4-carbon|2026-12-16:overall:weighted_category_average:gemini-4-carbon|2026-12-16": {
+          "model": "gemini-4-carbon",
+          "score": 82.15,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-carbon",
+          "variant": "2026-12-16",
+          "displayRank": 5
+        },
+        "gemini-4-hydrogen|2026-12-16:overall:weighted_category_average:gemini-4-hydrogen|2026-12-16": {
+          "model": "gemini-4-hydrogen",
+          "score": 75.43333333333334,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-hydrogen",
+          "variant": "2026-12-16",
+          "displayRank": 9
+        },
+        "gemini-4-neon|2026-12-16:overall:weighted_category_average:gemini-4-neon|2026-12-16": {
+          "model": "gemini-4-neon",
+          "score": 85.69444444444444,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-4-neon",
+          "variant": "2026-12-16",
+          "displayRank": 1
+        },
+        "gemini-helium|2026-12-16:overall:weighted_category_average:gemini-helium|2026-12-16": {
+          "model": "gemini-helium",
+          "score": 80.92222222222223,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gemini-helium",
+          "variant": "2026-12-16",
+          "displayRank": 6
+        },
+        "glm-5.3-flash|2026-12-16:overall:weighted_category_average:glm-5.3-flash|2026-12-16": {
+          "model": "glm-5.3-flash",
+          "score": 59.416666666666664,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:glm-5.3-flash",
+          "variant": "2026-12-16",
+          "displayRank": 28
+        },
+        "glm-5.4|2026-12-16:overall:weighted_category_average:glm-5.4|2026-12-16": {
+          "model": "glm-5.4",
+          "score": 66.08888888888889,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:glm-5.4",
+          "variant": "2026-12-16",
+          "displayRank": 20
+        },
+        "gpt-6-luna|2026-12-16:overall:weighted_category_average:gpt-6-luna|2026-12-16": {
+          "model": "gpt-6-luna",
+          "score": 58.300000000000004,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6-luna",
+          "variant": "2026-12-16",
+          "displayRank": 29
+        },
+        "gpt-6.1-terra|2026-12-16:overall:weighted_category_average:gpt-6.1-terra|2026-12-16": {
+          "model": "gpt-6.1-terra",
+          "score": 76.87222222222222,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.1-terra",
+          "variant": "2026-12-16",
+          "displayRank": 8
+        },
+        "gpt-6.2-sol|2026-12-16:overall:weighted_category_average:gpt-6.2-sol|2026-12-16": {
+          "model": "gpt-6.2-sol",
+          "score": 79.95555555555556,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.2-sol",
+          "variant": "2026-12-16",
+          "displayRank": 7
+        },
+        "gpt-6.3-astra|2026-12-16:overall:weighted_category_average:gpt-6.3-astra|2026-12-16": {
+          "model": "gpt-6.3-astra",
+          "score": 85.03333333333333,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:gpt-6.3-astra",
+          "variant": "2026-12-16",
+          "displayRank": 3
+        },
+        "grok-4.7|2026-12-16:overall:weighted_category_average:grok-4.7|2026-12-16": {
+          "model": "grok-4.7",
+          "score": 64.17222222222222,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:grok-4.7",
+          "variant": "2026-12-16",
+          "displayRank": 23
+        },
+        "inkling-2-mini|2026-12-16:overall:weighted_category_average:inkling-2-mini|2026-12-16": {
+          "model": "inkling-2-mini",
+          "score": 52.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:inkling-2-mini",
+          "variant": "2026-12-16",
+          "displayRank": 32
+        },
+        "inkling-2-small|2026-12-16:overall:weighted_category_average:inkling-2-small|2026-12-16": {
+          "model": "inkling-2-small",
+          "score": 61.338888888888896,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:inkling-2-small",
+          "variant": "2026-12-16",
+          "displayRank": 25
+        },
+        "kimi-k3.1-pro|2026-12-16:overall:weighted_category_average:kimi-k3.1-pro|2026-12-16": {
+          "model": "kimi-k3.1-pro",
+          "score": 66.28333333333335,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:kimi-k3.1-pro",
+          "variant": "2026-12-16",
+          "displayRank": 19
+        },
+        "mimo-v2.6-pro|2026-12-16:overall:weighted_category_average:mimo-v2.6-pro|2026-12-16": {
+          "model": "mimo-v2.6-pro",
+          "score": 62.227777777777774,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:mimo-v2.6-pro",
+          "variant": "2026-12-16",
+          "displayRank": 24
+        },
+        "minimax-m3.1-flash|2026-12-16:overall:weighted_category_average:minimax-m3.1-flash|2026-12-16": {
+          "model": "minimax-m3.1-flash",
+          "score": 61.21666666666667,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:minimax-m3.1-flash",
+          "variant": "2026-12-16",
+          "displayRank": 26
+        },
+        "minimax-m4|2026-12-16:overall:weighted_category_average:minimax-m4|2026-12-16": {
+          "model": "minimax-m4",
+          "score": 69.88888888888889,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:minimax-m4",
+          "variant": "2026-12-16",
+          "displayRank": 13
+        },
+        "mistral-5-flash|2026-12-16:overall:weighted_category_average:mistral-5-flash|2026-12-16": {
+          "model": "mistral-5-flash",
+          "score": 69.96666666666667,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-5-flash",
+          "variant": "2026-12-16",
+          "displayRank": 12
+        },
+        "mistral-5-nano|2026-12-16:overall:weighted_category_average:mistral-5-nano|2026-12-16": {
+          "model": "mistral-5-nano",
+          "score": 64.55,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-5-nano",
+          "variant": "2026-12-16",
+          "displayRank": 22
+        },
+        "mistral-large-4-0|2026-12-16:overall:weighted_category_average:mistral-large-4-0|2026-12-16": {
+          "model": "mistral-large-4-0",
+          "score": 57.00555555555555,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:mistral-large-4-0",
+          "variant": "2026-12-16",
+          "displayRank": 31
+        },
+        "muse-ember-1.1|2026-12-16:overall:weighted_category_average:muse-ember-1.1|2026-12-16": {
+          "model": "muse-ember-1.1",
+          "score": 66.29444444444444,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-ember-1.1",
+          "variant": "2026-12-16",
+          "displayRank": 18
+        },
+        "muse-spark-1.3|2026-12-16:overall:weighted_category_average:muse-spark-1.3|2026-12-16": {
+          "model": "muse-spark-1.3",
+          "score": 65.32222222222222,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-spark-1.3",
+          "variant": "2026-12-16",
+          "displayRank": 21
+        },
+        "muse-wonder-1.0|2026-12-16:overall:weighted_category_average:muse-wonder-1.0|2026-12-16": {
+          "model": "muse-wonder-1.0",
+          "score": 67.76666666666667,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:muse-wonder-1.0",
+          "variant": "2026-12-16",
+          "displayRank": 15
+        },
+        "nemotron-super-vl-3.5-nvfp4|2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
+          "model": "nemotron-super-vl-3.5-nvfp4",
+          "score": 39.28333333333333,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5-nvfp4",
+          "variant": "2026-12-16",
+          "displayRank": 34
+        },
+        "nemotron-super-vl-3.5|2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5|2026-12-16": {
+          "model": "nemotron-super-vl-3.5",
+          "score": 43.67222222222222,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:nemotron-super-vl-3.5",
+          "variant": "2026-12-16",
+          "displayRank": 33
+        },
+        "qwen4-35b-a3b|2026-12-16:overall:weighted_category_average:qwen4-35b-a3b|2026-12-16": {
+          "model": "qwen4-35b-a3b",
+          "score": 57.361111111111114,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:qwen4-35b-a3b",
+          "variant": "2026-12-16",
+          "displayRank": 30
+        },
+        "qwen4-max|2026-12-16:overall:weighted_category_average:qwen4-max|2026-12-16": {
+          "model": "qwen4-max",
+          "score": 69.32777777777778,
+          "rank": null,
+          "comparisonKey": "2026-12-16:overall:weighted_category_average:qwen4-max",
+          "variant": "2026-12-16",
+          "displayRank": 14
+        }
+      }
+    },
     "livebench_reasoning": {
       "runtimeId": "livebench_reasoning",
       "familyId": "livebench",
@@ -1800,6 +1500,306 @@
           "comparisonKey": "2026-12-16:Reasoning:category_average:qwen4-max",
           "variant": "2026-12-16",
           "displayRank": 2
+        }
+      }
+    },
+    "livebench_long_horizon": {
+      "runtimeId": "livebench_long_horizon",
+      "familyId": "livebench",
+      "title": "LiveBench Long Agentic",
+      "release": "2026-12-16",
+      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
+      "source": {
+        "benchmark_id": "livebench_long_horizon",
+        "status": "enabled",
+        "source_name": "LiveBench Long-Horizon dated official leaderboard CSV",
+        "organization": "LiveBench",
+        "source_type": "official_site_dated_csv",
+        "official_url": "https://livebench.ai/",
+        "endpoint": "https://livebench.ai/",
+        "raw_base_url": "https://livebench.ai",
+        "asset_layout": "release_directory",
+        "fetch_method": "GET",
+        "update_frequency": "release_based",
+        "requires_auth": false,
+        "category_selector": "long_horizon",
+        "evidence_url": "https://livebench.ai/",
+        "release_tracking": "dated_table_and_categories_files",
+        "hash_required": true,
+        "notes": "Official LiveBench 2.0 suite Long-Horizon, introduced by 2.0; the v1 Mathematics suite no longer exists in this taxonomy."
+      },
+      "records": {
+        "claude-fable-5.2|2026-12-16:Long Agentic:category_average:claude-fable-5.2|2026-12-16": {
+          "model": "claude-fable-5.2",
+          "score": 82.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-fable-5.2",
+          "variant": "2026-12-16",
+          "displayRank": 1
+        },
+        "claude-haiku-5.5|2026-12-16:Long Agentic:category_average:claude-haiku-5.5|2026-12-16": {
+          "model": "claude-haiku-5.5",
+          "score": 47.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-haiku-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 12
+        },
+        "claude-opus-5.5|2026-12-16:Long Agentic:category_average:claude-opus-5.5|2026-12-16": {
+          "model": "claude-opus-5.5",
+          "score": 72.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-opus-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 4
+        },
+        "claude-sonnet-5.5|2026-12-16:Long Agentic:category_average:claude-sonnet-5.5|2026-12-16": {
+          "model": "claude-sonnet-5.5",
+          "score": 62.5,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:claude-sonnet-5.5",
+          "variant": "2026-12-16",
+          "displayRank": 8
+        },
+        "deepseek-v4.1-flash-1017|2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1017|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1017",
+          "score": 38.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1017",
+          "variant": "2026-12-16",
+          "displayRank": 23
+        },
+        "deepseek-v4.1-flash-1214|2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1214|2026-12-16": {
+          "model": "deepseek-v4.1-flash-1214",
+          "score": 45.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:deepseek-v4.1-flash-1214",
+          "variant": "2026-12-16",
+          "displayRank": 17
+        },
+        "ergo-1.0|2026-12-16:Long Agentic:category_average:ergo-1.0|2026-12-16": {
+          "model": "ergo-1.0",
+          "score": 43.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:ergo-1.0",
+          "variant": "2026-12-16",
+          "displayRank": 19
+        },
+        "gemini-4-carbon|2026-12-16:Long Agentic:category_average:gemini-4-carbon|2026-12-16": {
+          "model": "gemini-4-carbon",
+          "score": 71.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-carbon",
+          "variant": "2026-12-16",
+          "displayRank": 6
+        },
+        "gemini-4-hydrogen|2026-12-16:Long Agentic:category_average:gemini-4-hydrogen|2026-12-16": {
+          "model": "gemini-4-hydrogen",
+          "score": 61.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-hydrogen",
+          "variant": "2026-12-16",
+          "displayRank": 9
+        },
+        "gemini-4-neon|2026-12-16:Long Agentic:category_average:gemini-4-neon|2026-12-16": {
+          "model": "gemini-4-neon",
+          "score": 82.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-4-neon",
+          "variant": "2026-12-16",
+          "displayRank": 2
+        },
+        "gemini-helium|2026-12-16:Long Agentic:category_average:gemini-helium|2026-12-16": {
+          "model": "gemini-helium",
+          "score": 72.0,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gemini-helium",
+          "variant": "2026-12-16",
+          "displayRank": 5
+        },
+        "glm-5.3-flash|2026-12-16:Long Agentic:category_average:glm-5.3-flash|2026-12-16": {
+          "model": "glm-5.3-flash",
+          "score": 20.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:glm-5.3-flash",
+          "variant": "2026-12-16",
+          "displayRank": 31
+        },
+        "glm-5.4|2026-12-16:Long Agentic:category_average:glm-5.4|2026-12-16": {
+          "model": "glm-5.4",
+          "score": 41.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:glm-5.4",
+          "variant": "2026-12-16",
+          "displayRank": 20
+        },
+        "gpt-6-luna|2026-12-16:Long Agentic:category_average:gpt-6-luna|2026-12-16": {
+          "model": "gpt-6-luna",
+          "score": 24.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6-luna",
+          "variant": "2026-12-16",
+          "displayRank": 28
+        },
+        "gpt-6.1-terra|2026-12-16:Long Agentic:category_average:gpt-6.1-terra|2026-12-16": {
+          "model": "gpt-6.1-terra",
+          "score": 55.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.1-terra",
+          "variant": "2026-12-16",
+          "displayRank": 10
+        },
+        "gpt-6.2-sol|2026-12-16:Long Agentic:category_average:gpt-6.2-sol|2026-12-16": {
+          "model": "gpt-6.2-sol",
+          "score": 63.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.2-sol",
+          "variant": "2026-12-16",
+          "displayRank": 7
+        },
+        "gpt-6.3-astra|2026-12-16:Long Agentic:category_average:gpt-6.3-astra|2026-12-16": {
+          "model": "gpt-6.3-astra",
+          "score": 74.4,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:gpt-6.3-astra",
+          "variant": "2026-12-16",
+          "displayRank": 3
+        },
+        "grok-4.7|2026-12-16:Long Agentic:category_average:grok-4.7|2026-12-16": {
+          "model": "grok-4.7",
+          "score": 45.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:grok-4.7",
+          "variant": "2026-12-16",
+          "displayRank": 18
+        },
+        "inkling-2-mini|2026-12-16:Long Agentic:category_average:inkling-2-mini|2026-12-16": {
+          "model": "inkling-2-mini",
+          "score": 18.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:inkling-2-mini",
+          "variant": "2026-12-16",
+          "displayRank": 32
+        },
+        "inkling-2-small|2026-12-16:Long Agentic:category_average:inkling-2-small|2026-12-16": {
+          "model": "inkling-2-small",
+          "score": 28.8,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:inkling-2-small",
+          "variant": "2026-12-16",
+          "displayRank": 26
+        },
+        "kimi-k3.1-pro|2026-12-16:Long Agentic:category_average:kimi-k3.1-pro|2026-12-16": {
+          "model": "kimi-k3.1-pro",
+          "score": 38.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:kimi-k3.1-pro",
+          "variant": "2026-12-16",
+          "displayRank": 24
+        },
+        "mimo-v2.6-pro|2026-12-16:Long Agentic:category_average:mimo-v2.6-pro|2026-12-16": {
+          "model": "mimo-v2.6-pro",
+          "score": 36.4,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:mimo-v2.6-pro",
+          "variant": "2026-12-16",
+          "displayRank": 25
+        },
+        "minimax-m3.1-flash|2026-12-16:Long Agentic:category_average:minimax-m3.1-flash|2026-12-16": {
+          "model": "minimax-m3.1-flash",
+          "score": 25.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:minimax-m3.1-flash",
+          "variant": "2026-12-16",
+          "displayRank": 27
+        },
+        "minimax-m4|2026-12-16:Long Agentic:category_average:minimax-m4|2026-12-16": {
+          "model": "minimax-m4",
+          "score": 50.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:minimax-m4",
+          "variant": "2026-12-16",
+          "displayRank": 11
+        },
+        "mistral-5-flash|2026-12-16:Long Agentic:category_average:mistral-5-flash|2026-12-16": {
+          "model": "mistral-5-flash",
+          "score": 46.3,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-5-flash",
+          "variant": "2026-12-16",
+          "displayRank": 15
+        },
+        "mistral-5-nano|2026-12-16:Long Agentic:category_average:mistral-5-nano|2026-12-16": {
+          "model": "mistral-5-nano",
+          "score": 39.5,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-5-nano",
+          "variant": "2026-12-16",
+          "displayRank": 22
+        },
+        "mistral-large-4-0|2026-12-16:Long Agentic:category_average:mistral-large-4-0|2026-12-16": {
+          "model": "mistral-large-4-0",
+          "score": 24.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:mistral-large-4-0",
+          "variant": "2026-12-16",
+          "displayRank": 29
+        },
+        "muse-ember-1.1|2026-12-16:Long Agentic:category_average:muse-ember-1.1|2026-12-16": {
+          "model": "muse-ember-1.1",
+          "score": 40.1,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-ember-1.1",
+          "variant": "2026-12-16",
+          "displayRank": 21
+        },
+        "muse-spark-1.3|2026-12-16:Long Agentic:category_average:muse-spark-1.3|2026-12-16": {
+          "model": "muse-spark-1.3",
+          "score": 47.9,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-spark-1.3",
+          "variant": "2026-12-16",
+          "displayRank": 13
+        },
+        "muse-wonder-1.0|2026-12-16:Long Agentic:category_average:muse-wonder-1.0|2026-12-16": {
+          "model": "muse-wonder-1.0",
+          "score": 46.2,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:muse-wonder-1.0",
+          "variant": "2026-12-16",
+          "displayRank": 16
+        },
+        "nemotron-super-vl-3.5-nvfp4|2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5-nvfp4|2026-12-16": {
+          "model": "nemotron-super-vl-3.5-nvfp4",
+          "score": 11.0,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5-nvfp4",
+          "variant": "2026-12-16",
+          "displayRank": 34
+        },
+        "nemotron-super-vl-3.5|2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5|2026-12-16": {
+          "model": "nemotron-super-vl-3.5",
+          "score": 12.0,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:nemotron-super-vl-3.5",
+          "variant": "2026-12-16",
+          "displayRank": 33
+        },
+        "qwen4-35b-a3b|2026-12-16:Long Agentic:category_average:qwen4-35b-a3b|2026-12-16": {
+          "model": "qwen4-35b-a3b",
+          "score": 24.7,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:qwen4-35b-a3b",
+          "variant": "2026-12-16",
+          "displayRank": 30
+        },
+        "qwen4-max|2026-12-16:Long Agentic:category_average:qwen4-max|2026-12-16": {
+          "model": "qwen4-max",
+          "score": 46.6,
+          "rank": null,
+          "comparisonKey": "2026-12-16:Long Agentic:category_average:qwen4-max",
+          "variant": "2026-12-16",
+          "displayRank": 14
         }
       }
     },
@@ -2403,264 +2403,6 @@
         }
       }
     },
-    "artificial_analysis_intelligence_index": {
-      "runtimeId": "aa_intelligence_index",
-      "familyId": "aa",
-      "title": "Artificial Analysis Intelligence Index",
-      "release": "v5.1",
-      "contentHash": "161d78285dbccf87c3dc3d14e8e23dfddb2e5eeb9a857a6844106de78abbc3a8",
-      "source": {
-        "benchmark_id": "artificial_analysis_intelligence_index",
-        "status": "enabled",
-        "source_name": "Artificial Analysis Intelligence Index official public page",
-        "organization": "Artificial Analysis",
-        "source_type": "official_page_endpoint",
-        "official_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "endpoint": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "fetch_method": "GET",
-        "update_frequency": "daily",
-        "requires_auth": false,
-        "evaluation_field": "Artificial Analysis Intelligence Index: Score",
-        "evidence_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "release_tracking": "official_index_heading",
-        "hash_required": true,
-        "notes": "Discover the official index release from its heading; require the verified numeric score field and preserve release identity."
-      },
-      "records": {
-        "Claude Fable 5.2 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Fable 5.2 (Max, Default Fallback)|v5.1": {
-          "model": "Claude Fable 5.2 (Max, Default Fallback)",
-          "score": 61.6210085199667,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Fable 5.2 (Max, Default Fallback)",
-          "variant": "v5.1",
-          "displayRank": 1
-        },
-        "GPT-6.3 Astra (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.3 Astra (Max)|v5.1": {
-          "model": "GPT-6.3 Astra (Max)",
-          "score": 61.4582919833131,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.3 Astra (Max)",
-          "variant": "v5.1",
-          "displayRank": 2
-        },
-        "Gemini 4 Neon (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Neon (Xhigh)|v5.1": {
-          "model": "Gemini 4 Neon (Xhigh)",
-          "score": 59.1047350754494,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Neon (Xhigh)",
-          "variant": "v5.1",
-          "displayRank": 3
-        },
-        "Claude Opus 5.5 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Opus 5.5 (Max, Default Fallback)|v5.1": {
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 55.1326026904028,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Opus 5.5 (Max, Default Fallback)",
-          "variant": "v5.1",
-          "displayRank": 4
-        },
-        "Gemini 4 Carbon (High)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Carbon (High)|v5.1": {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 55.1224907887534,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Carbon (High)",
-          "variant": "v5.1",
-          "displayRank": 5
-        },
-        "Gemini Helium (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini Helium (Xhigh)|v5.1": {
-          "model": "Gemini Helium (Xhigh)",
-          "score": 54.7610961734445,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini Helium (Xhigh)",
-          "variant": "v5.1",
-          "displayRank": 6
-        },
-        "GPT-6.2 Sol (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.2 Sol (Max)|v5.1": {
-          "model": "GPT-6.2 Sol (Max)",
-          "score": 53.8089402758824,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.2 Sol (Max)",
-          "variant": "v5.1",
-          "displayRank": 7
-        },
-        "Claude Sonnet 5.5 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Sonnet 5.5 (Max, Default Fallback)|v5.1": {
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 51.9579804656421,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Sonnet 5.5 (Max, Default Fallback)",
-          "variant": "v5.1",
-          "displayRank": 8
-        },
-        "GPT-6.1 Terra (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.1 Terra (Max)|v5.1": {
-          "model": "GPT-6.1 Terra (Max)",
-          "score": 46.9858536044553,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.1 Terra (Max)",
-          "variant": "v5.1",
-          "displayRank": 9
-        },
-        "Muse Wonder Full (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder Full (Max)|v5.1": {
-          "model": "Muse Wonder Full (Max)",
-          "score": 46.4893123212574,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder Full (Max)",
-          "variant": "v5.1",
-          "displayRank": 10
-        },
-        "Kimi K3.1 Pro|v5.1:Artificial Analysis Intelligence Index: Score:Kimi K3.1 Pro|v5.1": {
-          "model": "Kimi K3.1 Pro",
-          "score": 43.0565261944611,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Kimi K3.1 Pro",
-          "variant": "v5.1",
-          "displayRank": 11
-        },
-        "MiniMax-M4 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:MiniMax-M4 (Max)|v5.1": {
-          "model": "MiniMax-M4 (Max)",
-          "score": 42.7126721186827,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:MiniMax-M4 (Max)",
-          "variant": "v5.1",
-          "displayRank": 12
-        },
-        "Muse Wonder (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder (Max)|v5.1": {
-          "model": "Muse Wonder (Max)",
-          "score": 39.8816962357532,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder (Max)",
-          "variant": "v5.1",
-          "displayRank": 13
-        },
-        "Qwen4 Max|v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 Max|v5.1": {
-          "model": "Qwen4 Max",
-          "score": 39.2375112348723,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 Max",
-          "variant": "v5.1",
-          "displayRank": 14
-        },
-        "DeepSeek V4.1 Flash 1214 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:DeepSeek V4.1 Flash 1214 (Max)|v5.1": {
-          "model": "DeepSeek V4.1 Flash 1214 (Max)",
-          "score": 37.669652716048,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:DeepSeek V4.1 Flash 1214 (Max)",
-          "variant": "v5.1",
-          "displayRank": 15
-        },
-        "GLM-5.4 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GLM-5.4 (Max)|v5.1": {
-          "model": "GLM-5.4 (Max)",
-          "score": 37.1729820912623,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GLM-5.4 (Max)",
-          "variant": "v5.1",
-          "displayRank": 16
-        },
-        "Muse Ember 1.1 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Ember 1.1 (Max)|v5.1": {
-          "model": "Muse Ember 1.1 (Max)",
-          "score": 37.0874483926278,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Ember 1.1 (Max)",
-          "variant": "v5.1",
-          "displayRank": 17
-        },
-        "Mistral 5 Flash (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Mistral 5 Flash (Max)|v5.1": {
-          "model": "Mistral 5 Flash (Max)",
-          "score": 36.6653457101621,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Mistral 5 Flash (Max)",
-          "variant": "v5.1",
-          "displayRank": 18
-        },
-        "Amazon Ergo|v5.1:Artificial Analysis Intelligence Index: Score:Amazon Ergo|v5.1": {
-          "model": "Amazon Ergo",
-          "score": 34.830384422829,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Amazon Ergo",
-          "variant": "v5.1",
-          "displayRank": 19
-        },
-        "Claude Haiku 5.5 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Haiku 5.5 (Max)|v5.1": {
-          "model": "Claude Haiku 5.5 (Max)",
-          "score": 34.0514162343535,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Haiku 5.5 (Max)",
-          "variant": "v5.1",
-          "displayRank": 20
-        },
-        "Grok 4.7 (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Grok 4.7 (Xhigh)|v5.1": {
-          "model": "Grok 4.7 (Xhigh)",
-          "score": 34.0058304066585,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Grok 4.7 (Xhigh)",
-          "variant": "v5.1",
-          "displayRank": 21
-        },
-        "Tencent Hy4|v5.1:Artificial Analysis Intelligence Index: Score:Tencent Hy4|v5.1": {
-          "model": "Tencent Hy4",
-          "score": 32.2165328078716,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Tencent Hy4",
-          "variant": "v5.1",
-          "displayRank": 22
-        },
-        "Muse Glimmer 1.5 (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Glimmer 1.5 (Xhigh)|v5.1": {
-          "model": "Muse Glimmer 1.5 (Xhigh)",
-          "score": 30.9563487396769,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Glimmer 1.5 (Xhigh)",
-          "variant": "v5.1",
-          "displayRank": 23
-        },
-        "Inkling 2 Small|v5.1:Artificial Analysis Intelligence Index: Score:Inkling 2 Small|v5.1": {
-          "model": "Inkling 2 Small",
-          "score": 27.7608015824852,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Inkling 2 Small",
-          "variant": "v5.1",
-          "displayRank": 24
-        },
-        "GPT-6 Luna (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6 Luna (Max)|v5.1": {
-          "model": "GPT-6 Luna (Max)",
-          "score": 24.3862418614957,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6 Luna (Max)",
-          "variant": "v5.1",
-          "displayRank": 25
-        },
-        "Qwen4 35B A3B (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 35B A3B (Xhigh)|v5.1": {
-          "model": "Qwen4 35B A3B (Xhigh)",
-          "score": 23.9178322499536,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 35B A3B (Xhigh)",
-          "variant": "v5.1",
-          "displayRank": 26
-        },
-        "Solar Mini 4.5|v5.1:Artificial Analysis Intelligence Index: Score:Solar Mini 4.5|v5.1": {
-          "model": "Solar Mini 4.5",
-          "score": 22.7055688308911,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Solar Mini 4.5",
-          "variant": "v5.1",
-          "displayRank": 27
-        },
-        "Beam 1.0|v5.1:Artificial Analysis Intelligence Index: Score:Beam 1.0|v5.1": {
-          "model": "Beam 1.0",
-          "score": 15.3987763518086,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Beam 1.0",
-          "variant": "v5.1",
-          "displayRank": 28
-        },
-        "Nemotron 3.5 Super VL|v5.1:Artificial Analysis Intelligence Index: Score:Nemotron 3.5 Super VL|v5.1": {
-          "model": "Nemotron 3.5 Super VL",
-          "score": 12.5096467208245,
-          "rank": null,
-          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Nemotron 3.5 Super VL",
-          "variant": "v5.1",
-          "displayRank": 29
-        }
-      }
-    },
     "automationbench_aa_v1_5": {
       "runtimeId": "aa_automationbench_v1_5",
       "familyId": "aa",
@@ -3197,6 +2939,264 @@
         }
       }
     },
+    "artificial_analysis_intelligence_index": {
+      "runtimeId": "aa_intelligence_index",
+      "familyId": "aa",
+      "title": "Artificial Analysis Intelligence Index",
+      "release": "v5.1",
+      "contentHash": "161d78285dbccf87c3dc3d14e8e23dfddb2e5eeb9a857a6844106de78abbc3a8",
+      "source": {
+        "benchmark_id": "artificial_analysis_intelligence_index",
+        "status": "enabled",
+        "source_name": "Artificial Analysis Intelligence Index official public page",
+        "organization": "Artificial Analysis",
+        "source_type": "official_page_endpoint",
+        "official_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "endpoint": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "fetch_method": "GET",
+        "update_frequency": "daily",
+        "requires_auth": false,
+        "evaluation_field": "Artificial Analysis Intelligence Index: Score",
+        "evidence_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "release_tracking": "official_index_heading",
+        "hash_required": true,
+        "notes": "Discover the official index release from its heading; require the verified numeric score field and preserve release identity."
+      },
+      "records": {
+        "Claude Fable 5.2 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Fable 5.2 (Max, Default Fallback)|v5.1": {
+          "model": "Claude Fable 5.2 (Max, Default Fallback)",
+          "score": 61.6210085199667,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Fable 5.2 (Max, Default Fallback)",
+          "variant": "v5.1",
+          "displayRank": 1
+        },
+        "GPT-6.3 Astra (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.3 Astra (Max)|v5.1": {
+          "model": "GPT-6.3 Astra (Max)",
+          "score": 61.4582919833131,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.3 Astra (Max)",
+          "variant": "v5.1",
+          "displayRank": 2
+        },
+        "Gemini 4 Neon (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Neon (Xhigh)|v5.1": {
+          "model": "Gemini 4 Neon (Xhigh)",
+          "score": 59.1047350754494,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Neon (Xhigh)",
+          "variant": "v5.1",
+          "displayRank": 3
+        },
+        "Claude Opus 5.5 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Opus 5.5 (Max, Default Fallback)|v5.1": {
+          "model": "Claude Opus 5.5 (Max, Default Fallback)",
+          "score": 55.1326026904028,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Opus 5.5 (Max, Default Fallback)",
+          "variant": "v5.1",
+          "displayRank": 4
+        },
+        "Gemini 4 Carbon (High)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Carbon (High)|v5.1": {
+          "model": "Gemini 4 Carbon (High)",
+          "score": 55.1224907887534,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini 4 Carbon (High)",
+          "variant": "v5.1",
+          "displayRank": 5
+        },
+        "Gemini Helium (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Gemini Helium (Xhigh)|v5.1": {
+          "model": "Gemini Helium (Xhigh)",
+          "score": 54.7610961734445,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Gemini Helium (Xhigh)",
+          "variant": "v5.1",
+          "displayRank": 6
+        },
+        "GPT-6.2 Sol (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.2 Sol (Max)|v5.1": {
+          "model": "GPT-6.2 Sol (Max)",
+          "score": 53.8089402758824,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.2 Sol (Max)",
+          "variant": "v5.1",
+          "displayRank": 7
+        },
+        "Claude Sonnet 5.5 (Max, Default Fallback)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Sonnet 5.5 (Max, Default Fallback)|v5.1": {
+          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "score": 51.9579804656421,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Sonnet 5.5 (Max, Default Fallback)",
+          "variant": "v5.1",
+          "displayRank": 8
+        },
+        "GPT-6.1 Terra (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.1 Terra (Max)|v5.1": {
+          "model": "GPT-6.1 Terra (Max)",
+          "score": 46.9858536044553,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6.1 Terra (Max)",
+          "variant": "v5.1",
+          "displayRank": 9
+        },
+        "Muse Wonder Full (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder Full (Max)|v5.1": {
+          "model": "Muse Wonder Full (Max)",
+          "score": 46.4893123212574,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder Full (Max)",
+          "variant": "v5.1",
+          "displayRank": 10
+        },
+        "Kimi K3.1 Pro|v5.1:Artificial Analysis Intelligence Index: Score:Kimi K3.1 Pro|v5.1": {
+          "model": "Kimi K3.1 Pro",
+          "score": 43.0565261944611,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Kimi K3.1 Pro",
+          "variant": "v5.1",
+          "displayRank": 11
+        },
+        "MiniMax-M4 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:MiniMax-M4 (Max)|v5.1": {
+          "model": "MiniMax-M4 (Max)",
+          "score": 42.7126721186827,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:MiniMax-M4 (Max)",
+          "variant": "v5.1",
+          "displayRank": 12
+        },
+        "Muse Wonder (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder (Max)|v5.1": {
+          "model": "Muse Wonder (Max)",
+          "score": 39.8816962357532,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Wonder (Max)",
+          "variant": "v5.1",
+          "displayRank": 13
+        },
+        "Qwen4 Max|v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 Max|v5.1": {
+          "model": "Qwen4 Max",
+          "score": 39.2375112348723,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 Max",
+          "variant": "v5.1",
+          "displayRank": 14
+        },
+        "DeepSeek V4.1 Flash 1214 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:DeepSeek V4.1 Flash 1214 (Max)|v5.1": {
+          "model": "DeepSeek V4.1 Flash 1214 (Max)",
+          "score": 37.669652716048,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:DeepSeek V4.1 Flash 1214 (Max)",
+          "variant": "v5.1",
+          "displayRank": 15
+        },
+        "GLM-5.4 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GLM-5.4 (Max)|v5.1": {
+          "model": "GLM-5.4 (Max)",
+          "score": 37.1729820912623,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GLM-5.4 (Max)",
+          "variant": "v5.1",
+          "displayRank": 16
+        },
+        "Muse Ember 1.1 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Ember 1.1 (Max)|v5.1": {
+          "model": "Muse Ember 1.1 (Max)",
+          "score": 37.0874483926278,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Ember 1.1 (Max)",
+          "variant": "v5.1",
+          "displayRank": 17
+        },
+        "Mistral 5 Flash (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Mistral 5 Flash (Max)|v5.1": {
+          "model": "Mistral 5 Flash (Max)",
+          "score": 36.6653457101621,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Mistral 5 Flash (Max)",
+          "variant": "v5.1",
+          "displayRank": 18
+        },
+        "Amazon Ergo|v5.1:Artificial Analysis Intelligence Index: Score:Amazon Ergo|v5.1": {
+          "model": "Amazon Ergo",
+          "score": 34.830384422829,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Amazon Ergo",
+          "variant": "v5.1",
+          "displayRank": 19
+        },
+        "Claude Haiku 5.5 (Max)|v5.1:Artificial Analysis Intelligence Index: Score:Claude Haiku 5.5 (Max)|v5.1": {
+          "model": "Claude Haiku 5.5 (Max)",
+          "score": 34.0514162343535,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Claude Haiku 5.5 (Max)",
+          "variant": "v5.1",
+          "displayRank": 20
+        },
+        "Grok 4.7 (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Grok 4.7 (Xhigh)|v5.1": {
+          "model": "Grok 4.7 (Xhigh)",
+          "score": 34.0058304066585,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Grok 4.7 (Xhigh)",
+          "variant": "v5.1",
+          "displayRank": 21
+        },
+        "Tencent Hy4|v5.1:Artificial Analysis Intelligence Index: Score:Tencent Hy4|v5.1": {
+          "model": "Tencent Hy4",
+          "score": 32.2165328078716,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Tencent Hy4",
+          "variant": "v5.1",
+          "displayRank": 22
+        },
+        "Muse Glimmer 1.5 (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Muse Glimmer 1.5 (Xhigh)|v5.1": {
+          "model": "Muse Glimmer 1.5 (Xhigh)",
+          "score": 30.9563487396769,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Muse Glimmer 1.5 (Xhigh)",
+          "variant": "v5.1",
+          "displayRank": 23
+        },
+        "Inkling 2 Small|v5.1:Artificial Analysis Intelligence Index: Score:Inkling 2 Small|v5.1": {
+          "model": "Inkling 2 Small",
+          "score": 27.7608015824852,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Inkling 2 Small",
+          "variant": "v5.1",
+          "displayRank": 24
+        },
+        "GPT-6 Luna (Max)|v5.1:Artificial Analysis Intelligence Index: Score:GPT-6 Luna (Max)|v5.1": {
+          "model": "GPT-6 Luna (Max)",
+          "score": 24.3862418614957,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:GPT-6 Luna (Max)",
+          "variant": "v5.1",
+          "displayRank": 25
+        },
+        "Qwen4 35B A3B (Xhigh)|v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 35B A3B (Xhigh)|v5.1": {
+          "model": "Qwen4 35B A3B (Xhigh)",
+          "score": 23.9178322499536,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Qwen4 35B A3B (Xhigh)",
+          "variant": "v5.1",
+          "displayRank": 26
+        },
+        "Solar Mini 4.5|v5.1:Artificial Analysis Intelligence Index: Score:Solar Mini 4.5|v5.1": {
+          "model": "Solar Mini 4.5",
+          "score": 22.7055688308911,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Solar Mini 4.5",
+          "variant": "v5.1",
+          "displayRank": 27
+        },
+        "Beam 1.0|v5.1:Artificial Analysis Intelligence Index: Score:Beam 1.0|v5.1": {
+          "model": "Beam 1.0",
+          "score": 15.3987763518086,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Beam 1.0",
+          "variant": "v5.1",
+          "displayRank": 28
+        },
+        "Nemotron 3.5 Super VL|v5.1:Artificial Analysis Intelligence Index: Score:Nemotron 3.5 Super VL|v5.1": {
+          "model": "Nemotron 3.5 Super VL",
+          "score": 12.5096467208245,
+          "rank": null,
+          "comparisonKey": "v5.1:Artificial Analysis Intelligence Index: Score:Nemotron 3.5 Super VL",
+          "variant": "v5.1",
+          "displayRank": 29
+        }
+      }
+    },
     "gdp_pdf_v1_1": {
       "runtimeId": "aa_gdp_pdf_v1_1",
       "familyId": "aa",
@@ -3462,274 +3462,6 @@
           "comparisonKey": "GDP.pdf: All-pass Rate:K2 Horizon 375B A23B",
           "variant": "v1.1",
           "displayRank": 29
-        }
-      }
-    },
-    "aa_briefcase_v1_1": {
-      "runtimeId": "aa_briefcase_v1_1",
-      "familyId": "aa",
-      "title": "AA-Briefcase v1.1",
-      "release": "v1.1",
-      "contentHash": "ba2eed88f14a89540f65ea3c5be3f7ab5ae45b01c54e170a029241cbab9645a0",
-      "source": {
-        "benchmark_id": "aa_briefcase_v1_1",
-        "status": "enabled",
-        "source_name": "AA-Briefcase v1.1 official public page",
-        "organization": "Artificial Analysis",
-        "source_type": "official_page_endpoint",
-        "official_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "endpoint": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "fetch_method": "GET",
-        "update_frequency": "daily",
-        "requires_auth": false,
-        "evaluation_field": "AA-Briefcase Elo",
-        "release_id": "v1.1",
-        "expected_page_heading": "AA-Briefcase v1.1: Agentic Knowledge Work Benchmark",
-        "evidence_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "release_tracking": "official_page_heading",
-        "hash_required": true,
-        "notes": "Verified 2026-10-28 against official public Next.js initialModels. Scores are limited to the models embedded in the public page; coverage is exported explicitly."
-      },
-      "records": {
-        "Claude Fable 5.2 (Max, Default Fallback)|AA-Briefcase Elo:Claude Fable 5.2 (Max, Default Fallback)|v1.1": {
-          "model": "Claude Fable 5.2 (Max, Default Fallback)",
-          "score": 1776.23,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Claude Fable 5.2 (Max, Default Fallback)",
-          "variant": "v1.1",
-          "displayRank": 3
-        },
-        "GPT-6.3 Astra (Max)|AA-Briefcase Elo:GPT-6.3 Astra (Max)|v1.1": {
-          "model": "GPT-6.3 Astra (Max)",
-          "score": 1749.72,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:GPT-6.3 Astra (Max)",
-          "variant": "v1.1",
-          "displayRank": 5
-        },
-        "Gemini 4 Neon (Xhigh)|AA-Briefcase Elo:Gemini 4 Neon (Xhigh)|v1.1": {
-          "model": "Gemini 4 Neon (Xhigh)",
-          "score": 1692.37,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Gemini 4 Neon (Xhigh)",
-          "variant": "v1.1",
-          "displayRank": 7
-        },
-        "Claude Opus 5.5 (Max, Default Fallback)|AA-Briefcase Elo:Claude Opus 5.5 (Max, Default Fallback)|v1.1": {
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 1789.02,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Claude Opus 5.5 (Max, Default Fallback)",
-          "variant": "v1.1",
-          "displayRank": 2
-        },
-        "Gemini 4 Carbon (High)|AA-Briefcase Elo:Gemini 4 Carbon (High)|v1.1": {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 1610.63,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Gemini 4 Carbon (High)",
-          "variant": "v1.1",
-          "displayRank": 17
-        },
-        "Gemini Helium (Xhigh)|AA-Briefcase Elo:Gemini Helium (Xhigh)|v1.1": {
-          "model": "Gemini Helium (Xhigh)",
-          "score": 1752.8,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Gemini Helium (Xhigh)",
-          "variant": "v1.1",
-          "displayRank": 4
-        },
-        "GPT-6.2 Sol (Max)|AA-Briefcase Elo:GPT-6.2 Sol (Max)|v1.1": {
-          "model": "GPT-6.2 Sol (Max)",
-          "score": 1607.42,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:GPT-6.2 Sol (Max)",
-          "variant": "v1.1",
-          "displayRank": 18
-        },
-        "Claude Sonnet 5.5 (Max, Default Fallback)|AA-Briefcase Elo:Claude Sonnet 5.5 (Max, Default Fallback)|v1.1": {
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 1804.28,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Claude Sonnet 5.5 (Max, Default Fallback)",
-          "variant": "v1.1",
-          "displayRank": 1
-        },
-        "GPT-6.1 Terra (Max)|AA-Briefcase Elo:GPT-6.1 Terra (Max)|v1.1": {
-          "model": "GPT-6.1 Terra (Max)",
-          "score": 1396.21,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:GPT-6.1 Terra (Max)",
-          "variant": "v1.1",
-          "displayRank": 25
-        },
-        "Muse Wonder Full (Max)|AA-Briefcase Elo:Muse Wonder Full (Max)|v1.1": {
-          "model": "Muse Wonder Full (Max)",
-          "score": 1729.32,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Muse Wonder Full (Max)",
-          "variant": "v1.1",
-          "displayRank": 6
-        },
-        "Kimi K3.1 Pro|AA-Briefcase Elo:Kimi K3.1 Pro|v1.1": {
-          "model": "Kimi K3.1 Pro",
-          "score": 1663.2,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Kimi K3.1 Pro",
-          "variant": "v1.1",
-          "displayRank": 10
-        },
-        "MiniMax-M4 (Max)|AA-Briefcase Elo:MiniMax-M4 (Max)|v1.1": {
-          "model": "MiniMax-M4 (Max)",
-          "score": 1625.05,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:MiniMax-M4 (Max)",
-          "variant": "v1.1",
-          "displayRank": 16
-        },
-        "Muse Wonder (Max)|AA-Briefcase Elo:Muse Wonder (Max)|v1.1": {
-          "model": "Muse Wonder (Max)",
-          "score": 1658.65,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Muse Wonder (Max)",
-          "variant": "v1.1",
-          "displayRank": 11
-        },
-        "Qwen4 Max|AA-Briefcase Elo:Qwen4 Max|v1.1": {
-          "model": "Qwen4 Max",
-          "score": 1678.79,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Qwen4 Max",
-          "variant": "v1.1",
-          "displayRank": 8
-        },
-        "DeepSeek V4.1 Flash 1214 (Max)|AA-Briefcase Elo:DeepSeek V4.1 Flash 1214 (Max)|v1.1": {
-          "model": "DeepSeek V4.1 Flash 1214 (Max)",
-          "score": 1633.84,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:DeepSeek V4.1 Flash 1214 (Max)",
-          "variant": "v1.1",
-          "displayRank": 13
-        },
-        "GLM-5.4 (Max)|AA-Briefcase Elo:GLM-5.4 (Max)|v1.1": {
-          "model": "GLM-5.4 (Max)",
-          "score": 1652.8,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:GLM-5.4 (Max)",
-          "variant": "v1.1",
-          "displayRank": 12
-        },
-        "Muse Ember 1.1 (Max)|AA-Briefcase Elo:Muse Ember 1.1 (Max)|v1.1": {
-          "model": "Muse Ember 1.1 (Max)",
-          "score": 1568.3,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Muse Ember 1.1 (Max)",
-          "variant": "v1.1",
-          "displayRank": 19
-        },
-        "Mistral 5 Flash (Max)|AA-Briefcase Elo:Mistral 5 Flash (Max)|v1.1": {
-          "model": "Mistral 5 Flash (Max)",
-          "score": 1674.12,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Mistral 5 Flash (Max)",
-          "variant": "v1.1",
-          "displayRank": 9
-        },
-        "Amazon Ergo|AA-Briefcase Elo:Amazon Ergo|v1.1": {
-          "model": "Amazon Ergo",
-          "score": 1628.18,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Amazon Ergo",
-          "variant": "v1.1",
-          "displayRank": 15
-        },
-        "Claude Haiku 5.5 (Max)|AA-Briefcase Elo:Claude Haiku 5.5 (Max)|v1.1": {
-          "model": "Claude Haiku 5.5 (Max)",
-          "score": 1567.27,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Claude Haiku 5.5 (Max)",
-          "variant": "v1.1",
-          "displayRank": 20
-        },
-        "Grok 4.7 (Xhigh)|AA-Briefcase Elo:Grok 4.7 (Xhigh)|v1.1": {
-          "model": "Grok 4.7 (Xhigh)",
-          "score": 1629.4,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Grok 4.7 (Xhigh)",
-          "variant": "v1.1",
-          "displayRank": 14
-        },
-        "Tencent Hy4|AA-Briefcase Elo:Tencent Hy4|v1.1": {
-          "model": "Tencent Hy4",
-          "score": 1441.59,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Tencent Hy4",
-          "variant": "v1.1",
-          "displayRank": 24
-        },
-        "Muse Glimmer 1.5 (Xhigh)|AA-Briefcase Elo:Muse Glimmer 1.5 (Xhigh)|v1.1": {
-          "model": "Muse Glimmer 1.5 (Xhigh)",
-          "score": 1544.67,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Muse Glimmer 1.5 (Xhigh)",
-          "variant": "v1.1",
-          "displayRank": 21
-        },
-        "Inkling 2 Small|AA-Briefcase Elo:Inkling 2 Small|v1.1": {
-          "model": "Inkling 2 Small",
-          "score": 1526.86,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Inkling 2 Small",
-          "variant": "v1.1",
-          "displayRank": 22
-        },
-        "GPT-6 Luna (Max)|AA-Briefcase Elo:GPT-6 Luna (Max)|v1.1": {
-          "model": "GPT-6 Luna (Max)",
-          "score": 1334.86,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:GPT-6 Luna (Max)",
-          "variant": "v1.1",
-          "displayRank": 26
-        },
-        "Qwen4 35B A3B (Xhigh)|AA-Briefcase Elo:Qwen4 35B A3B (Xhigh)|v1.1": {
-          "model": "Qwen4 35B A3B (Xhigh)",
-          "score": 1487.63,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Qwen4 35B A3B (Xhigh)",
-          "variant": "v1.1",
-          "displayRank": 23
-        },
-        "Solar Mini 4.5|AA-Briefcase Elo:Solar Mini 4.5|v1.1": {
-          "model": "Solar Mini 4.5",
-          "score": 1320.01,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Solar Mini 4.5",
-          "variant": "v1.1",
-          "displayRank": 27
-        },
-        "Beam 1.0|AA-Briefcase Elo:Beam 1.0|v1.1": {
-          "model": "Beam 1.0",
-          "score": 976.2,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Beam 1.0",
-          "variant": "v1.1",
-          "displayRank": 30
-        },
-        "Nemotron 3.5 Super VL|AA-Briefcase Elo:Nemotron 3.5 Super VL|v1.1": {
-          "model": "Nemotron 3.5 Super VL",
-          "score": 998.76,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:Nemotron 3.5 Super VL",
-          "variant": "v1.1",
-          "displayRank": 29
-        },
-        "K2 Horizon 375B A23B|AA-Briefcase Elo:K2 Horizon 375B A23B|v1.1": {
-          "model": "K2 Horizon 375B A23B",
-          "score": 1288.83,
-          "rank": null,
-          "comparisonKey": "AA-Briefcase Elo:K2 Horizon 375B A23B",
-          "variant": "v1.1",
-          "displayRank": 28
         }
       }
     },
@@ -4282,6 +4014,274 @@
           "comparisonKey": "CritPt v2 (Hard Subset): Score:GPT-6 Astra (Medium)",
           "variant": "v2:hard",
           "displayRank": 3
+        }
+      }
+    },
+    "aa_briefcase_v1_1": {
+      "runtimeId": "aa_briefcase_v1_1",
+      "familyId": "aa",
+      "title": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "contentHash": "ba2eed88f14a89540f65ea3c5be3f7ab5ae45b01c54e170a029241cbab9645a0",
+      "source": {
+        "benchmark_id": "aa_briefcase_v1_1",
+        "status": "enabled",
+        "source_name": "AA-Briefcase v1.1 official public page",
+        "organization": "Artificial Analysis",
+        "source_type": "official_page_endpoint",
+        "official_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "endpoint": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "fetch_method": "GET",
+        "update_frequency": "daily",
+        "requires_auth": false,
+        "evaluation_field": "AA-Briefcase Elo",
+        "release_id": "v1.1",
+        "expected_page_heading": "AA-Briefcase v1.1: Agentic Knowledge Work Benchmark",
+        "evidence_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "release_tracking": "official_page_heading",
+        "hash_required": true,
+        "notes": "Verified 2026-10-28 against official public Next.js initialModels. Scores are limited to the models embedded in the public page; coverage is exported explicitly."
+      },
+      "records": {
+        "Claude Fable 5.2 (Max, Default Fallback)|AA-Briefcase Elo:Claude Fable 5.2 (Max, Default Fallback)|v1.1": {
+          "model": "Claude Fable 5.2 (Max, Default Fallback)",
+          "score": 1776.23,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Claude Fable 5.2 (Max, Default Fallback)",
+          "variant": "v1.1",
+          "displayRank": 3
+        },
+        "GPT-6.3 Astra (Max)|AA-Briefcase Elo:GPT-6.3 Astra (Max)|v1.1": {
+          "model": "GPT-6.3 Astra (Max)",
+          "score": 1749.72,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:GPT-6.3 Astra (Max)",
+          "variant": "v1.1",
+          "displayRank": 5
+        },
+        "Gemini 4 Neon (Xhigh)|AA-Briefcase Elo:Gemini 4 Neon (Xhigh)|v1.1": {
+          "model": "Gemini 4 Neon (Xhigh)",
+          "score": 1692.37,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Gemini 4 Neon (Xhigh)",
+          "variant": "v1.1",
+          "displayRank": 7
+        },
+        "Claude Opus 5.5 (Max, Default Fallback)|AA-Briefcase Elo:Claude Opus 5.5 (Max, Default Fallback)|v1.1": {
+          "model": "Claude Opus 5.5 (Max, Default Fallback)",
+          "score": 1789.02,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Claude Opus 5.5 (Max, Default Fallback)",
+          "variant": "v1.1",
+          "displayRank": 2
+        },
+        "Gemini 4 Carbon (High)|AA-Briefcase Elo:Gemini 4 Carbon (High)|v1.1": {
+          "model": "Gemini 4 Carbon (High)",
+          "score": 1610.63,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Gemini 4 Carbon (High)",
+          "variant": "v1.1",
+          "displayRank": 17
+        },
+        "Gemini Helium (Xhigh)|AA-Briefcase Elo:Gemini Helium (Xhigh)|v1.1": {
+          "model": "Gemini Helium (Xhigh)",
+          "score": 1752.8,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Gemini Helium (Xhigh)",
+          "variant": "v1.1",
+          "displayRank": 4
+        },
+        "GPT-6.2 Sol (Max)|AA-Briefcase Elo:GPT-6.2 Sol (Max)|v1.1": {
+          "model": "GPT-6.2 Sol (Max)",
+          "score": 1607.42,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:GPT-6.2 Sol (Max)",
+          "variant": "v1.1",
+          "displayRank": 18
+        },
+        "Claude Sonnet 5.5 (Max, Default Fallback)|AA-Briefcase Elo:Claude Sonnet 5.5 (Max, Default Fallback)|v1.1": {
+          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "score": 1804.28,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Claude Sonnet 5.5 (Max, Default Fallback)",
+          "variant": "v1.1",
+          "displayRank": 1
+        },
+        "GPT-6.1 Terra (Max)|AA-Briefcase Elo:GPT-6.1 Terra (Max)|v1.1": {
+          "model": "GPT-6.1 Terra (Max)",
+          "score": 1396.21,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:GPT-6.1 Terra (Max)",
+          "variant": "v1.1",
+          "displayRank": 25
+        },
+        "Muse Wonder Full (Max)|AA-Briefcase Elo:Muse Wonder Full (Max)|v1.1": {
+          "model": "Muse Wonder Full (Max)",
+          "score": 1729.32,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Muse Wonder Full (Max)",
+          "variant": "v1.1",
+          "displayRank": 6
+        },
+        "Kimi K3.1 Pro|AA-Briefcase Elo:Kimi K3.1 Pro|v1.1": {
+          "model": "Kimi K3.1 Pro",
+          "score": 1663.2,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Kimi K3.1 Pro",
+          "variant": "v1.1",
+          "displayRank": 10
+        },
+        "MiniMax-M4 (Max)|AA-Briefcase Elo:MiniMax-M4 (Max)|v1.1": {
+          "model": "MiniMax-M4 (Max)",
+          "score": 1625.05,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:MiniMax-M4 (Max)",
+          "variant": "v1.1",
+          "displayRank": 16
+        },
+        "Muse Wonder (Max)|AA-Briefcase Elo:Muse Wonder (Max)|v1.1": {
+          "model": "Muse Wonder (Max)",
+          "score": 1658.65,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Muse Wonder (Max)",
+          "variant": "v1.1",
+          "displayRank": 11
+        },
+        "Qwen4 Max|AA-Briefcase Elo:Qwen4 Max|v1.1": {
+          "model": "Qwen4 Max",
+          "score": 1678.79,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Qwen4 Max",
+          "variant": "v1.1",
+          "displayRank": 8
+        },
+        "DeepSeek V4.1 Flash 1214 (Max)|AA-Briefcase Elo:DeepSeek V4.1 Flash 1214 (Max)|v1.1": {
+          "model": "DeepSeek V4.1 Flash 1214 (Max)",
+          "score": 1633.84,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:DeepSeek V4.1 Flash 1214 (Max)",
+          "variant": "v1.1",
+          "displayRank": 13
+        },
+        "GLM-5.4 (Max)|AA-Briefcase Elo:GLM-5.4 (Max)|v1.1": {
+          "model": "GLM-5.4 (Max)",
+          "score": 1652.8,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:GLM-5.4 (Max)",
+          "variant": "v1.1",
+          "displayRank": 12
+        },
+        "Muse Ember 1.1 (Max)|AA-Briefcase Elo:Muse Ember 1.1 (Max)|v1.1": {
+          "model": "Muse Ember 1.1 (Max)",
+          "score": 1568.3,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Muse Ember 1.1 (Max)",
+          "variant": "v1.1",
+          "displayRank": 19
+        },
+        "Mistral 5 Flash (Max)|AA-Briefcase Elo:Mistral 5 Flash (Max)|v1.1": {
+          "model": "Mistral 5 Flash (Max)",
+          "score": 1674.12,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Mistral 5 Flash (Max)",
+          "variant": "v1.1",
+          "displayRank": 9
+        },
+        "Amazon Ergo|AA-Briefcase Elo:Amazon Ergo|v1.1": {
+          "model": "Amazon Ergo",
+          "score": 1628.18,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Amazon Ergo",
+          "variant": "v1.1",
+          "displayRank": 15
+        },
+        "Claude Haiku 5.5 (Max)|AA-Briefcase Elo:Claude Haiku 5.5 (Max)|v1.1": {
+          "model": "Claude Haiku 5.5 (Max)",
+          "score": 1567.27,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Claude Haiku 5.5 (Max)",
+          "variant": "v1.1",
+          "displayRank": 20
+        },
+        "Grok 4.7 (Xhigh)|AA-Briefcase Elo:Grok 4.7 (Xhigh)|v1.1": {
+          "model": "Grok 4.7 (Xhigh)",
+          "score": 1629.4,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Grok 4.7 (Xhigh)",
+          "variant": "v1.1",
+          "displayRank": 14
+        },
+        "Tencent Hy4|AA-Briefcase Elo:Tencent Hy4|v1.1": {
+          "model": "Tencent Hy4",
+          "score": 1441.59,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Tencent Hy4",
+          "variant": "v1.1",
+          "displayRank": 24
+        },
+        "Muse Glimmer 1.5 (Xhigh)|AA-Briefcase Elo:Muse Glimmer 1.5 (Xhigh)|v1.1": {
+          "model": "Muse Glimmer 1.5 (Xhigh)",
+          "score": 1544.67,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Muse Glimmer 1.5 (Xhigh)",
+          "variant": "v1.1",
+          "displayRank": 21
+        },
+        "Inkling 2 Small|AA-Briefcase Elo:Inkling 2 Small|v1.1": {
+          "model": "Inkling 2 Small",
+          "score": 1526.86,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Inkling 2 Small",
+          "variant": "v1.1",
+          "displayRank": 22
+        },
+        "GPT-6 Luna (Max)|AA-Briefcase Elo:GPT-6 Luna (Max)|v1.1": {
+          "model": "GPT-6 Luna (Max)",
+          "score": 1334.86,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:GPT-6 Luna (Max)",
+          "variant": "v1.1",
+          "displayRank": 26
+        },
+        "Qwen4 35B A3B (Xhigh)|AA-Briefcase Elo:Qwen4 35B A3B (Xhigh)|v1.1": {
+          "model": "Qwen4 35B A3B (Xhigh)",
+          "score": 1487.63,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Qwen4 35B A3B (Xhigh)",
+          "variant": "v1.1",
+          "displayRank": 23
+        },
+        "Solar Mini 4.5|AA-Briefcase Elo:Solar Mini 4.5|v1.1": {
+          "model": "Solar Mini 4.5",
+          "score": 1320.01,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Solar Mini 4.5",
+          "variant": "v1.1",
+          "displayRank": 27
+        },
+        "Beam 1.0|AA-Briefcase Elo:Beam 1.0|v1.1": {
+          "model": "Beam 1.0",
+          "score": 976.2,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Beam 1.0",
+          "variant": "v1.1",
+          "displayRank": 30
+        },
+        "Nemotron 3.5 Super VL|AA-Briefcase Elo:Nemotron 3.5 Super VL|v1.1": {
+          "model": "Nemotron 3.5 Super VL",
+          "score": 998.76,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:Nemotron 3.5 Super VL",
+          "variant": "v1.1",
+          "displayRank": 29
+        },
+        "K2 Horizon 375B A23B|AA-Briefcase Elo:K2 Horizon 375B A23B|v1.1": {
+          "model": "K2 Horizon 375B A23B",
+          "score": 1288.83,
+          "rank": null,
+          "comparisonKey": "AA-Briefcase Elo:K2 Horizon 375B A23B",
+          "variant": "v1.1",
+          "displayRank": 28
         }
       }
     },
@@ -6044,6 +6044,249 @@
         }
       }
     },
+    "gdpval_aa_elo": {
+      "runtimeId": "aa_gdpval_elo",
+      "familyId": "aa",
+      "title": "GDPval-AA Elo",
+      "release": "page_jsonld",
+      "contentHash": "e6d9276b777bfa43db0d675b611943c6fa289c3bc62e8a5528f1ed45786510f8",
+      "source": {
+        "benchmark_id": "gdpval_aa_elo",
+        "status": "enabled",
+        "source_name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
+        "organization": "Artificial Analysis",
+        "source_type": "official_page_endpoint",
+        "official_url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+        "endpoint": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+        "fetch_method": "GET",
+        "update_frequency": "daily",
+        "requires_auth": false,
+        "evaluation_field": "gdpvalAaElo",
+        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
+        "release_tracking": "page_jsonld",
+        "hash_required": true,
+        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
+        "jsonld_name": "GDPval-AA v2.1 Leaderboard"
+      },
+      "records": {
+        "Claude Fable 5.2 (Max, Default Fallback)|gdpvalAaElo:Claude Fable 5.2 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Fable 5.2 (Max, Default Fallback)",
+          "score": 1832.79,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Fable 5.2 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 5
+        },
+        "Claude Opus 5.5 (Max, Default Fallback)|gdpvalAaElo:Claude Opus 5.5 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Opus 5.5 (Max, Default Fallback)",
+          "score": 1866.27,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Opus 5.5 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 1
+        },
+        "Gemini 4 Carbon (High)|gdpvalAaElo:Gemini 4 Carbon (High)|page_jsonld": {
+          "model": "Gemini 4 Carbon (High)",
+          "score": 1732.68,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Gemini 4 Carbon (High)",
+          "variant": "page_jsonld",
+          "displayRank": 11
+        },
+        "GPT-6.2 Sol (Max)|gdpvalAaElo:GPT-6.2 Sol (Max)|page_jsonld": {
+          "model": "GPT-6.2 Sol (Max)",
+          "score": 1548.98,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:GPT-6.2 Sol (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 22
+        },
+        "Claude Sonnet 5.5 (Max, Default Fallback)|gdpvalAaElo:Claude Sonnet 5.5 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "score": 1837.82,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Sonnet 5.5 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 4
+        },
+        "GPT-6.1 Terra (Max)|gdpvalAaElo:GPT-6.1 Terra (Max)|page_jsonld": {
+          "model": "GPT-6.1 Terra (Max)",
+          "score": 1476.33,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:GPT-6.1 Terra (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 23
+        },
+        "Muse Wonder Full (Max)|gdpvalAaElo:Muse Wonder Full (Max)|page_jsonld": {
+          "model": "Muse Wonder Full (Max)",
+          "score": 1857.09,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Muse Wonder Full (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 3
+        },
+        "Kimi K3.1 Pro|gdpvalAaElo:Kimi K3.1 Pro|page_jsonld": {
+          "model": "Kimi K3.1 Pro",
+          "score": 1859.96,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Kimi K3.1 Pro",
+          "variant": "page_jsonld",
+          "displayRank": 2
+        },
+        "Muse Wonder (Max)|gdpvalAaElo:Muse Wonder (Max)|page_jsonld": {
+          "model": "Muse Wonder (Max)",
+          "score": 1770.34,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Muse Wonder (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 7
+        },
+        "Qwen4 Max|gdpvalAaElo:Qwen4 Max|page_jsonld": {
+          "model": "Qwen4 Max",
+          "score": 1808.9,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Qwen4 Max",
+          "variant": "page_jsonld",
+          "displayRank": 6
+        },
+        "Claude Haiku 5.5 (Max)|gdpvalAaElo:Claude Haiku 5.5 (Max)|page_jsonld": {
+          "model": "Claude Haiku 5.5 (Max)",
+          "score": 1629.15,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Haiku 5.5 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 21
+        },
+        "Grok 4.7 (Xhigh)|gdpvalAaElo:Grok 4.7 (Xhigh)|page_jsonld": {
+          "model": "Grok 4.7 (Xhigh)",
+          "score": 1719.17,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Grok 4.7 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 12
+        },
+        "DeepSeek V4.1 Flash 1017 (Max)|gdpvalAaElo:DeepSeek V4.1 Flash 1017 (Max)|page_jsonld": {
+          "model": "DeepSeek V4.1 Flash 1017 (Max)",
+          "score": 1745.77,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:DeepSeek V4.1 Flash 1017 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 9
+        },
+        "ERNIE 5.5 Flash Preview|gdpvalAaElo:ERNIE 5.5 Flash Preview|page_jsonld": {
+          "model": "ERNIE 5.5 Flash Preview",
+          "score": 1691.78,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:ERNIE 5.5 Flash Preview",
+          "variant": "page_jsonld",
+          "displayRank": 14
+        },
+        "Inkling 2 Small|gdpvalAaElo:Inkling 2 Small|page_jsonld": {
+          "model": "Inkling 2 Small",
+          "score": 1630.23,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Inkling 2 Small",
+          "variant": "page_jsonld",
+          "displayRank": 20
+        },
+        "MiMo-V2.6-Pro|gdpvalAaElo:MiMo-V2.6-Pro|page_jsonld": {
+          "model": "MiMo-V2.6-Pro",
+          "score": 1692.43,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:MiMo-V2.6-Pro",
+          "variant": "page_jsonld",
+          "displayRank": 13
+        },
+        "GPT-6 Luna (Max)|gdpvalAaElo:GPT-6 Luna (Max)|page_jsonld": {
+          "model": "GPT-6 Luna (Max)",
+          "score": 1446.36,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:GPT-6 Luna (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 24
+        },
+        "Beam 1.0|gdpvalAaElo:Beam 1.0|page_jsonld": {
+          "model": "Beam 1.0",
+          "score": 1177.08,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Beam 1.0",
+          "variant": "page_jsonld",
+          "displayRank": 26
+        },
+        "Nemotron 3.5 Super VL|gdpvalAaElo:Nemotron 3.5 Super VL|page_jsonld": {
+          "model": "Nemotron 3.5 Super VL",
+          "score": 1162.41,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Nemotron 3.5 Super VL",
+          "variant": "page_jsonld",
+          "displayRank": 27
+        },
+        "Claude Fable 5.1 (Max, Default Fallback)|gdpvalAaElo:Claude Fable 5.1 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Fable 5.1 (Max, Default Fallback)",
+          "score": 1767.84,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Fable 5.1 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 8
+        },
+        "Ling 3.1 Flash 1019|gdpvalAaElo:Ling 3.1 Flash 1019|page_jsonld": {
+          "model": "Ling 3.1 Flash 1019",
+          "score": 1660.87,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Ling 3.1 Flash 1019",
+          "variant": "page_jsonld",
+          "displayRank": 17
+        },
+        "Muse Spark 1.3 (Max)|gdpvalAaElo:Muse Spark 1.3 (Max)|page_jsonld": {
+          "model": "Muse Spark 1.3 (Max)",
+          "score": 1680.99,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Muse Spark 1.3 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 15
+        },
+        "Qwen3.8 Max (0902)|gdpvalAaElo:Qwen3.8 Max (0902)|page_jsonld": {
+          "model": "Qwen3.8 Max (0902)",
+          "score": 1677.99,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Qwen3.8 Max (0902)",
+          "variant": "page_jsonld",
+          "displayRank": 16
+        },
+        "Claude Opus 5 (Max)|gdpvalAaElo:Claude Opus 5 (Max)|page_jsonld": {
+          "model": "Claude Opus 5 (Max)",
+          "score": 1733.61,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Claude Opus 5 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 10
+        },
+        "K2 Horizon 375B A23B|gdpvalAaElo:K2 Horizon 375B A23B|page_jsonld": {
+          "model": "K2 Horizon 375B A23B",
+          "score": 1364.67,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:K2 Horizon 375B A23B",
+          "variant": "page_jsonld",
+          "displayRank": 25
+        },
+        "GLM-5.3 (Max)|gdpvalAaElo:GLM-5.3 (Max)|page_jsonld": {
+          "model": "GLM-5.3 (Max)",
+          "score": 1658.58,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:GLM-5.3 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 19
+        },
+        "Grok 4.6 (Xhigh)|gdpvalAaElo:Grok 4.6 (Xhigh)|page_jsonld": {
+          "model": "Grok 4.6 (Xhigh)",
+          "score": 1660.29,
+          "rank": null,
+          "comparisonKey": "gdpvalAaElo:Grok 4.6 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 18
+        }
+      }
+    },
     "critpt": {
       "runtimeId": "aa_critpt",
       "familyId": "aa",
@@ -6284,249 +6527,6 @@
           "comparisonKey": "CritPt: Score:GPT-5.5 Pro (Xhigh)",
           "variant": "page_jsonld",
           "displayRank": 10
-        }
-      }
-    },
-    "terminalbench_hard": {
-      "runtimeId": "aa_terminalbench_hard",
-      "familyId": "aa",
-      "title": "Terminal-Bench Hard",
-      "release": "page_jsonld",
-      "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
-      "source": {
-        "benchmark_id": "terminalbench_hard",
-        "status": "enabled",
-        "source_name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
-        "organization": "Artificial Analysis",
-        "source_type": "official_page_endpoint",
-        "official_url": "https://artificialanalysis.ai/evaluations/terminalbench-hard",
-        "endpoint": "https://artificialanalysis.ai/evaluations/terminalbench-hard",
-        "fetch_method": "GET",
-        "update_frequency": "daily",
-        "requires_auth": false,
-        "evaluation_field": "Terminal-Bench Hard: Score",
-        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
-        "release_tracking": "page_jsonld",
-        "hash_required": true,
-        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
-        "jsonld_name": "Terminal-Bench Hard: Score"
-      },
-      "records": {
-        "MiMo-V2.5-Pro (Reasoning)|Terminal-Bench Hard: Score:MiMo-V2.5-Pro (Reasoning)|page_jsonld": {
-          "model": "MiMo-V2.5-Pro (Reasoning)",
-          "score": 0.431818181818182,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:MiMo-V2.5-Pro (Reasoning)",
-          "variant": "page_jsonld",
-          "displayRank": 27
-        },
-        "Gemini 3.5 Flash (Minimal)|Terminal-Bench Hard: Score:Gemini 3.5 Flash (Minimal)|page_jsonld": {
-          "model": "Gemini 3.5 Flash (Minimal)",
-          "score": 0.462121212121212,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Gemini 3.5 Flash (Minimal)",
-          "variant": "page_jsonld",
-          "displayRank": 19
-        },
-        "Kimi K2.6 (Reasoning)|Terminal-Bench Hard: Score:Kimi K2.6 (Reasoning)|page_jsonld": {
-          "model": "Kimi K2.6 (Reasoning)",
-          "score": 0.439393939393939,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Kimi K2.6 (Reasoning)",
-          "variant": "page_jsonld",
-          "displayRank": 24
-        },
-        "GPT-5.5 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.5 (Xhigh)|page_jsonld": {
-          "model": "GPT-5.5 (Xhigh)",
-          "score": 0.606060606060606,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.5 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 4
-        },
-        "Claude Opus 4.5 (Reasoning)|Terminal-Bench Hard: Score:Claude Opus 4.5 (Reasoning)|page_jsonld": {
-          "model": "Claude Opus 4.5 (Reasoning)",
-          "score": 0.46969696969697,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.5 (Reasoning)",
-          "variant": "page_jsonld",
-          "displayRank": 16
-        },
-        "Claude Opus 4.7 (Non-reasoning, High)|Terminal-Bench Hard: Score:Claude Opus 4.7 (Non-reasoning, High)|page_jsonld": {
-          "model": "Claude Opus 4.7 (Non-reasoning, High)",
-          "score": 0.545454545454545,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.7 (Non-reasoning, High)",
-          "variant": "page_jsonld",
-          "displayRank": 7
-        },
-        "Claude Opus 4.6 (Non-reasoning, High)|Terminal-Bench Hard: Score:Claude Opus 4.6 (Non-reasoning, High)|page_jsonld": {
-          "model": "Claude Opus 4.6 (Non-reasoning, High)",
-          "score": 0.484848484848485,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.6 (Non-reasoning, High)",
-          "variant": "page_jsonld",
-          "displayRank": 15
-        },
-        "GPT-5.2 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.2 (Xhigh)|page_jsonld": {
-          "model": "GPT-5.2 (Xhigh)",
-          "score": 0.46969696969697,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.2 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 17
-        },
-        "GPT-5.1 (High)|Terminal-Bench Hard: Score:GPT-5.1 (High)|page_jsonld": {
-          "model": "GPT-5.1 (High)",
-          "score": 0.454545454545455,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.1 (High)",
-          "variant": "page_jsonld",
-          "displayRank": 21
-        },
-        "GPT-5.3 Codex (Xhigh)|Terminal-Bench Hard: Score:GPT-5.3 Codex (Xhigh)|page_jsonld": {
-          "model": "GPT-5.3 Codex (Xhigh)",
-          "score": 0.53030303030303,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.3 Codex (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 9
-        },
-        "Qwen3.6 Max Preview|Terminal-Bench Hard: Score:Qwen3.6 Max Preview|page_jsonld": {
-          "model": "Qwen3.6 Max Preview",
-          "score": 0.439393939393939,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.6 Max Preview",
-          "variant": "page_jsonld",
-          "displayRank": 25
-        },
-        "Qwen3.7 Max|Terminal-Bench Hard: Score:Qwen3.7 Max|page_jsonld": {
-          "model": "Qwen3.7 Max",
-          "score": 0.507575757575758,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.7 Max",
-          "variant": "page_jsonld",
-          "displayRank": 12
-        },
-        "Kimi K2.7 Code|Terminal-Bench Hard: Score:Kimi K2.7 Code|page_jsonld": {
-          "model": "Kimi K2.7 Code",
-          "score": 0.446969696969697,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Kimi K2.7 Code",
-          "variant": "page_jsonld",
-          "displayRank": 23
-        },
-        "Claude Opus 4.8 (Max)|Terminal-Bench Hard: Score:Claude Opus 4.8 (Max)|page_jsonld": {
-          "model": "Claude Opus 4.8 (Max)",
-          "score": 0.583333333333333,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.8 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 5
-        },
-        "GPT-5.6 Terra (Xhigh)|Terminal-Bench Hard: Score:GPT-5.6 Terra (Xhigh)|page_jsonld": {
-          "model": "GPT-5.6 Terra (Xhigh)",
-          "score": 0.628787878787879,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.6 Terra (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 2
-        },
-        "Qwen3.7 Plus|Terminal-Bench Hard: Score:Qwen3.7 Plus|page_jsonld": {
-          "model": "Qwen3.7 Plus",
-          "score": 0.46969696969697,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.7 Plus",
-          "variant": "page_jsonld",
-          "displayRank": 18
-        },
-        "GPT-5.4 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.4 (Xhigh)|page_jsonld": {
-          "model": "GPT-5.4 (Xhigh)",
-          "score": 0.575757575757576,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.4 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 6
-        },
-        "GPT-5.4 mini (Xhigh)|Terminal-Bench Hard: Score:GPT-5.4 mini (Xhigh)|page_jsonld": {
-          "model": "GPT-5.4 mini (Xhigh)",
-          "score": 0.522727272727273,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.4 mini (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 11
-        },
-        "Gemini 3.1 Pro Preview|Terminal-Bench Hard: Score:Gemini 3.1 Pro Preview|page_jsonld": {
-          "model": "Gemini 3.1 Pro Preview",
-          "score": 0.537878787878788,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Gemini 3.1 Pro Preview",
-          "variant": "page_jsonld",
-          "displayRank": 8
-        },
-        "DeepSeek V4 Pro 0424 (Max)|Terminal-Bench Hard: Score:DeepSeek V4 Pro 0424 (Max)|page_jsonld": {
-          "model": "DeepSeek V4 Pro 0424 (Max)",
-          "score": 0.462121212121212,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:DeepSeek V4 Pro 0424 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 20
-        },
-        "Claude Fable 5 (Max, Opus 4.8 Fallback)|Terminal-Bench Hard: Score:Claude Fable 5 (Max, Opus 4.8 Fallback)|page_jsonld": {
-          "model": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
-          "score": 0.628787878787879,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Fable 5 (Max, Opus 4.8 Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 3
-        },
-        "GPT-5.6 Sol (Max)|Terminal-Bench Hard: Score:GPT-5.6 Sol (Max)|page_jsonld": {
-          "model": "GPT-5.6 Sol (Max)",
-          "score": 0.659090909090909,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.6 Sol (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 1
-        },
-        "Claude Sonnet 4.6 (Max)|Terminal-Bench Hard: Score:Claude Sonnet 4.6 (Max)|page_jsonld": {
-          "model": "Claude Sonnet 4.6 (Max)",
-          "score": 0.53030303030303,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Claude Sonnet 4.6 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 10
-        },
-        "Muse Spark|Terminal-Bench Hard: Score:Muse Spark|page_jsonld": {
-          "model": "Muse Spark",
-          "score": 0.454545454545455,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Muse Spark",
-          "variant": "page_jsonld",
-          "displayRank": 22
-        },
-        "Qwen3.6 Plus|Terminal-Bench Hard: Score:Qwen3.6 Plus|page_jsonld": {
-          "model": "Qwen3.6 Plus",
-          "score": 0.439393939393939,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.6 Plus",
-          "variant": "page_jsonld",
-          "displayRank": 26
-        },
-        "GLM-5.2 (Max)|Terminal-Bench Hard: Score:GLM-5.2 (Max)|page_jsonld": {
-          "model": "GLM-5.2 (Max)",
-          "score": 0.507575757575758,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:GLM-5.2 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 13
-        },
-        "KAT Coder Pro V2|Terminal-Bench Hard: Score:KAT Coder Pro V2|page_jsonld": {
-          "model": "KAT Coder Pro V2",
-          "score": 0.492424242424242,
-          "rank": null,
-          "comparisonKey": "Terminal-Bench Hard: Score:KAT Coder Pro V2",
-          "variant": "page_jsonld",
-          "displayRank": 14
         }
       }
     },
@@ -6773,6 +6773,249 @@
         }
       }
     },
+    "terminalbench_hard": {
+      "runtimeId": "aa_terminalbench_hard",
+      "familyId": "aa",
+      "title": "Terminal-Bench Hard",
+      "release": "page_jsonld",
+      "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
+      "source": {
+        "benchmark_id": "terminalbench_hard",
+        "status": "enabled",
+        "source_name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
+        "organization": "Artificial Analysis",
+        "source_type": "official_page_endpoint",
+        "official_url": "https://artificialanalysis.ai/evaluations/terminalbench-hard",
+        "endpoint": "https://artificialanalysis.ai/evaluations/terminalbench-hard",
+        "fetch_method": "GET",
+        "update_frequency": "daily",
+        "requires_auth": false,
+        "evaluation_field": "Terminal-Bench Hard: Score",
+        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
+        "release_tracking": "page_jsonld",
+        "hash_required": true,
+        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
+        "jsonld_name": "Terminal-Bench Hard: Score"
+      },
+      "records": {
+        "MiMo-V2.5-Pro (Reasoning)|Terminal-Bench Hard: Score:MiMo-V2.5-Pro (Reasoning)|page_jsonld": {
+          "model": "MiMo-V2.5-Pro (Reasoning)",
+          "score": 0.431818181818182,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:MiMo-V2.5-Pro (Reasoning)",
+          "variant": "page_jsonld",
+          "displayRank": 27
+        },
+        "Gemini 3.5 Flash (Minimal)|Terminal-Bench Hard: Score:Gemini 3.5 Flash (Minimal)|page_jsonld": {
+          "model": "Gemini 3.5 Flash (Minimal)",
+          "score": 0.462121212121212,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Gemini 3.5 Flash (Minimal)",
+          "variant": "page_jsonld",
+          "displayRank": 19
+        },
+        "Kimi K2.6 (Reasoning)|Terminal-Bench Hard: Score:Kimi K2.6 (Reasoning)|page_jsonld": {
+          "model": "Kimi K2.6 (Reasoning)",
+          "score": 0.439393939393939,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Kimi K2.6 (Reasoning)",
+          "variant": "page_jsonld",
+          "displayRank": 24
+        },
+        "GPT-5.5 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.5 (Xhigh)|page_jsonld": {
+          "model": "GPT-5.5 (Xhigh)",
+          "score": 0.606060606060606,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.5 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 4
+        },
+        "Claude Opus 4.5 (Reasoning)|Terminal-Bench Hard: Score:Claude Opus 4.5 (Reasoning)|page_jsonld": {
+          "model": "Claude Opus 4.5 (Reasoning)",
+          "score": 0.46969696969697,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.5 (Reasoning)",
+          "variant": "page_jsonld",
+          "displayRank": 16
+        },
+        "Claude Opus 4.7 (Non-reasoning, High)|Terminal-Bench Hard: Score:Claude Opus 4.7 (Non-reasoning, High)|page_jsonld": {
+          "model": "Claude Opus 4.7 (Non-reasoning, High)",
+          "score": 0.545454545454545,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.7 (Non-reasoning, High)",
+          "variant": "page_jsonld",
+          "displayRank": 7
+        },
+        "Claude Opus 4.6 (Non-reasoning, High)|Terminal-Bench Hard: Score:Claude Opus 4.6 (Non-reasoning, High)|page_jsonld": {
+          "model": "Claude Opus 4.6 (Non-reasoning, High)",
+          "score": 0.484848484848485,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.6 (Non-reasoning, High)",
+          "variant": "page_jsonld",
+          "displayRank": 15
+        },
+        "GPT-5.2 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.2 (Xhigh)|page_jsonld": {
+          "model": "GPT-5.2 (Xhigh)",
+          "score": 0.46969696969697,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.2 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 17
+        },
+        "GPT-5.1 (High)|Terminal-Bench Hard: Score:GPT-5.1 (High)|page_jsonld": {
+          "model": "GPT-5.1 (High)",
+          "score": 0.454545454545455,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.1 (High)",
+          "variant": "page_jsonld",
+          "displayRank": 21
+        },
+        "GPT-5.3 Codex (Xhigh)|Terminal-Bench Hard: Score:GPT-5.3 Codex (Xhigh)|page_jsonld": {
+          "model": "GPT-5.3 Codex (Xhigh)",
+          "score": 0.53030303030303,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.3 Codex (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 9
+        },
+        "Qwen3.6 Max Preview|Terminal-Bench Hard: Score:Qwen3.6 Max Preview|page_jsonld": {
+          "model": "Qwen3.6 Max Preview",
+          "score": 0.439393939393939,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.6 Max Preview",
+          "variant": "page_jsonld",
+          "displayRank": 25
+        },
+        "Qwen3.7 Max|Terminal-Bench Hard: Score:Qwen3.7 Max|page_jsonld": {
+          "model": "Qwen3.7 Max",
+          "score": 0.507575757575758,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.7 Max",
+          "variant": "page_jsonld",
+          "displayRank": 12
+        },
+        "Kimi K2.7 Code|Terminal-Bench Hard: Score:Kimi K2.7 Code|page_jsonld": {
+          "model": "Kimi K2.7 Code",
+          "score": 0.446969696969697,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Kimi K2.7 Code",
+          "variant": "page_jsonld",
+          "displayRank": 23
+        },
+        "Claude Opus 4.8 (Max)|Terminal-Bench Hard: Score:Claude Opus 4.8 (Max)|page_jsonld": {
+          "model": "Claude Opus 4.8 (Max)",
+          "score": 0.583333333333333,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Opus 4.8 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 5
+        },
+        "GPT-5.6 Terra (Xhigh)|Terminal-Bench Hard: Score:GPT-5.6 Terra (Xhigh)|page_jsonld": {
+          "model": "GPT-5.6 Terra (Xhigh)",
+          "score": 0.628787878787879,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.6 Terra (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 2
+        },
+        "Qwen3.7 Plus|Terminal-Bench Hard: Score:Qwen3.7 Plus|page_jsonld": {
+          "model": "Qwen3.7 Plus",
+          "score": 0.46969696969697,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.7 Plus",
+          "variant": "page_jsonld",
+          "displayRank": 18
+        },
+        "GPT-5.4 (Xhigh)|Terminal-Bench Hard: Score:GPT-5.4 (Xhigh)|page_jsonld": {
+          "model": "GPT-5.4 (Xhigh)",
+          "score": 0.575757575757576,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.4 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 6
+        },
+        "GPT-5.4 mini (Xhigh)|Terminal-Bench Hard: Score:GPT-5.4 mini (Xhigh)|page_jsonld": {
+          "model": "GPT-5.4 mini (Xhigh)",
+          "score": 0.522727272727273,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.4 mini (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 11
+        },
+        "Gemini 3.1 Pro Preview|Terminal-Bench Hard: Score:Gemini 3.1 Pro Preview|page_jsonld": {
+          "model": "Gemini 3.1 Pro Preview",
+          "score": 0.537878787878788,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Gemini 3.1 Pro Preview",
+          "variant": "page_jsonld",
+          "displayRank": 8
+        },
+        "DeepSeek V4 Pro 0424 (Max)|Terminal-Bench Hard: Score:DeepSeek V4 Pro 0424 (Max)|page_jsonld": {
+          "model": "DeepSeek V4 Pro 0424 (Max)",
+          "score": 0.462121212121212,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:DeepSeek V4 Pro 0424 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 20
+        },
+        "Claude Fable 5 (Max, Opus 4.8 Fallback)|Terminal-Bench Hard: Score:Claude Fable 5 (Max, Opus 4.8 Fallback)|page_jsonld": {
+          "model": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+          "score": 0.628787878787879,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Fable 5 (Max, Opus 4.8 Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 3
+        },
+        "GPT-5.6 Sol (Max)|Terminal-Bench Hard: Score:GPT-5.6 Sol (Max)|page_jsonld": {
+          "model": "GPT-5.6 Sol (Max)",
+          "score": 0.659090909090909,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GPT-5.6 Sol (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 1
+        },
+        "Claude Sonnet 4.6 (Max)|Terminal-Bench Hard: Score:Claude Sonnet 4.6 (Max)|page_jsonld": {
+          "model": "Claude Sonnet 4.6 (Max)",
+          "score": 0.53030303030303,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Claude Sonnet 4.6 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 10
+        },
+        "Muse Spark|Terminal-Bench Hard: Score:Muse Spark|page_jsonld": {
+          "model": "Muse Spark",
+          "score": 0.454545454545455,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Muse Spark",
+          "variant": "page_jsonld",
+          "displayRank": 22
+        },
+        "Qwen3.6 Plus|Terminal-Bench Hard: Score:Qwen3.6 Plus|page_jsonld": {
+          "model": "Qwen3.6 Plus",
+          "score": 0.439393939393939,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:Qwen3.6 Plus",
+          "variant": "page_jsonld",
+          "displayRank": 26
+        },
+        "GLM-5.2 (Max)|Terminal-Bench Hard: Score:GLM-5.2 (Max)|page_jsonld": {
+          "model": "GLM-5.2 (Max)",
+          "score": 0.507575757575758,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:GLM-5.2 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 13
+        },
+        "KAT Coder Pro V2|Terminal-Bench Hard: Score:KAT Coder Pro V2|page_jsonld": {
+          "model": "KAT Coder Pro V2",
+          "score": 0.492424242424242,
+          "rank": null,
+          "comparisonKey": "Terminal-Bench Hard: Score:KAT Coder Pro V2",
+          "variant": "page_jsonld",
+          "displayRank": 14
+        }
+      }
+    },
     "ifbench": {
       "runtimeId": "aa_ifbench",
       "familyId": "aa",
@@ -7016,249 +7259,6 @@
         }
       }
     },
-    "gdpval_aa_elo": {
-      "runtimeId": "aa_gdpval_elo",
-      "familyId": "aa",
-      "title": "GDPval-AA Elo",
-      "release": "page_jsonld",
-      "contentHash": "e6d9276b777bfa43db0d675b611943c6fa289c3bc62e8a5528f1ed45786510f8",
-      "source": {
-        "benchmark_id": "gdpval_aa_elo",
-        "status": "enabled",
-        "source_name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
-        "organization": "Artificial Analysis",
-        "source_type": "official_page_endpoint",
-        "official_url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "endpoint": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "fetch_method": "GET",
-        "update_frequency": "daily",
-        "requires_auth": false,
-        "evaluation_field": "gdpvalAaElo",
-        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
-        "release_tracking": "page_jsonld",
-        "hash_required": true,
-        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
-        "jsonld_name": "GDPval-AA v2.1 Leaderboard"
-      },
-      "records": {
-        "Claude Fable 5.2 (Max, Default Fallback)|gdpvalAaElo:Claude Fable 5.2 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Fable 5.2 (Max, Default Fallback)",
-          "score": 1832.79,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Fable 5.2 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 5
-        },
-        "Claude Opus 5.5 (Max, Default Fallback)|gdpvalAaElo:Claude Opus 5.5 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 1866.27,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Opus 5.5 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 1
-        },
-        "Gemini 4 Carbon (High)|gdpvalAaElo:Gemini 4 Carbon (High)|page_jsonld": {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 1732.68,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Gemini 4 Carbon (High)",
-          "variant": "page_jsonld",
-          "displayRank": 11
-        },
-        "GPT-6.2 Sol (Max)|gdpvalAaElo:GPT-6.2 Sol (Max)|page_jsonld": {
-          "model": "GPT-6.2 Sol (Max)",
-          "score": 1548.98,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:GPT-6.2 Sol (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 22
-        },
-        "Claude Sonnet 5.5 (Max, Default Fallback)|gdpvalAaElo:Claude Sonnet 5.5 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 1837.82,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Sonnet 5.5 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 4
-        },
-        "GPT-6.1 Terra (Max)|gdpvalAaElo:GPT-6.1 Terra (Max)|page_jsonld": {
-          "model": "GPT-6.1 Terra (Max)",
-          "score": 1476.33,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:GPT-6.1 Terra (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 23
-        },
-        "Muse Wonder Full (Max)|gdpvalAaElo:Muse Wonder Full (Max)|page_jsonld": {
-          "model": "Muse Wonder Full (Max)",
-          "score": 1857.09,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Muse Wonder Full (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 3
-        },
-        "Kimi K3.1 Pro|gdpvalAaElo:Kimi K3.1 Pro|page_jsonld": {
-          "model": "Kimi K3.1 Pro",
-          "score": 1859.96,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Kimi K3.1 Pro",
-          "variant": "page_jsonld",
-          "displayRank": 2
-        },
-        "Muse Wonder (Max)|gdpvalAaElo:Muse Wonder (Max)|page_jsonld": {
-          "model": "Muse Wonder (Max)",
-          "score": 1770.34,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Muse Wonder (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 7
-        },
-        "Qwen4 Max|gdpvalAaElo:Qwen4 Max|page_jsonld": {
-          "model": "Qwen4 Max",
-          "score": 1808.9,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Qwen4 Max",
-          "variant": "page_jsonld",
-          "displayRank": 6
-        },
-        "Claude Haiku 5.5 (Max)|gdpvalAaElo:Claude Haiku 5.5 (Max)|page_jsonld": {
-          "model": "Claude Haiku 5.5 (Max)",
-          "score": 1629.15,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Haiku 5.5 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 21
-        },
-        "Grok 4.7 (Xhigh)|gdpvalAaElo:Grok 4.7 (Xhigh)|page_jsonld": {
-          "model": "Grok 4.7 (Xhigh)",
-          "score": 1719.17,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Grok 4.7 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 12
-        },
-        "DeepSeek V4.1 Flash 1017 (Max)|gdpvalAaElo:DeepSeek V4.1 Flash 1017 (Max)|page_jsonld": {
-          "model": "DeepSeek V4.1 Flash 1017 (Max)",
-          "score": 1745.77,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:DeepSeek V4.1 Flash 1017 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 9
-        },
-        "ERNIE 5.5 Flash Preview|gdpvalAaElo:ERNIE 5.5 Flash Preview|page_jsonld": {
-          "model": "ERNIE 5.5 Flash Preview",
-          "score": 1691.78,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:ERNIE 5.5 Flash Preview",
-          "variant": "page_jsonld",
-          "displayRank": 14
-        },
-        "Inkling 2 Small|gdpvalAaElo:Inkling 2 Small|page_jsonld": {
-          "model": "Inkling 2 Small",
-          "score": 1630.23,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Inkling 2 Small",
-          "variant": "page_jsonld",
-          "displayRank": 20
-        },
-        "MiMo-V2.6-Pro|gdpvalAaElo:MiMo-V2.6-Pro|page_jsonld": {
-          "model": "MiMo-V2.6-Pro",
-          "score": 1692.43,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:MiMo-V2.6-Pro",
-          "variant": "page_jsonld",
-          "displayRank": 13
-        },
-        "GPT-6 Luna (Max)|gdpvalAaElo:GPT-6 Luna (Max)|page_jsonld": {
-          "model": "GPT-6 Luna (Max)",
-          "score": 1446.36,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:GPT-6 Luna (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 24
-        },
-        "Beam 1.0|gdpvalAaElo:Beam 1.0|page_jsonld": {
-          "model": "Beam 1.0",
-          "score": 1177.08,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Beam 1.0",
-          "variant": "page_jsonld",
-          "displayRank": 26
-        },
-        "Nemotron 3.5 Super VL|gdpvalAaElo:Nemotron 3.5 Super VL|page_jsonld": {
-          "model": "Nemotron 3.5 Super VL",
-          "score": 1162.41,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Nemotron 3.5 Super VL",
-          "variant": "page_jsonld",
-          "displayRank": 27
-        },
-        "Claude Fable 5.1 (Max, Default Fallback)|gdpvalAaElo:Claude Fable 5.1 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Fable 5.1 (Max, Default Fallback)",
-          "score": 1767.84,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Fable 5.1 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 8
-        },
-        "Ling 3.1 Flash 1019|gdpvalAaElo:Ling 3.1 Flash 1019|page_jsonld": {
-          "model": "Ling 3.1 Flash 1019",
-          "score": 1660.87,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Ling 3.1 Flash 1019",
-          "variant": "page_jsonld",
-          "displayRank": 17
-        },
-        "Muse Spark 1.3 (Max)|gdpvalAaElo:Muse Spark 1.3 (Max)|page_jsonld": {
-          "model": "Muse Spark 1.3 (Max)",
-          "score": 1680.99,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Muse Spark 1.3 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 15
-        },
-        "Qwen3.8 Max (0902)|gdpvalAaElo:Qwen3.8 Max (0902)|page_jsonld": {
-          "model": "Qwen3.8 Max (0902)",
-          "score": 1677.99,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Qwen3.8 Max (0902)",
-          "variant": "page_jsonld",
-          "displayRank": 16
-        },
-        "Claude Opus 5 (Max)|gdpvalAaElo:Claude Opus 5 (Max)|page_jsonld": {
-          "model": "Claude Opus 5 (Max)",
-          "score": 1733.61,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Claude Opus 5 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 10
-        },
-        "K2 Horizon 375B A23B|gdpvalAaElo:K2 Horizon 375B A23B|page_jsonld": {
-          "model": "K2 Horizon 375B A23B",
-          "score": 1364.67,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:K2 Horizon 375B A23B",
-          "variant": "page_jsonld",
-          "displayRank": 25
-        },
-        "GLM-5.3 (Max)|gdpvalAaElo:GLM-5.3 (Max)|page_jsonld": {
-          "model": "GLM-5.3 (Max)",
-          "score": 1658.58,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:GLM-5.3 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 19
-        },
-        "Grok 4.6 (Xhigh)|gdpvalAaElo:Grok 4.6 (Xhigh)|page_jsonld": {
-          "model": "Grok 4.6 (Xhigh)",
-          "score": 1660.29,
-          "rank": null,
-          "comparisonKey": "gdpvalAaElo:Grok 4.6 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 18
-        }
-      }
-    },
     "mmmu_pro": {
       "runtimeId": "aa_mmmu_pro",
       "familyId": "aa",
@@ -7499,6 +7499,273 @@
           "comparisonKey": "MMMU-Pro: Score:GPT-5.6 Sol (Max)",
           "variant": "page_jsonld",
           "displayRank": 15
+        }
+      }
+    },
+    "mlcr_overall": {
+      "runtimeId": "aa_mlcr_overall",
+      "familyId": "aa",
+      "title": "MLCR Overall",
+      "release": "page_jsonld",
+      "contentHash": "06b6ddf5873fa024eb9b9e8f81cd4abe940a2c96eafffb7a959ad9e57bc7ce64",
+      "source": {
+        "benchmark_id": "mlcr_overall",
+        "status": "enabled",
+        "source_name": "Artificial Analysis MLCR Overall official public Dataset page",
+        "organization": "Artificial Analysis",
+        "source_type": "official_page_endpoint",
+        "official_url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+        "endpoint": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+        "fetch_method": "GET",
+        "update_frequency": "daily",
+        "requires_auth": false,
+        "evaluation_field": "MLCR-AA",
+        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
+        "release_tracking": "page_jsonld",
+        "hash_required": true,
+        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
+        "jsonld_name": "MLCR-AA: Score"
+      },
+      "records": {
+        "Claude Fable 5.2 (Max, Default Fallback)|MLCR-AA:Claude Fable 5.2 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Fable 5.2 (Max, Default Fallback)",
+          "score": 0.438888888888889,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Claude Fable 5.2 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 1
+        },
+        "GPT-6.3 Astra (Max)|MLCR-AA:GPT-6.3 Astra (Max)|page_jsonld": {
+          "model": "GPT-6.3 Astra (Max)",
+          "score": 0.411111111111111,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GPT-6.3 Astra (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 4
+        },
+        "Gemini 4 Neon (Xhigh)|MLCR-AA:Gemini 4 Neon (Xhigh)|page_jsonld": {
+          "model": "Gemini 4 Neon (Xhigh)",
+          "score": 0.316666666666667,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Gemini 4 Neon (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 11
+        },
+        "Claude Opus 5.5 (Max, Default Fallback)|MLCR-AA:Claude Opus 5.5 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Opus 5.5 (Max, Default Fallback)",
+          "score": 0.277777777777778,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Claude Opus 5.5 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 15
+        },
+        "Gemini 4 Carbon (High)|MLCR-AA:Gemini 4 Carbon (High)|page_jsonld": {
+          "model": "Gemini 4 Carbon (High)",
+          "score": 0.194444444444444,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Gemini 4 Carbon (High)",
+          "variant": "page_jsonld",
+          "displayRank": 24
+        },
+        "GPT-6.2 Sol (Max)|MLCR-AA:GPT-6.2 Sol (Max)|page_jsonld": {
+          "model": "GPT-6.2 Sol (Max)",
+          "score": 0.372222222222222,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GPT-6.2 Sol (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 6
+        },
+        "Claude Sonnet 5.5 (Max, Default Fallback)|MLCR-AA:Claude Sonnet 5.5 (Max, Default Fallback)|page_jsonld": {
+          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "score": 0.416666666666667,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Claude Sonnet 5.5 (Max, Default Fallback)",
+          "variant": "page_jsonld",
+          "displayRank": 2
+        },
+        "GPT-6.1 Terra (Max)|MLCR-AA:GPT-6.1 Terra (Max)|page_jsonld": {
+          "model": "GPT-6.1 Terra (Max)",
+          "score": 0.305555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GPT-6.1 Terra (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 12
+        },
+        "Muse Wonder Full (Max)|MLCR-AA:Muse Wonder Full (Max)|page_jsonld": {
+          "model": "Muse Wonder Full (Max)",
+          "score": 0.222222222222222,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Muse Wonder Full (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 19
+        },
+        "Kimi K3.1 Pro|MLCR-AA:Kimi K3.1 Pro|page_jsonld": {
+          "model": "Kimi K3.1 Pro",
+          "score": 0.383333333333333,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Kimi K3.1 Pro",
+          "variant": "page_jsonld",
+          "displayRank": 5
+        },
+        "MiniMax-M4 (Max)|MLCR-AA:MiniMax-M4 (Max)|page_jsonld": {
+          "model": "MiniMax-M4 (Max)",
+          "score": 0.338888888888889,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:MiniMax-M4 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 8
+        },
+        "Muse Wonder (Max)|MLCR-AA:Muse Wonder (Max)|page_jsonld": {
+          "model": "Muse Wonder (Max)",
+          "score": 0.222222222222222,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Muse Wonder (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 20
+        },
+        "Qwen4 Max|MLCR-AA:Qwen4 Max|page_jsonld": {
+          "model": "Qwen4 Max",
+          "score": 0.194444444444444,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Qwen4 Max",
+          "variant": "page_jsonld",
+          "displayRank": 25
+        },
+        "DeepSeek V4.1 Flash 1214 (Max)|MLCR-AA:DeepSeek V4.1 Flash 1214 (Max)|page_jsonld": {
+          "model": "DeepSeek V4.1 Flash 1214 (Max)",
+          "score": 0.322222222222222,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:DeepSeek V4.1 Flash 1214 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 10
+        },
+        "GLM-5.4 (Max)|MLCR-AA:GLM-5.4 (Max)|page_jsonld": {
+          "model": "GLM-5.4 (Max)",
+          "score": 0.205555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GLM-5.4 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 21
+        },
+        "Muse Ember 1.1 (Max)|MLCR-AA:Muse Ember 1.1 (Max)|page_jsonld": {
+          "model": "Muse Ember 1.1 (Max)",
+          "score": 0.227777777777778,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Muse Ember 1.1 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 18
+        },
+        "Mistral 5 Flash (Max)|MLCR-AA:Mistral 5 Flash (Max)|page_jsonld": {
+          "model": "Mistral 5 Flash (Max)",
+          "score": 0.305555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Mistral 5 Flash (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 13
+        },
+        "Amazon Ergo|MLCR-AA:Amazon Ergo|page_jsonld": {
+          "model": "Amazon Ergo",
+          "score": 0.305555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Amazon Ergo",
+          "variant": "page_jsonld",
+          "displayRank": 14
+        },
+        "Claude Haiku 5.5 (Max)|MLCR-AA:Claude Haiku 5.5 (Max)|page_jsonld": {
+          "model": "Claude Haiku 5.5 (Max)",
+          "score": 0.35,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Claude Haiku 5.5 (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 7
+        },
+        "Grok 4.7 (Xhigh)|MLCR-AA:Grok 4.7 (Xhigh)|page_jsonld": {
+          "model": "Grok 4.7 (Xhigh)",
+          "score": 0.2,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Grok 4.7 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 23
+        },
+        "Tencent Hy4|MLCR-AA:Tencent Hy4|page_jsonld": {
+          "model": "Tencent Hy4",
+          "score": 0.327777777777778,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Tencent Hy4",
+          "variant": "page_jsonld",
+          "displayRank": 9
+        },
+        "Muse Glimmer 1.5 (Xhigh)|MLCR-AA:Muse Glimmer 1.5 (Xhigh)|page_jsonld": {
+          "model": "Muse Glimmer 1.5 (Xhigh)",
+          "score": 0.233333333333333,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Muse Glimmer 1.5 (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 17
+        },
+        "Inkling 2 Small|MLCR-AA:Inkling 2 Small|page_jsonld": {
+          "model": "Inkling 2 Small",
+          "score": 0.205555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Inkling 2 Small",
+          "variant": "page_jsonld",
+          "displayRank": 22
+        },
+        "GPT-6 Luna (Max)|MLCR-AA:GPT-6 Luna (Max)|page_jsonld": {
+          "model": "GPT-6 Luna (Max)",
+          "score": 0.261111111111111,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GPT-6 Luna (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 16
+        },
+        "Qwen4 35B A3B (Xhigh)|MLCR-AA:Qwen4 35B A3B (Xhigh)|page_jsonld": {
+          "model": "Qwen4 35B A3B (Xhigh)",
+          "score": 0.0555555555555556,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Qwen4 35B A3B (Xhigh)",
+          "variant": "page_jsonld",
+          "displayRank": 30
+        },
+        "Solar Mini 4.5|MLCR-AA:Solar Mini 4.5|page_jsonld": {
+          "model": "Solar Mini 4.5",
+          "score": 0.183333333333333,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Solar Mini 4.5",
+          "variant": "page_jsonld",
+          "displayRank": 26
+        },
+        "Beam 1.0|MLCR-AA:Beam 1.0|page_jsonld": {
+          "model": "Beam 1.0",
+          "score": 0.177777777777778,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Beam 1.0",
+          "variant": "page_jsonld",
+          "displayRank": 27
+        },
+        "Nemotron 3.5 Super VL|MLCR-AA:Nemotron 3.5 Super VL|page_jsonld": {
+          "model": "Nemotron 3.5 Super VL",
+          "score": 0.133333333333333,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:Nemotron 3.5 Super VL",
+          "variant": "page_jsonld",
+          "displayRank": 28
+        },
+        "GPT-6 Astra (Max)|MLCR-AA:GPT-6 Astra (Max)|page_jsonld": {
+          "model": "GPT-6 Astra (Max)",
+          "score": 0.416666666666667,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:GPT-6 Astra (Max)",
+          "variant": "page_jsonld",
+          "displayRank": 3
+        },
+        "K2 Horizon 375B A23B|MLCR-AA:K2 Horizon 375B A23B|page_jsonld": {
+          "model": "K2 Horizon 375B A23B",
+          "score": 0.122222222222222,
+          "rank": null,
+          "comparisonKey": "MLCR-AA:K2 Horizon 375B A23B",
+          "variant": "page_jsonld",
+          "displayRank": 29
         }
       }
     },
@@ -11071,273 +11338,6 @@
           "comparisonKey": "mini_swe_agent_gpt_5_6_luna_low",
           "variant": "unknown",
           "displayRank": 70
-        }
-      }
-    },
-    "mlcr_overall": {
-      "runtimeId": "aa_mlcr_overall",
-      "familyId": "aa",
-      "title": "MLCR Overall",
-      "release": "page_jsonld",
-      "contentHash": "06b6ddf5873fa024eb9b9e8f81cd4abe940a2c96eafffb7a959ad9e57bc7ce64",
-      "source": {
-        "benchmark_id": "mlcr_overall",
-        "status": "enabled",
-        "source_name": "Artificial Analysis MLCR Overall official public Dataset page",
-        "organization": "Artificial Analysis",
-        "source_type": "official_page_endpoint",
-        "official_url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "endpoint": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "fetch_method": "GET",
-        "update_frequency": "daily",
-        "requires_auth": false,
-        "evaluation_field": "MLCR-AA",
-        "evidence_url": "https://artificialanalysis.ai/api/v2/openapi",
-        "release_tracking": "page_jsonld",
-        "hash_required": true,
-        "notes": "Public official Dataset JSON-LD page; no API key required. Page contract changes fail closed.",
-        "jsonld_name": "MLCR-AA: Score"
-      },
-      "records": {
-        "Claude Fable 5.2 (Max, Default Fallback)|MLCR-AA:Claude Fable 5.2 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Fable 5.2 (Max, Default Fallback)",
-          "score": 0.438888888888889,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Claude Fable 5.2 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 1
-        },
-        "GPT-6.3 Astra (Max)|MLCR-AA:GPT-6.3 Astra (Max)|page_jsonld": {
-          "model": "GPT-6.3 Astra (Max)",
-          "score": 0.411111111111111,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GPT-6.3 Astra (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 4
-        },
-        "Gemini 4 Neon (Xhigh)|MLCR-AA:Gemini 4 Neon (Xhigh)|page_jsonld": {
-          "model": "Gemini 4 Neon (Xhigh)",
-          "score": 0.316666666666667,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Gemini 4 Neon (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 11
-        },
-        "Claude Opus 5.5 (Max, Default Fallback)|MLCR-AA:Claude Opus 5.5 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 0.277777777777778,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Claude Opus 5.5 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 15
-        },
-        "Gemini 4 Carbon (High)|MLCR-AA:Gemini 4 Carbon (High)|page_jsonld": {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 0.194444444444444,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Gemini 4 Carbon (High)",
-          "variant": "page_jsonld",
-          "displayRank": 24
-        },
-        "GPT-6.2 Sol (Max)|MLCR-AA:GPT-6.2 Sol (Max)|page_jsonld": {
-          "model": "GPT-6.2 Sol (Max)",
-          "score": 0.372222222222222,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GPT-6.2 Sol (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 6
-        },
-        "Claude Sonnet 5.5 (Max, Default Fallback)|MLCR-AA:Claude Sonnet 5.5 (Max, Default Fallback)|page_jsonld": {
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 0.416666666666667,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Claude Sonnet 5.5 (Max, Default Fallback)",
-          "variant": "page_jsonld",
-          "displayRank": 2
-        },
-        "GPT-6.1 Terra (Max)|MLCR-AA:GPT-6.1 Terra (Max)|page_jsonld": {
-          "model": "GPT-6.1 Terra (Max)",
-          "score": 0.305555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GPT-6.1 Terra (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 12
-        },
-        "Muse Wonder Full (Max)|MLCR-AA:Muse Wonder Full (Max)|page_jsonld": {
-          "model": "Muse Wonder Full (Max)",
-          "score": 0.222222222222222,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Muse Wonder Full (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 19
-        },
-        "Kimi K3.1 Pro|MLCR-AA:Kimi K3.1 Pro|page_jsonld": {
-          "model": "Kimi K3.1 Pro",
-          "score": 0.383333333333333,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Kimi K3.1 Pro",
-          "variant": "page_jsonld",
-          "displayRank": 5
-        },
-        "MiniMax-M4 (Max)|MLCR-AA:MiniMax-M4 (Max)|page_jsonld": {
-          "model": "MiniMax-M4 (Max)",
-          "score": 0.338888888888889,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:MiniMax-M4 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 8
-        },
-        "Muse Wonder (Max)|MLCR-AA:Muse Wonder (Max)|page_jsonld": {
-          "model": "Muse Wonder (Max)",
-          "score": 0.222222222222222,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Muse Wonder (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 20
-        },
-        "Qwen4 Max|MLCR-AA:Qwen4 Max|page_jsonld": {
-          "model": "Qwen4 Max",
-          "score": 0.194444444444444,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Qwen4 Max",
-          "variant": "page_jsonld",
-          "displayRank": 25
-        },
-        "DeepSeek V4.1 Flash 1214 (Max)|MLCR-AA:DeepSeek V4.1 Flash 1214 (Max)|page_jsonld": {
-          "model": "DeepSeek V4.1 Flash 1214 (Max)",
-          "score": 0.322222222222222,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:DeepSeek V4.1 Flash 1214 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 10
-        },
-        "GLM-5.4 (Max)|MLCR-AA:GLM-5.4 (Max)|page_jsonld": {
-          "model": "GLM-5.4 (Max)",
-          "score": 0.205555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GLM-5.4 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 21
-        },
-        "Muse Ember 1.1 (Max)|MLCR-AA:Muse Ember 1.1 (Max)|page_jsonld": {
-          "model": "Muse Ember 1.1 (Max)",
-          "score": 0.227777777777778,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Muse Ember 1.1 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 18
-        },
-        "Mistral 5 Flash (Max)|MLCR-AA:Mistral 5 Flash (Max)|page_jsonld": {
-          "model": "Mistral 5 Flash (Max)",
-          "score": 0.305555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Mistral 5 Flash (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 13
-        },
-        "Amazon Ergo|MLCR-AA:Amazon Ergo|page_jsonld": {
-          "model": "Amazon Ergo",
-          "score": 0.305555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Amazon Ergo",
-          "variant": "page_jsonld",
-          "displayRank": 14
-        },
-        "Claude Haiku 5.5 (Max)|MLCR-AA:Claude Haiku 5.5 (Max)|page_jsonld": {
-          "model": "Claude Haiku 5.5 (Max)",
-          "score": 0.35,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Claude Haiku 5.5 (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 7
-        },
-        "Grok 4.7 (Xhigh)|MLCR-AA:Grok 4.7 (Xhigh)|page_jsonld": {
-          "model": "Grok 4.7 (Xhigh)",
-          "score": 0.2,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Grok 4.7 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 23
-        },
-        "Tencent Hy4|MLCR-AA:Tencent Hy4|page_jsonld": {
-          "model": "Tencent Hy4",
-          "score": 0.327777777777778,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Tencent Hy4",
-          "variant": "page_jsonld",
-          "displayRank": 9
-        },
-        "Muse Glimmer 1.5 (Xhigh)|MLCR-AA:Muse Glimmer 1.5 (Xhigh)|page_jsonld": {
-          "model": "Muse Glimmer 1.5 (Xhigh)",
-          "score": 0.233333333333333,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Muse Glimmer 1.5 (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 17
-        },
-        "Inkling 2 Small|MLCR-AA:Inkling 2 Small|page_jsonld": {
-          "model": "Inkling 2 Small",
-          "score": 0.205555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Inkling 2 Small",
-          "variant": "page_jsonld",
-          "displayRank": 22
-        },
-        "GPT-6 Luna (Max)|MLCR-AA:GPT-6 Luna (Max)|page_jsonld": {
-          "model": "GPT-6 Luna (Max)",
-          "score": 0.261111111111111,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GPT-6 Luna (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 16
-        },
-        "Qwen4 35B A3B (Xhigh)|MLCR-AA:Qwen4 35B A3B (Xhigh)|page_jsonld": {
-          "model": "Qwen4 35B A3B (Xhigh)",
-          "score": 0.0555555555555556,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Qwen4 35B A3B (Xhigh)",
-          "variant": "page_jsonld",
-          "displayRank": 30
-        },
-        "Solar Mini 4.5|MLCR-AA:Solar Mini 4.5|page_jsonld": {
-          "model": "Solar Mini 4.5",
-          "score": 0.183333333333333,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Solar Mini 4.5",
-          "variant": "page_jsonld",
-          "displayRank": 26
-        },
-        "Beam 1.0|MLCR-AA:Beam 1.0|page_jsonld": {
-          "model": "Beam 1.0",
-          "score": 0.177777777777778,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Beam 1.0",
-          "variant": "page_jsonld",
-          "displayRank": 27
-        },
-        "Nemotron 3.5 Super VL|MLCR-AA:Nemotron 3.5 Super VL|page_jsonld": {
-          "model": "Nemotron 3.5 Super VL",
-          "score": 0.133333333333333,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:Nemotron 3.5 Super VL",
-          "variant": "page_jsonld",
-          "displayRank": 28
-        },
-        "GPT-6 Astra (Max)|MLCR-AA:GPT-6 Astra (Max)|page_jsonld": {
-          "model": "GPT-6 Astra (Max)",
-          "score": 0.416666666666667,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:GPT-6 Astra (Max)",
-          "variant": "page_jsonld",
-          "displayRank": 3
-        },
-        "K2 Horizon 375B A23B|MLCR-AA:K2 Horizon 375B A23B|page_jsonld": {
-          "model": "K2 Horizon 375B A23B",
-          "score": 0.122222222222222,
-          "rank": null,
-          "comparisonKey": "MLCR-AA:K2 Horizon 375B A23B",
-          "variant": "page_jsonld",
-          "displayRank": 29
         }
       }
     }
