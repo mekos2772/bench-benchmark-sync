@@ -478,10 +478,20 @@ benchmarks:
   official_name: AutomationBench-AA
   parent_benchmark_id: artificial_analysis_individual_evaluations
   level: evaluation
-  status: enabled
+  status: disabled
   is_leaderboard: true
   comparison_key: aa_automationbench
   source_registry_id: automationbench_aa
+
+- benchmark_id: automationbench_aa_v1_5
+  display_name: AutomationBench-AA v1.5
+  official_name: AutomationBench-AA v1.5
+  parent_benchmark_id: artificial_analysis_individual_evaluations
+  level: evaluation
+  status: enabled
+  is_leaderboard: true
+  comparison_key: aa_automationbench_v1_5
+  source_registry_id: automationbench_aa_v1_5
 
 - benchmark_id: frontiercode_v2_0
   display_name: FrontierCode 2.0
@@ -508,10 +518,20 @@ benchmarks:
   official_name: GDP.pdf
   parent_benchmark_id: artificial_analysis_individual_evaluations
   level: evaluation
-  status: enabled
+  status: disabled
   is_leaderboard: true
   comparison_key: aa_gdp_pdf
   source_registry_id: gdp_pdf
+
+- benchmark_id: gdp_pdf_v1_1
+  display_name: GDP.pdf v1.1
+  official_name: GDP.pdf v1.1
+  parent_benchmark_id: artificial_analysis_individual_evaluations
+  level: evaluation
+  status: enabled
+  is_leaderboard: true
+  comparison_key: aa_gdp_pdf_v1_1
+  source_registry_id: gdp_pdf_v1_1
 
 - benchmark_id: hle_diamond
   display_name: HLE-Diamond

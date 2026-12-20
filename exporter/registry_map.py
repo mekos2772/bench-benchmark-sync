@@ -49,9 +49,9 @@ FAMILY_DEFS: list[dict[str, Any]] = [
         'boards': [
             ('artificial_analysis_intelligence_index', 'aa_intelligence_index'),
             ('aa_briefcase_v1_1', 'aa_briefcase_v1_1'),
-            ('automationbench_aa', 'aa_automationbench'),
+            ('automationbench_aa_v1_5', 'aa_automationbench_v1_5'),
             ('frontiercode_v2_0', 'aa_frontiercode_v2_0'),
-            ('gdp_pdf', 'aa_gdp_pdf'),
+            ('gdp_pdf_v1_1', 'aa_gdp_pdf_v1_1'),
             ('hle_diamond', 'aa_hle_diamond'),
             ('critpt_v2_hard', 'aa_critpt_v2_hard'),
             ('terminal_bench_science_v0_1', 'aa_terminal_bench_science_v0_1'),

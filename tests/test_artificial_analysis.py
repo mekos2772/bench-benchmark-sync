@@ -567,3 +567,49 @@ def test_terminal_bench_reads_primary_board_score(monkeypatch, benchmark_id, hea
     assert all(row.extra["coverage"] == {
         "collectedModels": 2, "totalModels": 3, "isComplete": False,
     } for row in rows)
+
+
+@pytest.mark.parametrize(
+    ("source_id", "release", "legacy_heading", "other_metric", "score"),
+    [
+        ("automationbench_aa_v1_5", "v1.5",
+         "AutomationBench-AA: Agentic SaaS Workflow Benchmark", "objectives", 0.813),
+        ("gdp_pdf_v1_1", "v1.1", "GDP.pdf Benchmark", "macroCriterionPassRate", 0.436),
+    ],
+)
+def test_versioned_aa_boards_read_only_the_primary_score(
+    monkeypatch, source_id, release, legacy_heading, other_metric, score
+):
+    from pathlib import Path
+
+    import yaml
+
+    config = Path(__file__).resolve().parents[1] / "config" / "sources.yaml"
+    sources = yaml.safe_load(config.read_text(encoding="utf-8"))["sources"]
+    source = next(item for item in sources if item["benchmark_id"] == source_id)
+    heading = source["expected_page_heading"]
+    frame = json.dumps({"initialModels": [
+        {"name": "Example", "slug": "example", "score": score, other_metric: 0.99},
+        {"name": "Unscored", "slug": "unscored", other_metric: 0.99},
+    ]})
+
+    def page(h):
+        return (f"<h1>{h}</h1><script>self.__next_f.push("
+                + json.dumps([1, frame]) + ")</script>").encode()
+
+    monkeypatch.setattr(
+        "collector.artificial_analysis.collector._read_url", lambda *_: page(heading)
+    )
+    collector = ArtificialAnalysisCollector(source)
+    result = collector.fetch()
+    assert result.status == "success"
+    assert result.release_id == release
+    rows = collector.normalize(collector.parse(result.payload))
+    assert {row.model: row.score for row in rows} == {"Example": score, "Unscored": None}
+
+    monkeypatch.setattr(
+        "collector.artificial_analysis.collector._read_url", lambda *_: page(legacy_heading)
+    )
+    rejected = collector.fetch()
+    assert rejected.status == "failed"
+    assert "page version changed" in rejected.error_message

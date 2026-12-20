@@ -65,3 +65,14 @@ The existing `intelligenceIndex` parser remains guarded by the new exact heading
 live structured payload collection must be verified by CI. The standalone
 Terminal-Bench 4.0 page still exists as a legacy evaluation and is left separate;
 no unverified v4.1 score field is configured in this repair.
+
+## 2026-12-20: AutomationBench-AA v1.5 and GDP.pdf v1.1
+
+Both official pages changed their methodology and page headings. The collector
+keeps exact heading checks, disables the superseded source and hierarchy
+entries, and exports separate versioned boards. Historical snapshots are not
+rewritten. Verified the new official payloads: the primary metric is
+`initialModels[].score` on each page (29/140 models for AutomationBench-AA,
+30/102 for GDP.pdf). AutomationBench-AA uses its guardrail-adjusted objective
+score, not the raw objectives metric. GDP.pdf uses all-pass, not mean criterion
+pass rate. The current static export still contains 31 boards.

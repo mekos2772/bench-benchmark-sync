@@ -1049,7 +1049,7 @@ sources:
     models embedded in the public page; coverage is exported explicitly.
 
 - benchmark_id: automationbench_aa
-  status: enabled
+  status: disabled
   source_name: AutomationBench-AA official public page
   organization: Artificial Analysis
   source_type: official_page_endpoint
@@ -1066,6 +1066,25 @@ sources:
   hash_required: true
   notes: Verified 2026-10-28 against official public Next.js initialModels. Scores are limited to the
     models embedded in the public page; coverage is exported explicitly.
+
+- benchmark_id: automationbench_aa_v1_5
+  status: enabled
+  source_name: AutomationBench-AA v1.5 official public page
+  organization: Artificial Analysis
+  source_type: official_page_endpoint
+  official_url: https://artificialanalysis.ai/evaluations/automationbench-aa
+  endpoint: https://artificialanalysis.ai/evaluations/automationbench-aa
+  fetch_method: GET
+  update_frequency: daily
+  requires_auth: false
+  evaluation_field: 'AutomationBench-AA: Score'
+  release_id: v1.5
+  expected_page_heading: 'AutomationBench-AA v1.5: Agentic SaaS Workflow Benchmark'
+  evidence_url: https://artificialanalysis.ai/evaluations/automationbench-aa
+  release_tracking: official_page_heading
+  hash_required: true
+  notes: Verified 2026-12-20 against official initialModels[].score (29 of 140 models).
+    Methodology differs from the previous release; do not merge score history.
 
 - benchmark_id: frontiercode_v2_0
   status: enabled
@@ -1106,7 +1125,7 @@ sources:
     models embedded in the public page; coverage is exported explicitly.
 
 - benchmark_id: gdp_pdf
-  status: enabled
+  status: disabled
   source_name: GDP.pdf official public page
   organization: Artificial Analysis
   source_type: official_page_endpoint
@@ -1123,6 +1142,25 @@ sources:
   hash_required: true
   notes: Verified 2026-10-28 against official public Next.js initialModels. Scores are limited to the
     models embedded in the public page; coverage is exported explicitly.
+
+- benchmark_id: gdp_pdf_v1_1
+  status: enabled
+  source_name: GDP.pdf v1.1 official public page
+  organization: Artificial Analysis
+  source_type: official_page_endpoint
+  official_url: https://artificialanalysis.ai/evaluations/gdp-pdf
+  endpoint: https://artificialanalysis.ai/evaluations/gdp-pdf
+  fetch_method: GET
+  update_frequency: daily
+  requires_auth: false
+  evaluation_field: 'GDP.pdf: All-pass Rate'
+  release_id: v1.1
+  expected_page_heading: 'GDP.pdf v1.1 Benchmark'
+  evidence_url: https://artificialanalysis.ai/evaluations/gdp-pdf
+  release_tracking: official_page_heading
+  hash_required: true
+  notes: Verified 2026-12-20 against official initialModels[].score (30 of 102 models).
+    Methodology differs from the previous release; do not merge score history.
 
 - benchmark_id: hle_diamond
   status: enabled
