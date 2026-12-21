@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-21T00:19:33Z",
-  "windowStart": "2026-12-20T00:19:33Z",
+  "generatedAt": "2026-12-21T05:53:01Z",
+  "windowStart": "2026-12-20T05:53:01Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -52,55 +52,144 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
           "observedAt": "2026-12-20T21:02:31Z",
-          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "contentHash": "726c34de756c4d7273c193d1636ab55a9889a8c6850cf3b8a5558e91e08de30f",
+          "sourceType": "official_benchmark"
+        }
+      ]
+    },
+    "benchmark:Mistral 5 Flash (Max)": {
+      "canonicalId": "benchmark:Mistral 5 Flash (Max)",
+      "provider": null,
+      "modelId": "Mistral 5 Flash (Max)",
+      "displayName": "Mistral 5 Flash (Max)",
+      "version": null,
+      "aliases": [],
+      "releaseDate": null,
+      "status": "unknown",
+      "deprecationDate": null,
+      "releaseType": null,
+      "access": "unknown",
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [],
+      "parameterCount": null,
+      "license": null,
+      "technicalReportUrl": null,
+      "description": null,
+      "contextWindow": null,
+      "maxInputTokens": null,
+      "maxOutputTokens": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": null,
+        "outputPerMillionTokens": null,
+        "cachedInputPerMillionTokens": null
+      },
+      "availability": [],
+      "officialUrl": null,
+      "documentationUrl": null,
+      "modelCardUrl": null,
+      "hubRepo": null,
+      "sourceType": "official_benchmark",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "benchmarkIdentity",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-21T05:53:01Z",
+          "contentHash": "40fef9e161bdad5d236af0f31dc9fc1974f0869e5698405f68036461d3797f7f",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 1,
+  "modelCount": 2,
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
@@ -143,7 +232,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "b088baeca236001b3e4695232398d2cb8d2af641dcc038a09d4cc08bef93760e"
+        "contentHash": "f1ab0ebcdd4f7ad6cf6eccd74967a7964c6da36cdf8531ff24173c6a8bb7c059"
       }
     },
     {
@@ -179,13 +268,13 @@
       "modelIdentity": "aa_briefcase_v1_1:MiniMax-M4 (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "b088baeca236001b3e4695232398d2cb8d2af641dcc038a09d4cc08bef93760e"
+        "contentHash": "f1ab0ebcdd4f7ad6cf6eccd74967a7964c6da36cdf8531ff24173c6a8bb7c059"
       }
     }
   ],
   "eventCount": 2,
   "provenance": {
-    "workflowRunId": "50700054758",
+    "workflowRunId": "50738552152",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }

@@ -4,30 +4,30 @@
   "datasets": {
     "benchmark": {
       "path": "benchmark/livebench-ranking.json",
-      "generatedAt": "2026-12-20T09:25:31Z",
+      "generatedAt": "2026-12-21T10:28:49Z",
       "sourceCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439",
-      "sourceRunId": "50607116008",
+      "sourceRunId": "50780129170",
       "families": 3,
       "boards": 31
     },
     "today": {
       "path": "today/today-events.json",
       "collectorStatePath": "today/today-state.json",
-      "generatedAt": "2026-12-21T00:19:33Z",
+      "generatedAt": "2026-12-21T05:53:01Z",
       "collectorStatus": "ok",
       "eventCount": 2
     },
     "usage": {
       "path": "usage/usage-rankings.json",
-      "generatedAt": "2026-12-20T06:28:09Z",
-      "collectorStatus": "ok"
+      "generatedAt": "2026-12-21T07:19:40Z",
+      "collectorStatus": "partial"
     },
     "intelligence": {
       "indexPath": "intelligence/index.json",
       "latestPath": "intelligence/latest.json",
-      "latestArchiveDate": "2026-12-20",
-      "archiveDays": 80,
-      "totalRecords": 1270
+      "latestArchiveDate": "2026-12-21",
+      "archiveDays": 81,
+      "totalRecords": 1286
     }
   }
 }
