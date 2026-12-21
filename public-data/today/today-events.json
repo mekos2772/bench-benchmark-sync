@@ -1,25 +1,191 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-20T07:54:36Z",
-  "windowStart": "2026-12-19T17:58:21Z",
+  "generatedAt": "2026-12-21T00:19:33Z",
+  "windowStart": "2026-12-20T00:19:33Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
     "model",
     "benchmark"
   ],
-  "models": {},
-  "modelCount": 0,
+  "models": {
+    "benchmark:MiniMax-M4 (Max)": {
+      "canonicalId": "benchmark:MiniMax-M4 (Max)",
+      "provider": null,
+      "modelId": "MiniMax-M4 (Max)",
+      "displayName": "MiniMax-M4 (Max)",
+      "version": null,
+      "aliases": [],
+      "releaseDate": null,
+      "status": "unknown",
+      "deprecationDate": null,
+      "releaseType": null,
+      "access": "unknown",
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [],
+      "parameterCount": null,
+      "license": null,
+      "technicalReportUrl": null,
+      "description": null,
+      "contextWindow": null,
+      "maxInputTokens": null,
+      "maxOutputTokens": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": null,
+        "outputPerMillionTokens": null,
+        "cachedInputPerMillionTokens": null
+      },
+      "availability": [],
+      "officialUrl": null,
+      "documentationUrl": null,
+      "modelCardUrl": null,
+      "hubRepo": null,
+      "sourceType": "official_benchmark",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "benchmarkIdentity",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-20T21:02:31Z",
+          "contentHash": "72304d84059c286ea157e1b20c37f685491cfb61fb45340787317931d20644db",
+          "sourceType": "official_benchmark"
+        }
+      ]
+    }
+  },
+  "modelCount": 1,
   "sourceSummary": {
     "official": 0,
     "catalog": 0,
-    "benchmark": 0
+    "benchmark": 2
   },
-  "events": [],
-  "eventCount": 0,
+  "events": [
+    {
+      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "AA-Briefcase v1.1 官方数据更新",
+      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 30 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.28）、Claude Opus 5.5 (Max, Default Fallback)（1788.57）、Claude Fable 5.2 (Max, Default Fallback)（1776.23）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-20T21:02:31Z",
+      "publishedAt": null,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "contentHash": "f600253b8f5be3554fa3b28bd35fdda232ef96068e5c4ecd08496522db4959c1",
+      "unit": "raw",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.28）",
+        "Claude Opus 5.5 (Max, Default Fallback)（1788.57）",
+        "Claude Fable 5.2 (Max, Default Fallback)（1776.23）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "b088baeca236001b3e4695232398d2cb8d2af641dcc038a09d4cc08bef93760e"
+      }
+    },
+    {
+      "eventId": "4283a45359f92fd93eb0b1e8337257e9",
+      "family": "benchmark",
+      "eventType": "score_changed",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P2",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "normal",
+      "title": "MiniMax-M4 (Max) 分数变化",
+      "summary": "AA-Briefcase v1.1 分数从 1625.05 变为 1623.16（-1.89）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": "MiniMax-M4 (Max)",
+      "modelRef": "benchmark:MiniMax-M4 (Max)",
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-20T21:02:31Z",
+      "publishedAt": null,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "previousScore": 1625.05,
+      "score": 1623.16,
+      "delta": -1.8899999999998727,
+      "unit": "raw",
+      "modelIdentity": "aa_briefcase_v1_1:MiniMax-M4 (Max)",
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "b088baeca236001b3e4695232398d2cb8d2af641dcc038a09d4cc08bef93760e"
+      }
+    }
+  ],
+  "eventCount": 2,
   "provenance": {
-    "workflowRunId": "50598807208",
-    "mainCommit": "995f37c3aade0b1c597c9fcf615c386ef52ce6fb"
+    "workflowRunId": "50700054758",
+    "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
