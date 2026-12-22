@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "dataSource": "benchmark-sync-static",
   "exporterVersion": "0.6.0",
-  "workflowRunId": "50780129170",
+  "workflowRunId": "51029326536",
   "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439",
-  "generatedAt": "2026-12-21T10:28:49Z",
+  "generatedAt": "2026-12-22T10:06:39Z",
   "families": [
     {
       "familyId": "livebench",
@@ -16,56 +16,56 @@
           "title": "LiveBench Overall",
           "stale": false,
           "isOverall": true,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_coding",
           "title": "LiveBench Coding",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_reasoning",
           "title": "LiveBench Reasoning",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_data_analysis",
           "title": "LiveBench Data Analysis",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_long_horizon",
           "title": "LiveBench Long Agentic",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_browser",
           "title": "LiveBench Browser",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_research",
           "title": "LiveBench Research",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         },
         {
           "id": "livebench_design",
           "title": "LiveBench Design",
           "stale": false,
           "isOverall": false,
-          "modelCount": 34
+          "modelCount": 36
         }
       ]
     },
@@ -86,7 +86,7 @@
           "title": "AA-Briefcase v1.1",
           "stale": false,
           "isOverall": false,
-          "modelCount": 30
+          "modelCount": 32
         },
         {
           "id": "aa_automationbench_v1_5",
@@ -100,28 +100,28 @@
           "title": "FrontierCode 2.0",
           "stale": false,
           "isOverall": false,
-          "modelCount": 31
+          "modelCount": 30
         },
         {
           "id": "aa_gdp_pdf_v1_1",
           "title": "GDP.pdf v1.1",
           "stale": false,
           "isOverall": false,
-          "modelCount": 30
+          "modelCount": 31
         },
         {
           "id": "aa_hle_diamond",
           "title": "HLE-Diamond",
           "stale": false,
           "isOverall": false,
-          "modelCount": 31
+          "modelCount": 30
         },
         {
           "id": "aa_critpt_v2_hard",
           "title": "CritPt v2 (Hard Subset)",
           "stale": false,
           "isOverall": false,
-          "modelCount": 31
+          "modelCount": 30
         },
         {
           "id": "aa_terminal_bench_science_v0_1",
@@ -258,9 +258,9 @@
       "unit": "score",
       "comparisonKey": "live_bench:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:13Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:06:04Z",
       "taskCount": 7,
       "source": {
         "name": "LiveBench dated official leaderboard CSV",
@@ -272,6 +272,13 @@
       },
       "coverage": null,
       "entries": [
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          87.36,
+          null,
+          null
+        ],
         [
           "gemini-4-neon",
           "gemini-4-neon",
@@ -290,6 +297,13 @@
           "gpt-6.3-astra",
           "gpt-6.3-astra",
           85.03,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          82.78,
           null,
           null
         ],
@@ -524,9 +538,9 @@
       "unit": "score",
       "comparisonKey": "coding:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:27:58Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:44Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Coding dated official leaderboard CSV",
@@ -542,6 +556,20 @@
           "gpt-6.3-astra",
           "gpt-6.3-astra",
           88.6,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          88.5,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          88.1,
           null,
           null
         ],
@@ -790,9 +818,9 @@
       "unit": "score",
       "comparisonKey": "reasoning:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:15Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:59Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Reasoning dated official leaderboard CSV",
@@ -815,6 +843,13 @@
           "qwen4-max",
           "qwen4-max",
           92.2,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          92.1,
           null,
           null
         ],
@@ -906,6 +941,13 @@
           "gemini-4-neon",
           "gemini-4-neon",
           89.6,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          89.2,
           null,
           null
         ],
@@ -1056,9 +1098,9 @@
       "unit": "score",
       "comparisonKey": "data_analysis:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:08Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:50Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Data Analysis dated official leaderboard CSV",
@@ -1081,6 +1123,13 @@
           "gemini-4-neon",
           "gemini-4-neon",
           85.3,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          84.9,
           null,
           null
         ],
@@ -1239,6 +1288,13 @@
           null
         ],
         [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          75.7,
+          null,
+          null
+        ],
+        [
           "qwen4-35b-a3b",
           "qwen4-35b-a3b",
           74.2,
@@ -1322,9 +1378,9 @@
       "unit": "score",
       "comparisonKey": "long_horizon:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:07Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:55Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Long-Horizon dated official leaderboard CSV",
@@ -1347,6 +1403,20 @@
           "gemini-4-neon",
           "gemini-4-neon",
           82.6,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          80.0,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          75.5,
           null,
           null
         ],
@@ -1588,9 +1658,9 @@
       "unit": "score",
       "comparisonKey": "browser:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:10Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:37Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Browser dated official leaderboard CSV",
@@ -1602,6 +1672,13 @@
       },
       "coverage": null,
       "entries": [
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          97.4,
+          null,
+          null
+        ],
         [
           "gpt-6.3-astra",
           "gpt-6.3-astra",
@@ -1655,6 +1732,13 @@
           "claude-fable-5.2",
           "claude-fable-5.2",
           86.9,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          83.3,
           null,
           null
         ],
@@ -1854,9 +1938,9 @@
       "unit": "score",
       "comparisonKey": "research:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:23Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:06:07Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Research dated official leaderboard CSV",
@@ -1879,6 +1963,13 @@
           "gemini-4-neon",
           "gemini-4-neon",
           94.5,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          93.4,
           null,
           null
         ],
@@ -1963,6 +2054,13 @@
           "minimax-m4",
           "minimax-m4",
           86.8,
+          null,
+          null
+        ],
+        [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          86.3,
           null,
           null
         ],
@@ -2120,9 +2218,9 @@
       "unit": "score",
       "comparisonKey": "design:2026-12-16",
       "stale": false,
-      "snapshotId": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "contentHash": "b7c95fe1dd756fd4871d3c1ca38b8546ba3a25d052e32f2d149044d9c5e34a17",
-      "generatedAt": "2026-12-21T10:28:04Z",
+      "snapshotId": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "contentHash": "6a1a08d4e3f9cd205e12f3dd32cfc5822e9b8553e336157a2b3d35839a960be9",
+      "generatedAt": "2026-12-22T10:05:54Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Design dated official leaderboard CSV",
@@ -2142,6 +2240,13 @@
           null
         ],
         [
+          "claude-sonnet-5.6",
+          "claude-sonnet-5.6",
+          84.9,
+          null,
+          null
+        ],
+        [
           "gpt-6.3-astra",
           "gpt-6.3-astra",
           84.8,
@@ -2152,6 +2257,13 @@
           "claude-opus-5.5",
           "claude-opus-5.5",
           84.5,
+          null,
+          null
+        ],
+        [
+          "claude-opus-5.6",
+          "claude-opus-5.6",
+          83.8,
           null,
           null
         ],
@@ -2386,9 +2498,9 @@
       "unit": "score",
       "comparisonKey": "aa_intelligence_index:v5.1",
       "stale": false,
-      "snapshotId": "161d78285dbccf87c3dc3d14e8e23dfddb2e5eeb9a857a6844106de78abbc3a8",
-      "contentHash": "161d78285dbccf87c3dc3d14e8e23dfddb2e5eeb9a857a6844106de78abbc3a8",
-      "generatedAt": "2026-12-21T10:27:19Z",
+      "snapshotId": "94f5f42fdae5228228f2f61577aa51ede57e01031737607661008b2155576eee",
+      "contentHash": "94f5f42fdae5228228f2f61577aa51ede57e01031737607661008b2155576eee",
+      "generatedAt": "2026-12-22T10:04:57Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Intelligence Index official public page",
@@ -2401,9 +2513,16 @@
       "coverage": {
         "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 96
+        "totalModels": 110
       },
       "entries": [
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          64.82,
+          null,
+          "max with fallback"
+        ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
@@ -2419,18 +2538,18 @@
           "max"
         ],
         [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          59.14,
+          null,
+          "max with fallback"
+        ],
+        [
           "Gemini 4 Neon (Xhigh)",
           "Gemini 4 Neon",
           59.1,
           null,
           "xhigh"
-        ],
-        [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          55.13,
-          null,
-          "max with fallback"
         ],
         [
           "Gemini 4 Carbon (High)",
@@ -2454,13 +2573,6 @@
           "max"
         ],
         [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          51.96,
-          null,
-          "max with fallback"
-        ],
-        [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
           46.99,
@@ -2475,11 +2587,11 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           43.06,
           null,
-          null
+          "max"
         ],
         [
           "MiniMax-M4 (Max)",
@@ -2621,9 +2733,9 @@
       "unit": "raw",
       "comparisonKey": "aa_briefcase_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "d88602130778b4cc22b981e3ef5a71ff374243548460e317c1290d7fd74081dd",
-      "contentHash": "d88602130778b4cc22b981e3ef5a71ff374243548460e317c1290d7fd74081dd",
-      "generatedAt": "2026-12-21T10:27:13Z",
+      "snapshotId": "0c628b957bcdb5752aa8a013007563d30e7aaf62b4f84815c9cbabf79f241325",
+      "contentHash": "0c628b957bcdb5752aa8a013007563d30e7aaf62b4f84815c9cbabf79f241325",
+      "generatedAt": "2026-12-22T10:05:20Z",
       "taskCount": null,
       "source": {
         "name": "AA-Briefcase v1.1 official public page",
@@ -2634,45 +2746,59 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 30,
+        "collectedModels": 32,
         "isComplete": false,
-        "totalModels": 334
+        "totalModels": 348
       },
       "entries": [
         [
           "Claude Sonnet 5.5 (Max, Default Fallback)",
           "Claude Sonnet 5.5",
-          1804.28,
+          1804.23,
           null,
           "max with fallback"
         ],
         [
           "Claude Opus 5.5 (Max, Default Fallback)",
           "Claude Opus 5.5",
-          1788.57,
+          1787.44,
           null,
           "max with fallback"
         ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
-          1776.23,
+          1777.53,
+          null,
+          "max with fallback"
+        ],
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          1756.9,
           null,
           "max with fallback"
         ],
         [
           "Gemini Helium (Xhigh)",
           "Gemini Helium",
-          1752.8,
+          1751.43,
           null,
           "xhigh"
         ],
         [
           "GPT-6.3 Astra (Max)",
           "GPT-6.3 Astra",
-          1749.72,
+          1747.92,
           null,
           "max"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          1731.48,
+          null,
+          "max with fallback"
         ],
         [
           "Muse Wonder Full (Max)",
@@ -2684,30 +2810,30 @@
         [
           "Gemini 4 Neon (Xhigh)",
           "Gemini 4 Neon",
-          1692.37,
+          1690.72,
           null,
           "xhigh"
         ],
         [
           "Qwen4 Max",
           "Qwen4 Max",
-          1678.79,
+          1676.23,
           null,
           null
         ],
         [
           "Mistral 5 Flash (Max)",
           "Mistral 5 Flash",
-          1674.11,
+          1672.71,
           null,
           "max"
         ],
         [
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
-          "Kimi K3.1 Pro",
-          1663.2,
+          1662.45,
           null,
-          null
+          "max"
         ],
         [
           "Muse Wonder (Max)",
@@ -2719,35 +2845,35 @@
         [
           "GLM-5.4 (Max)",
           "GLM-5.4",
-          1652.8,
+          1652.44,
           null,
           "max"
         ],
         [
           "DeepSeek V4.1 Flash 1214 (Max)",
           "DeepSeek V4.1 Flash 1214",
-          1633.84,
+          1632.11,
           null,
           "max"
         ],
         [
           "Grok 4.7 (Xhigh)",
           "Grok 4.7",
-          1629.4,
+          1629.27,
           null,
           "xhigh"
         ],
         [
           "Amazon Ergo",
           "Amazon Ergo",
-          1628.18,
+          1627.4,
           null,
           null
         ],
         [
           "MiniMax-M4 (Max)",
           "MiniMax-M4",
-          1623.16,
+          1623.23,
           null,
           "max"
         ],
@@ -2761,28 +2887,28 @@
         [
           "GPT-6.2 Sol (Max)",
           "GPT-6.2 Sol",
-          1606.75,
+          1606.6,
           null,
           "max"
         ],
         [
           "Muse Ember 1.1 (Max)",
           "Muse Ember 1.1",
-          1568.3,
+          1568.42,
           null,
           "max"
         ],
         [
           "Claude Haiku 5.5 (Max)",
           "Claude Haiku 5.5",
-          1567.27,
+          1567.26,
           null,
           "max"
         ],
         [
           "Muse Glimmer 1.5 (Xhigh)",
           "Muse Glimmer 1.5",
-          1544.67,
+          1543.39,
           null,
           "xhigh"
         ],
@@ -2796,42 +2922,42 @@
         [
           "Qwen4 35B A3B (Xhigh)",
           "Qwen4 35B A3B",
-          1487.63,
+          1489.23,
           null,
           "xhigh"
         ],
         [
           "Tencent Hy4",
           "Tencent Hy4",
-          1441.59,
+          1440.9,
           null,
           null
         ],
         [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
-          1396.21,
+          1396.22,
           null,
           "max"
         ],
         [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
-          1334.86,
+          1334.19,
           null,
           "max"
         ],
         [
           "Solar Mini 4.5",
           "Solar Mini 4.5",
-          1320.01,
+          1319.75,
           null,
           null
         ],
         [
           "K2 Horizon 375B A23B",
           "K2 Horizon 375B A23B",
-          1288.83,
+          1288.49,
           null,
           null
         ],
@@ -2863,9 +2989,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_automationbench_v1_5:v1.5",
       "stale": false,
-      "snapshotId": "1b38c551ce397943c868f136f0a053dbe506aece31a5220a6e999a2ee5bb0787",
-      "contentHash": "1b38c551ce397943c868f136f0a053dbe506aece31a5220a6e999a2ee5bb0787",
-      "generatedAt": "2026-12-21T10:27:18Z",
+      "snapshotId": "044782e364f9d501c73ba8e45f3d0c9c36a6186a0fc8036987beb488272984f4",
+      "contentHash": "044782e364f9d501c73ba8e45f3d0c9c36a6186a0fc8036987beb488272984f4",
+      "generatedAt": "2026-12-22T10:05:00Z",
       "taskCount": null,
       "source": {
         "name": "AutomationBench-AA v1.5 official public page",
@@ -2878,9 +3004,16 @@
       "coverage": {
         "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 140
+        "totalModels": 154
       },
       "entries": [
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.9176,
+          null,
+          "max with fallback"
+        ],
         [
           "Gemini 4 Neon (Xhigh)",
           "Gemini 4 Neon",
@@ -2901,6 +3034,13 @@
           0.8519,
           null,
           "xhigh"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.8343,
+          null,
+          "max with fallback"
         ],
         [
           "GPT-6.3 Astra (Max)",
@@ -2945,11 +3085,11 @@
           null
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.7316,
           null,
-          null
+          "max"
         ],
         [
           "MiniMax-M4 (Max)",
@@ -2964,13 +3104,6 @@
           0.7008,
           null,
           null
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.6929,
-          null,
-          "max with fallback"
         ],
         [
           "Tencent Hy4",
@@ -3006,13 +3139,6 @@
           0.6683,
           null,
           "max"
-        ],
-        [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.6467,
-          null,
-          "max with fallback"
         ],
         [
           "GPT-6.1 Terra (Max)",
@@ -3098,9 +3224,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_frontiercode_v2_0:v2.0",
       "stale": false,
-      "snapshotId": "1400e81c224ab3e492a78153250e1ac8d04be83280ab8829ff9d407d35ceff76",
-      "contentHash": "1400e81c224ab3e492a78153250e1ac8d04be83280ab8829ff9d407d35ceff76",
-      "generatedAt": "2026-12-21T10:27:38Z",
+      "snapshotId": "61333320cd8b83d006be569464fc675e4df7f8ddcf871a9d81949bbc659fe04b",
+      "contentHash": "61333320cd8b83d006be569464fc675e4df7f8ddcf871a9d81949bbc659fe04b",
+      "generatedAt": "2026-12-22T10:05:18Z",
       "taskCount": null,
       "source": {
         "name": "FrontierCode-AA 2.0 official public page",
@@ -3111,17 +3237,24 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 31,
+        "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 199
+        "totalModels": 213
       },
       "entries": [
         [
-          "GPT-6.2 Astra (Xhigh)",
-          "GPT-6.2 Astra",
-          0.4895,
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.5087,
           null,
-          "xhigh"
+          "max with fallback"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.4885,
+          null,
+          "max with fallback"
         ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
@@ -3136,13 +3269,6 @@
           0.4836,
           null,
           "max"
-        ],
-        [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.469,
-          null,
-          "max with fallback"
         ],
         [
           "Gemini 4 Neon (Xhigh)",
@@ -3164,13 +3290,6 @@
           0.4208,
           null,
           "max"
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.4194,
-          null,
-          "max with fallback"
         ],
         [
           "Gemini 4 Carbon (High)",
@@ -3271,11 +3390,11 @@
           "xhigh"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.2545,
           null,
-          null
+          "max"
         ],
         [
           "Inkling 2 Small",
@@ -3347,9 +3466,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_gdp_pdf_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "002f68be9df2e16f4513059e93ca1ae42fc7106ed607c7292f37ce87dbf64805",
-      "contentHash": "002f68be9df2e16f4513059e93ca1ae42fc7106ed607c7292f37ce87dbf64805",
-      "generatedAt": "2026-12-21T10:27:36Z",
+      "snapshotId": "4e32981f02a1799f63a4b71b969f7f37440c49b4bdf3fdb5ac059d0eb84ea778",
+      "contentHash": "4e32981f02a1799f63a4b71b969f7f37440c49b4bdf3fdb5ac059d0eb84ea778",
+      "generatedAt": "2026-12-22T10:05:19Z",
       "taskCount": null,
       "source": {
         "name": "GDP.pdf v1.1 official public page",
@@ -3360,17 +3479,17 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 30,
+        "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 102
+        "totalModels": 116
       },
       "entries": [
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.506,
           null,
-          null
+          "max"
         ],
         [
           "Muse Wonder Full (Max)",
@@ -3378,6 +3497,13 @@
           0.5,
           null,
           "max"
+        ],
+        [
+          "Kimi K3.2 Flash",
+          "Kimi K3.2 Flash",
+          0.49,
+          null,
+          null
         ],
         [
           "Mistral 5 Flash (Max)",
@@ -3422,13 +3548,6 @@
           "xhigh"
         ],
         [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.44,
-          null,
-          "max with fallback"
-        ],
-        [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
           0.436,
@@ -3457,6 +3576,13 @@
           "max"
         ],
         [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.42,
+          null,
+          "max with fallback"
+        ],
+        [
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon",
           0.412,
@@ -3478,18 +3604,18 @@
           null
         ],
         [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.394,
-          null,
-          "max with fallback"
-        ],
-        [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.394,
           null,
           "max"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.392,
+          null,
+          "max with fallback"
         ],
         [
           "DeepSeek V4.1 Flash 1214 (Max)",
@@ -3589,9 +3715,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_hle_diamond:page",
       "stale": false,
-      "snapshotId": "e0ac888625b2843c01ab2418d9ff51d1a3022d2cef5c1fccf409bf588e63c496",
-      "contentHash": "e0ac888625b2843c01ab2418d9ff51d1a3022d2cef5c1fccf409bf588e63c496",
-      "generatedAt": "2026-12-21T10:27:47Z",
+      "snapshotId": "295b53c74f7ac034428f4e4c8b59f88372077914d7cc98b731b89d73722092c7",
+      "contentHash": "295b53c74f7ac034428f4e4c8b59f88372077914d7cc98b731b89d73722092c7",
+      "generatedAt": "2026-12-22T10:05:35Z",
       "taskCount": null,
       "source": {
         "name": "HLE-Diamond official public page",
@@ -3602,9 +3728,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 31,
+        "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 240
+        "totalModels": 254
       },
       "entries": [
         [
@@ -3615,16 +3741,16 @@
           "max with fallback"
         ],
         [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.759,
+          null,
+          "max with fallback"
+        ],
+        [
           "GPT-6.3 Astra (Max)",
           "GPT-6.3 Astra",
           0.739,
-          null,
-          "max"
-        ],
-        [
-          "GPT-6.2 Astra (Max)",
-          "GPT-6.2 Astra",
-          0.722,
           null,
           "max"
         ],
@@ -3643,9 +3769,9 @@
           "high"
         ],
         [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.679,
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.657,
           null,
           "max with fallback"
         ],
@@ -3662,13 +3788,6 @@
           0.64,
           null,
           "max"
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.533,
-          null,
-          "max with fallback"
         ],
         [
           "Muse Wonder Full (Max)",
@@ -3706,11 +3825,11 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.373,
           null,
-          null
+          "max"
         ],
         [
           "GLM-5.4 (Max)",
@@ -3838,9 +3957,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_critpt_v2_hard:v2:hard",
       "stale": false,
-      "snapshotId": "e19ccfa61d911df4defd69c4121a0a083d1898023aea9654e1db9066159a3f96",
-      "contentHash": "e19ccfa61d911df4defd69c4121a0a083d1898023aea9654e1db9066159a3f96",
-      "generatedAt": "2026-12-21T10:27:31Z",
+      "snapshotId": "8a754d0a8951d3813ce57aae9eb8ee89ef87c80f1eda513e4031910aa26ad581",
+      "contentHash": "8a754d0a8951d3813ce57aae9eb8ee89ef87c80f1eda513e4031910aa26ad581",
+      "generatedAt": "2026-12-22T10:05:16Z",
       "taskCount": null,
       "source": {
         "name": "CritPt v2 (Hard Subset) official public page",
@@ -3851,9 +3970,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 31,
+        "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 204
+        "totalModels": 215
       },
       "entries": [
         [
@@ -3871,11 +3990,11 @@
           "max"
         ],
         [
-          "GPT-6 Astra (Medium)",
-          "GPT-6 Astra",
-          0.72,
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.705,
           null,
-          "medium"
+          "max with fallback"
         ],
         [
           "Gemini 4 Carbon (High)",
@@ -3885,18 +4004,18 @@
           "high"
         ],
         [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.68,
-          null,
-          "max with fallback"
-        ],
-        [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
           0.68,
           null,
           "max"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.66,
+          null,
+          "max with fallback"
         ],
         [
           "Gemini Helium (Xhigh)",
@@ -3918,13 +4037,6 @@
           0.605,
           null,
           "xhigh"
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.59,
-          null,
-          "max with fallback"
         ],
         [
           "Muse Wonder Full (Max)",
@@ -3953,13 +4065,6 @@
           0.505,
           null,
           "max"
-        ],
-        [
-          "Kimi K3.1 Pro",
-          "Kimi K3.1 Pro",
-          0.495,
-          null,
-          null
         ],
         [
           "MiniMax-M4 (Max)",
@@ -4000,6 +4105,13 @@
           "DeepSeek V4.1 Flash 1214 (Max)",
           "DeepSeek V4.1 Flash 1214",
           0.42,
+          null,
+          "max"
+        ],
+        [
+          "Kimi K3.1 Pro (Max)",
+          "Kimi K3.1 Pro",
+          0.39,
           null,
           "max"
         ],
@@ -4087,9 +4199,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_terminal_bench_science_v0_1:v0.1",
       "stale": false,
-      "snapshotId": "e518d012dba5f6112ac979cd52d44c0c3fada29da39e873fc95d6a8f18ac72b5",
-      "contentHash": "e518d012dba5f6112ac979cd52d44c0c3fada29da39e873fc95d6a8f18ac72b5",
-      "generatedAt": "2026-12-21T10:28:40Z",
+      "snapshotId": "c50d3b30339b8e3c30c7de7491dad2f6073912dd1f60046ec1cfe5fd0c13411f",
+      "contentHash": "c50d3b30339b8e3c30c7de7491dad2f6073912dd1f60046ec1cfe5fd0c13411f",
+      "generatedAt": "2026-12-22T10:06:27Z",
       "taskCount": null,
       "source": {
         "name": "Terminal-Bench-Science 0.1 official public page",
@@ -4102,7 +4214,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 212
+        "totalModels": 226
       },
       "entries": [
         [
@@ -4120,9 +4232,23 @@
           "xhigh"
         ],
         [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.7762,
+          null,
+          "max with fallback"
+        ],
+        [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
           0.7333,
+          null,
+          "max with fallback"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.7048,
           null,
           "max with fallback"
         ],
@@ -4148,13 +4274,6 @@
           "high"
         ],
         [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.5905,
-          null,
-          "max with fallback"
-        ],
-        [
           "Gemini Helium (Xhigh)",
           "Gemini Helium",
           0.5905,
@@ -4167,13 +4286,6 @@
           0.5762,
           null,
           "max"
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.5333,
-          null,
-          "max with fallback"
         ],
         [
           "MiniMax-M4 (Max)",
@@ -4190,11 +4302,11 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.3429,
           null,
-          null
+          "max"
         ],
         [
           "DeepSeek V4.1 Flash 1214 (Max)",
@@ -4336,9 +4448,9 @@
       "unit": "ratio",
       "comparisonKey": "terminal_bench_v4_0:page_jsonld",
       "stale": false,
-      "snapshotId": "8302784e8fe48e6d2e375f73634c0c85020e9e3f69f04eac6e17aa6bd91eb24f",
-      "contentHash": "8302784e8fe48e6d2e375f73634c0c85020e9e3f69f04eac6e17aa6bd91eb24f",
-      "generatedAt": "2026-12-21T10:28:45Z",
+      "snapshotId": "863f90f303d0987548d582f56ccb86dfff0d1f7cae3f39bef8e1242be0040811",
+      "contentHash": "863f90f303d0987548d582f56ccb86dfff0d1f7cae3f39bef8e1242be0040811",
+      "generatedAt": "2026-12-22T10:06:30Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
@@ -4355,11 +4467,11 @@
       },
       "entries": [
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.6717,
           null,
-          null
+          "max"
         ],
         [
           "Gemini 4 Carbon (High)",
@@ -4557,9 +4669,9 @@
       "unit": "ratio",
       "comparisonKey": "humanitys_last_exam:page_jsonld",
       "stale": false,
-      "snapshotId": "7f44ea726c2b233cdc9963fb24239c74f8c2930d0a9af4b168798a753cbb649e",
-      "contentHash": "7f44ea726c2b233cdc9963fb24239c74f8c2930d0a9af4b168798a753cbb649e",
-      "generatedAt": "2026-12-21T10:27:50Z",
+      "snapshotId": "24bfa8f7274eabaac582799371350bb6a9fd37050dee4bad4f1e6957eecef503",
+      "contentHash": "24bfa8f7274eabaac582799371350bb6a9fd37050dee4bad4f1e6957eecef503",
+      "generatedAt": "2026-12-22T10:05:37Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Humanity's Last Exam official public Dataset page",
@@ -4646,11 +4758,11 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.5246,
           null,
-          null
+          "max"
         ],
         [
           "Muse Wonder (Max)",
@@ -4780,7 +4892,7 @@
       "stale": false,
       "snapshotId": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
       "contentHash": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
-      "generatedAt": "2026-12-21T10:27:49Z",
+      "generatedAt": "2026-12-22T10:05:33Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GPQA Diamond official public Dataset page",
@@ -4999,9 +5111,9 @@
       "unit": "ratio",
       "comparisonKey": "scicode:page_jsonld",
       "stale": false,
-      "snapshotId": "22068c843b047e48cd7a4d66a228331b64e16ebfbdf1a89a0d766cd3b8ef6798",
-      "contentHash": "22068c843b047e48cd7a4d66a228331b64e16ebfbdf1a89a0d766cd3b8ef6798",
-      "generatedAt": "2026-12-21T10:28:28Z",
+      "snapshotId": "af4c28dbdfe1ed058d08431c07c23c3102303f93f5d2206cc881e6610d4379f9",
+      "contentHash": "af4c28dbdfe1ed058d08431c07c23c3102303f93f5d2206cc881e6610d4379f9",
+      "generatedAt": "2026-12-22T10:06:14Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis SciCode official public Dataset page",
@@ -5074,11 +5186,11 @@
           null
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.6076,
           null,
-          null
+          "max"
         ],
         [
           "Muse Wonder (Max)",
@@ -5220,9 +5332,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_lcr:page_jsonld",
       "stale": false,
-      "snapshotId": "00e3c3a659e494888e8324c82b16272990f4da073178055fc82f295efaafd1d0",
-      "contentHash": "00e3c3a659e494888e8324c82b16272990f4da073178055fc82f295efaafd1d0",
-      "generatedAt": "2026-12-21T10:27:18Z",
+      "snapshotId": "fb9ac38ab6530a1e808af2eb034faa6656a6bd99fd6f7ec6db2c26a2157b4454",
+      "contentHash": "fb9ac38ab6530a1e808af2eb034faa6656a6bd99fd6f7ec6db2c26a2157b4454",
+      "generatedAt": "2026-12-22T10:04:59Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis AA LCR official public Dataset page",
@@ -5253,11 +5365,11 @@
           null
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.8633,
           null,
-          null
+          "max"
         ],
         [
           "MiMo-V2.6-Pro",
@@ -5372,11 +5484,11 @@
           "high"
         ],
         [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.8267,
+          "GPT-5.3 Codex (Xhigh)",
+          "GPT-5.3 Codex",
+          0.8333,
           null,
-          "max with fallback"
+          "xhigh"
         ],
         [
           "GPT-6.1 Terra (Max)",
@@ -5441,9 +5553,9 @@
       "unit": "score",
       "comparisonKey": "aa_omniscience_index_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "690c1173cb53935d547ad73f2541040ca8f046b425ed5bc2bac7195461ff9047",
-      "contentHash": "690c1173cb53935d547ad73f2541040ca8f046b425ed5bc2bac7195461ff9047",
-      "generatedAt": "2026-12-21T10:27:15Z",
+      "snapshotId": "afc6d1322c0d9b802c36351c95ade6abc7cc21f92ccb2f18f83b8684eeb75caa",
+      "contentHash": "afc6d1322c0d9b802c36351c95ade6abc7cc21f92ccb2f18f83b8684eeb75caa",
+      "generatedAt": "2026-12-22T10:04:59Z",
       "taskCount": null,
       "source": {
         "name": "AA-Omniscience v1.1 official public page",
@@ -5456,13 +5568,27 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 213
+        "totalModels": 227
       },
       "entries": [
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          68.83,
+          null,
+          "max with fallback"
+        ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
           66.77,
+          null,
+          "max with fallback"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          61.77,
           null,
           "max with fallback"
         ],
@@ -5479,13 +5605,6 @@
           53.5,
           null,
           "high"
-        ],
-        [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          48.13,
-          null,
-          "max with fallback"
         ],
         [
           "Gemini Helium (Xhigh)",
@@ -5523,18 +5642,11 @@
           "max"
         ],
         [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          30.47,
-          null,
-          "max with fallback"
-        ],
-        [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           29.87,
           null,
-          null
+          "max"
         ],
         [
           "GPT-6.1 Terra (Max)",
@@ -5683,9 +5795,9 @@
       "unit": "ratio",
       "comparisonKey": "critpt:page_jsonld",
       "stale": false,
-      "snapshotId": "65ce595042c776fe9c74cfefd59be6625acec492c1ec4cd7bcf34bde13e832f2",
-      "contentHash": "65ce595042c776fe9c74cfefd59be6625acec492c1ec4cd7bcf34bde13e832f2",
-      "generatedAt": "2026-12-21T10:27:30Z",
+      "snapshotId": "af6a4c7db53731f49fc2a9dcf7533fc366cc7ec447321b3ab697589f223c6d3f",
+      "contentHash": "af6a4c7db53731f49fc2a9dcf7533fc366cc7ec447321b3ab697589f223c6d3f",
+      "generatedAt": "2026-12-22T10:05:14Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis CritPt official public Dataset page",
@@ -5842,11 +5954,11 @@
           null
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.2457,
           null,
-          null
+          "max"
         ],
         [
           "GPT-6 Luna (Max)",
@@ -5904,9 +6016,9 @@
       "unit": "raw",
       "comparisonKey": "gdpval_aa_elo:page_jsonld",
       "stale": false,
-      "snapshotId": "e6d9276b777bfa43db0d675b611943c6fa289c3bc62e8a5528f1ed45786510f8",
-      "contentHash": "e6d9276b777bfa43db0d675b611943c6fa289c3bc62e8a5528f1ed45786510f8",
-      "generatedAt": "2026-12-21T10:27:41Z",
+      "snapshotId": "5272fe9530f3ad037219c0872fcf191bf98fa92085138bf45c984fc0345fe075",
+      "contentHash": "5272fe9530f3ad037219c0872fcf191bf98fa92085138bf45c984fc0345fe075",
+      "generatedAt": "2026-12-22T10:05:30Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
@@ -5919,7 +6031,7 @@
       "coverage": {
         "collectedModels": 27,
         "isComplete": false,
-        "totalModels": 323
+        "totalModels": 333
       },
       "entries": [
         [
@@ -5930,16 +6042,16 @@
           "max with fallback"
         ],
         [
-          "Kimi K3.1 Pro",
-          "Kimi K3.1 Pro",
-          1859.96,
-          null,
-          null
-        ],
-        [
           "Muse Wonder Full (Max)",
           "Muse Wonder Full",
           1857.09,
+          null,
+          "max"
+        ],
+        [
+          "Kimi K3.1 Pro (Max)",
+          "Kimi K3.1 Pro",
+          1856.85,
           null,
           "max"
         ],
@@ -5953,16 +6065,30 @@
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
-          1832.79,
+          1832.99,
           null,
           "max with fallback"
         ],
         [
           "Qwen4 Max",
           "Qwen4 Max",
-          1808.9,
+          1815.13,
           null,
           null
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          1804.27,
+          null,
+          "max with fallback"
+        ],
+        [
+          "Claude Fable 5.1 (Max, Default Fallback)",
+          "Claude Fable 5.1",
+          1774.04,
+          null,
+          "max with fallback"
         ],
         [
           "Muse Wonder (Max)",
@@ -5972,9 +6098,9 @@
           "max"
         ],
         [
-          "Claude Fable 5.1 (Max, Default Fallback)",
-          "Claude Fable 5.1",
-          1767.84,
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          1768.84,
           null,
           "max with fallback"
         ],
@@ -5988,7 +6114,7 @@
         [
           "Claude Opus 5 (Max)",
           "Claude Opus 5",
-          1733.61,
+          1735.78,
           null,
           "max"
         ],
@@ -6002,21 +6128,21 @@
         [
           "Grok 4.7 (Xhigh)",
           "Grok 4.7",
-          1719.17,
+          1722.4,
           null,
           "xhigh"
         ],
         [
-          "MiMo-V2.6-Pro",
-          "MiMo-V2.6-Pro",
-          1692.43,
+          "ERNIE 5.5 Flash Preview",
+          "ERNIE 5.5 Flash Preview",
+          1699.8,
           null,
           null
         ],
         [
-          "ERNIE 5.5 Flash Preview",
-          "ERNIE 5.5 Flash Preview",
-          1691.78,
+          "MiMo-V2.6-Pro",
+          "MiMo-V2.6-Pro",
+          1693.03,
           null,
           null
         ],
@@ -6030,28 +6156,21 @@
         [
           "Qwen3.8 Max (0902)",
           "Qwen3.8 Max (0902)",
-          1677.99,
+          1680.07,
           null,
           null
         ],
         [
           "Ling 3.1 Flash 1019",
           "Ling 3.1 Flash 1019",
-          1660.87,
+          1666.88,
           null,
           null
         ],
         [
-          "Grok 4.6 (Xhigh)",
-          "Grok 4.6",
-          1660.29,
-          null,
-          "xhigh"
-        ],
-        [
-          "GLM-5.3 (Max)",
-          "GLM-5.3",
-          1658.58,
+          "Claude Haiku 5.5 (Max)",
+          "Claude Haiku 5.5",
+          1631.8,
           null,
           "max"
         ],
@@ -6063,37 +6182,30 @@
           null
         ],
         [
-          "Claude Haiku 5.5 (Max)",
-          "Claude Haiku 5.5",
-          1629.15,
-          null,
-          "max"
-        ],
-        [
           "GPT-6.2 Sol (Max)",
           "GPT-6.2 Sol",
-          1548.98,
+          1551.76,
           null,
           "max"
         ],
         [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
-          1476.33,
+          1480.53,
           null,
           "max"
         ],
         [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
-          1446.36,
+          1451.44,
           null,
           "max"
         ],
         [
           "K2 Horizon 375B A23B",
           "K2 Horizon 375B A23B",
-          1364.67,
+          1367.0,
           null,
           null
         ],
@@ -6127,7 +6239,7 @@
       "stale": false,
       "snapshotId": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
       "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
-      "generatedAt": "2026-12-21T10:28:45Z",
+      "generatedAt": "2026-12-22T10:06:31Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
@@ -6348,7 +6460,7 @@
       "stale": false,
       "snapshotId": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
       "contentHash": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
-      "generatedAt": "2026-12-21T10:28:49Z",
+      "generatedAt": "2026-12-22T10:06:39Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v2.1 official public Dataset page",
@@ -6569,7 +6681,7 @@
       "stale": false,
       "snapshotId": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
       "contentHash": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
-      "generatedAt": "2026-12-21T10:27:55Z",
+      "generatedAt": "2026-12-22T10:06:04Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis IFBench official public Dataset page",
@@ -6788,9 +6900,9 @@
       "unit": "ratio",
       "comparisonKey": "mmmu_pro:page_jsonld",
       "stale": false,
-      "snapshotId": "5a9d78417d291243196d14ab306ad82d3ae2e204d169a28d04c34a86a4f08592",
-      "contentHash": "5a9d78417d291243196d14ab306ad82d3ae2e204d169a28d04c34a86a4f08592",
-      "generatedAt": "2026-12-21T10:28:40Z",
+      "snapshotId": "e16e842be3ea0ec166decda1e47fc0452ed23f5362e0852394cdf80cc77c3599",
+      "contentHash": "e16e842be3ea0ec166decda1e47fc0452ed23f5362e0852394cdf80cc77c3599",
+      "generatedAt": "2026-12-22T10:06:12Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MMMU-Pro official public Dataset page",
@@ -6803,7 +6915,7 @@
       "coverage": {
         "collectedModels": 27,
         "isComplete": false,
-        "totalModels": 327
+        "totalModels": 328
       },
       "entries": [
         [
@@ -6891,11 +7003,11 @@
           "high"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.8387,
           null,
-          null
+          "max"
         ],
         [
           "Muse Wonder (High)",
@@ -6926,6 +7038,13 @@
           "max"
         ],
         [
+          "Kimi K3.2 Flash",
+          "Kimi K3.2 Flash",
+          0.8277,
+          null,
+          null
+        ],
+        [
           "Qwen3.8 Max (0902)",
           "Qwen3.8 Max (0902)",
           0.8277,
@@ -6936,13 +7055,6 @@
           "Gemini 3.1 Pro Preview",
           "Gemini 3.1 Pro Preview",
           0.8243,
-          null,
-          null
-        ],
-        [
-          "Qwen3.8 Max",
-          "Qwen3.8 Max",
-          0.8231,
           null,
           null
         ],
@@ -7009,9 +7121,9 @@
       "unit": "score",
       "comparisonKey": "artificial_analysis_openness_index:page_jsonld",
       "stale": false,
-      "snapshotId": "c81c73bf67b80bb5ec5c7e5c1e2fd34b5b55a1895f61dd9ab84f84d2c5da1a68",
-      "contentHash": "c81c73bf67b80bb5ec5c7e5c1e2fd34b5b55a1895f61dd9ab84f84d2c5da1a68",
-      "generatedAt": "2026-12-21T10:27:18Z",
+      "snapshotId": "0095bdbbca34baafa6c66b670609f7abdd0e2f8cc4cbd5274f2b6ba61c7234f5",
+      "contentHash": "0095bdbbca34baafa6c66b670609f7abdd0e2f8cc4cbd5274f2b6ba61c7234f5",
+      "generatedAt": "2026-12-22T10:05:01Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Artificial Analysis Openness Index official Data API",
@@ -8904,11 +9016,11 @@
           null
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           33.33,
           null,
-          null
+          "max"
         ],
         [
           "Amazon Ergo",
@@ -9631,9 +9743,9 @@
       "unit": "ratio",
       "comparisonKey": "mlcr_overall:page_jsonld",
       "stale": false,
-      "snapshotId": "06b6ddf5873fa024eb9b9e8f81cd4abe940a2c96eafffb7a959ad9e57bc7ce64",
-      "contentHash": "06b6ddf5873fa024eb9b9e8f81cd4abe940a2c96eafffb7a959ad9e57bc7ce64",
-      "generatedAt": "2026-12-21T10:28:26Z",
+      "snapshotId": "cd748276e46d185da91f9f30b7970abfb670a77a1c35909d5c916dd87edc3443",
+      "contentHash": "cd748276e46d185da91f9f30b7970abfb670a77a1c35909d5c916dd87edc3443",
+      "generatedAt": "2026-12-22T10:06:34Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MLCR Overall official public Dataset page",
@@ -9646,29 +9758,29 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 218
+        "totalModels": 222
       },
       "entries": [
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.5889,
+          null,
+          "max with fallback"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.4778,
+          null,
+          "max with fallback"
+        ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
           0.4389,
           null,
           "max with fallback"
-        ],
-        [
-          "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "Claude Sonnet 5.5",
-          0.4167,
-          null,
-          "max with fallback"
-        ],
-        [
-          "GPT-6 Astra (Max)",
-          "GPT-6 Astra",
-          0.4167,
-          null,
-          "max"
         ],
         [
           "GPT-6.3 Astra (Max)",
@@ -9678,11 +9790,11 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro",
+          "Kimi K3.1 Pro (Max)",
           "Kimi K3.1 Pro",
           0.3833,
           null,
-          null
+          "max"
         ],
         [
           "GPT-6.2 Sol (Max)",
@@ -9690,6 +9802,13 @@
           0.3722,
           null,
           "max"
+        ],
+        [
+          "Gemini Helium (Xhigh)",
+          "Gemini Helium",
+          0.3556,
+          null,
+          "xhigh"
         ],
         [
           "Claude Haiku 5.5 (Max)",
@@ -9746,13 +9865,6 @@
           0.3056,
           null,
           null
-        ],
-        [
-          "Claude Opus 5.5 (Max, Default Fallback)",
-          "Claude Opus 5.5",
-          0.2778,
-          null,
-          "max with fallback"
         ],
         [
           "GPT-6 Luna (Max)",
@@ -9875,7 +9987,7 @@
       "stale": false,
       "snapshotId": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
       "contentHash": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
-      "generatedAt": "2026-12-21T10:27:36Z",
+      "generatedAt": "2026-12-22T10:05:18Z",
       "taskCount": null,
       "source": {
         "name": "DeepSWE v1.1 official leaderboard JSON",
