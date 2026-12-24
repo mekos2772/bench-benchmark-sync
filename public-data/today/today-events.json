@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-24T06:49:47Z",
-  "windowStart": "2026-12-23T06:49:47Z",
+  "generatedAt": "2026-12-24T20:06:05Z",
+  "windowStart": "2026-12-23T20:06:05Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,690 +10,6 @@
     "benchmark"
   ],
   "models": {
-    "hf:inclusionAI/MergeBench-VL": {
-      "canonicalId": "hf:inclusionAI/MergeBench-VL",
-      "provider": "InclusionAI",
-      "modelId": "inclusionAI/MergeBench-VL",
-      "displayName": "MergeBench-VL",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-23T06:55:50Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": "apache-2.0",
-      "technicalReportUrl": null,
-      "description": "*MergeBench-VL** is a benchmark for evaluating multimodal model merging across diverse capabilities. We release 12 task-specific expert checkpoints fine-tuned from two multimodal foundation models, Qwen3.5-9B and Gemma-4-12B-IT, covering six domains: Grounding, Chart, VQA, OCR, GUI, and Embodied.",
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-      "hubRepo": "inclusionAI/MergeBench-VL",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InclusionAI",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:internlm/Sage-NCP-Preview-9B-Instruct": {
-      "canonicalId": "hf:internlm/Sage-NCP-Preview-9B-Instruct",
-      "provider": "InternLM",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Instruct",
-      "displayName": "Sage-NCP-Preview-9B-Instruct",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-23T19:14:30Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 8896602394,
-      "license": "apache-2.0",
-      "technicalReportUrl": "https://arxiv.org/abs/2609.10715",
-      "description": "Base · **Instruct** · Agent · Blender · All checkpoints Overview · Architecture · Single-GPU inference · Results · Quick start · LMDeploy · License · Citation",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-      "hubRepo": "internlm/Sage-NCP-Preview-9B-Instruct",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "technicalReportUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:internlm/Sage-NCP-Preview-9B-Blender": {
-      "canonicalId": "hf:internlm/Sage-NCP-Preview-9B-Blender",
-      "provider": "InternLM",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Blender",
-      "displayName": "Sage-NCP-Preview-9B-Blender",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-23T19:11:43Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 8896602394,
-      "license": "apache-2.0",
-      "technicalReportUrl": "https://arxiv.org/abs/2609.10715",
-      "description": "Base · Instruct · Agent · **Blender** · All checkpoints Overview · Text to 3D · LMDeploy · Run 3DCodeBench · Architecture · Single-GPU inference · Training data · 3DCodeBench · Additional runs · Citation · License",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-      "hubRepo": "internlm/Sage-NCP-Preview-9B-Blender",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "technicalReportUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:internlm/Sage-NCP-Preview-9B-Agent": {
-      "canonicalId": "hf:internlm/Sage-NCP-Preview-9B-Agent",
-      "provider": "InternLM",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Agent",
-      "displayName": "Sage-NCP-Preview-9B-Agent",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-23T19:11:43Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 8896602394,
-      "license": "apache-2.0",
-      "technicalReportUrl": "https://arxiv.org/abs/2609.10715",
-      "description": "Base · Instruct · **Agent** · Blender · All checkpoints Overview · Architecture · Single-GPU inference · Results · Quick start · LMDeploy · Limitations · License · Citation",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-      "hubRepo": "internlm/Sage-NCP-Preview-9B-Agent",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "technicalReportUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
     "openrouter:tencent/hy4.1-flash": {
       "canonicalId": "openrouter:tencent/hy4.1-flash",
       "provider": "Tencent",
@@ -864,2053 +180,6 @@
         }
       ]
     },
-    "benchmark:GLM-5.4 (Max)": {
-      "canonicalId": "benchmark:GLM-5.4 (Max)",
-      "provider": null,
-      "modelId": "GLM-5.4 (Max)",
-      "displayName": "GLM-5.4 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Artificial Analysis Openness Index official Data API",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "dab6d4f77fb0e117830aca763092044421f800e26d0d9edcbcedf0355673406c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:o3": {
-      "canonicalId": "benchmark:o3",
-      "provider": null,
-      "modelId": "o3",
-      "displayName": "o3",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Artificial Analysis Openness Index official Data API",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-          "observedAt": "2026-12-23T20:44:53Z",
-          "contentHash": "a0af14d31c74943f0d87f3b17ac139f7f58ef0362efdbc4b58a04ce72712db92",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Amazon Ergo": {
-      "canonicalId": "benchmark:Amazon Ergo",
-      "provider": null,
-      "modelId": "Amazon Ergo",
-      "displayName": "Amazon Ergo",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "60659232568344c73d05a27c548a338ac6ee0667bf0532e6d82d10ee2bd19a2e",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Beam 1.0": {
-      "canonicalId": "benchmark:Beam 1.0",
-      "provider": null,
-      "modelId": "Beam 1.0",
-      "displayName": "Beam 1.0",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c2439f7f1365e3070cde17acfe1183eb9bbe9312aeb3c0befe7fe2377b3984e8",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Fable 5.2 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Fable 5.2 (Max, Default Fallback)",
-      "provider": null,
-      "modelId": "Claude Fable 5.2 (Max, Default Fallback)",
-      "displayName": "Claude Fable 5.2 (Max, Default Fallback)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fc2fe5e2e635620dc7d59b36b5746889a9590349981ee79b6f3090a5e1517920",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Haiku 5.5 (Max)": {
-      "canonicalId": "benchmark:Claude Haiku 5.5 (Max)",
-      "provider": null,
-      "modelId": "Claude Haiku 5.5 (Max)",
-      "displayName": "Claude Haiku 5.5 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "fe797babc572b08d6405d00d2e4465ac49ca6148c753663d698c3fbb46c94dd4",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Opus 5.6 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Opus 5.6 (Max, Default Fallback)",
-      "provider": null,
-      "modelId": "Claude Opus 5.6 (Max, Default Fallback)",
-      "displayName": "Claude Opus 5.6 (Max, Default Fallback)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "79867d86527fe4f87560348abe8db54fe0f725455eb08013c365947e5da40973",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Claude Sonnet 5.6 (Max, Default Fallback)": {
-      "canonicalId": "benchmark:Claude Sonnet 5.6 (Max, Default Fallback)",
-      "provider": null,
-      "modelId": "Claude Sonnet 5.6 (Max, Default Fallback)",
-      "displayName": "Claude Sonnet 5.6 (Max, Default Fallback)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9591492000218b09a1763d167697ea4041fbf9231edf11a3c7877b2a52d12bb3",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:DeepSeek V4.1 Flash 1214 (Max)": {
-      "canonicalId": "benchmark:DeepSeek V4.1 Flash 1214 (Max)",
-      "provider": null,
-      "modelId": "DeepSeek V4.1 Flash 1214 (Max)",
-      "displayName": "DeepSeek V4.1 Flash 1214 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "7b3e565458aed37aeabe56ae2b0041b9e1c6f4cb136ac5cdad3fee2efa1465f3",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6 Luna (Max)": {
-      "canonicalId": "benchmark:GPT-6 Luna (Max)",
-      "provider": null,
-      "modelId": "GPT-6 Luna (Max)",
-      "displayName": "GPT-6 Luna (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "9494e352b657eade92a60dfda64b1f6e642fa6efef8232f07b8ba6d503e0be59",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6.1 Terra (Max)": {
-      "canonicalId": "benchmark:GPT-6.1 Terra (Max)",
-      "provider": null,
-      "modelId": "GPT-6.1 Terra (Max)",
-      "displayName": "GPT-6.1 Terra (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "4ae7b431544e963b13fa5b25c5a2455bfad291a66ebc195c154d4c6ffaa4381e",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6.2 Sol (Max)": {
-      "canonicalId": "benchmark:GPT-6.2 Sol (Max)",
-      "provider": null,
-      "modelId": "GPT-6.2 Sol (Max)",
-      "displayName": "GPT-6.2 Sol (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3c2917d5b5d3015db106291dd6cd313fd3ad77a182927965fb70cc9158af01e7",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GPT-6.3 Astra (Max)": {
-      "canonicalId": "benchmark:GPT-6.3 Astra (Max)",
-      "provider": null,
-      "modelId": "GPT-6.3 Astra (Max)",
-      "displayName": "GPT-6.3 Astra (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "36fe6214da1598da3f8f7db3608423acf12e7a2ec59315fce2a6e88ae1f115de",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Carbon (High)": {
-      "canonicalId": "benchmark:Gemini 4 Carbon (High)",
-      "provider": null,
-      "modelId": "Gemini 4 Carbon (High)",
-      "displayName": "Gemini 4 Carbon (High)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "c1bfc928cc69d473cf79dbb5c8435482aad399063e4a56d5a130900475131157",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Neon (Xhigh)": {
-      "canonicalId": "benchmark:Gemini 4 Neon (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini 4 Neon (Xhigh)",
-      "displayName": "Gemini 4 Neon (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d13188a2c90db69ee84ac05e001b734db60292e6702c03d0b050a6ede901c624",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini Helium (Xhigh)": {
-      "canonicalId": "benchmark:Gemini Helium (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini Helium (Xhigh)",
-      "displayName": "Gemini Helium (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "a3f35880500fd9b0e212a34df3c5b2033c7f4800f1394722af7bbc25283261a4",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Grok 4.7 (Xhigh)": {
-      "canonicalId": "benchmark:Grok 4.7 (Xhigh)",
-      "provider": null,
-      "modelId": "Grok 4.7 (Xhigh)",
-      "displayName": "Grok 4.7 (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "184005da79288b39416d7bb22554b6229b7567ba4e788041aa9087336b814a9f",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Inkling 2 Small": {
-      "canonicalId": "benchmark:Inkling 2 Small",
-      "provider": null,
-      "modelId": "Inkling 2 Small",
-      "displayName": "Inkling 2 Small",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d2798d188eec079c0b5c074f35b3f90854d9f300e7b681c7630412f4ddd1160c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Kimi K3.1 Pro (Max)": {
-      "canonicalId": "benchmark:Kimi K3.1 Pro (Max)",
-      "provider": null,
-      "modelId": "Kimi K3.1 Pro (Max)",
-      "displayName": "Kimi K3.1 Pro (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "03f2bb1d04025d694c8d6edbdb2435bcd1fbfb6163cf9d70a4422f44a09c40b6",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:MiniMax-M4 (Max)": {
-      "canonicalId": "benchmark:MiniMax-M4 (Max)",
-      "provider": null,
-      "modelId": "MiniMax-M4 (Max)",
-      "displayName": "MiniMax-M4 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d70fc4d0769fc88bd8829b572d85c528f44c17572ce2d1c5cd103b658e3c736e",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Mistral 5 Flash (Max)": {
-      "canonicalId": "benchmark:Mistral 5 Flash (Max)",
-      "provider": null,
-      "modelId": "Mistral 5 Flash (Max)",
-      "displayName": "Mistral 5 Flash (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "ebfcb71f53fe0bba2c99d9857182ec55aa986dedb4fd00fcdfd6f6738a49c496",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Muse Ember 1.1 (Max)": {
-      "canonicalId": "benchmark:Muse Ember 1.1 (Max)",
-      "provider": null,
-      "modelId": "Muse Ember 1.1 (Max)",
-      "displayName": "Muse Ember 1.1 (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "54079aaadd277a10e57191690f5733600a3906bc6fc04be6e0cc50253e505e53",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Muse Glimmer 1.5 (Xhigh)": {
-      "canonicalId": "benchmark:Muse Glimmer 1.5 (Xhigh)",
-      "provider": null,
-      "modelId": "Muse Glimmer 1.5 (Xhigh)",
-      "displayName": "Muse Glimmer 1.5 (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "67c9e6c74196543a7420bd076631599d115f9476e8c737b42d251916c2b3b847",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
     "benchmark:Muse Wonder (Max)": {
       "canonicalId": "benchmark:Muse Wonder (Max)",
       "provider": null,
@@ -2947,500 +216,55 @@
       "modelCardUrl": null,
       "hubRepo": null,
       "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
+      "sourceOwner": "Terminal-Bench-Science 0.1 official public page",
       "evidence": [
         {
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "496ecf53a8998dc8ed6f6500b857013941af5e24939f4be42ced4c028c5d1f3c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Muse Wonder Full (Max)": {
-      "canonicalId": "benchmark:Muse Wonder Full (Max)",
-      "provider": null,
-      "modelId": "Muse Wonder Full (Max)",
-      "displayName": "Muse Wonder Full (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "bea1d16e1c17b72d90bd1afc076452928da5ce6eec49cf4de7c918ad981e1e5d",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Nemotron 3.5 Super VL": {
-      "canonicalId": "benchmark:Nemotron 3.5 Super VL",
-      "provider": null,
-      "modelId": "Nemotron 3.5 Super VL",
-      "displayName": "Nemotron 3.5 Super VL",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "5dc59809e48354ceeafa093af30278f07f3752ef507676b127344b68643d165a",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Qwen4 35B A3B (Xhigh)": {
-      "canonicalId": "benchmark:Qwen4 35B A3B (Xhigh)",
-      "provider": null,
-      "modelId": "Qwen4 35B A3B (Xhigh)",
-      "displayName": "Qwen4 35B A3B (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b2a9f007ae3b1ee4f284a56d2edda4e6d31b514392165d0c00b3fe9b68ebb26c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Qwen4 Max": {
-      "canonicalId": "benchmark:Qwen4 Max",
-      "provider": null,
-      "modelId": "Qwen4 Max",
-      "displayName": "Qwen4 Max",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "3cf7192939683040986c50e391ce823bd62d8f08a6ea219d06c44cb980c613d5",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Solar Mini 4.5": {
-      "canonicalId": "benchmark:Solar Mini 4.5",
-      "provider": null,
-      "modelId": "Solar Mini 4.5",
-      "displayName": "Solar Mini 4.5",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "eaa82cfea75c120503d294fcddd08c782e0eaff57ff3903365e908dab1e12890",
+          "contentHash": "42575eda7c3e3c9fbd3715a729dde494578664292a31da7b4b99c1742f85b137",
           "sourceType": "official_benchmark"
         }
       ]
@@ -3487,58 +311,58 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "85d9e1a76c301ba5b14f7be55c66fc2fc09be02a5c507b314b09c27cd09eff31",
+          "contentHash": "b631a72eeaae5af15b475b586be30c3e47859e1cd07858662c8e391e55250c66",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:GPT-6.2 Astra (Xhigh)": {
-      "canonicalId": "benchmark:GPT-6.2 Astra (Xhigh)",
+    "benchmark:Mistral 5 Flash (Max)": {
+      "canonicalId": "benchmark:Mistral 5 Flash (Max)",
       "provider": null,
-      "modelId": "GPT-6.2 Astra (Xhigh)",
-      "displayName": "GPT-6.2 Astra (Xhigh)",
+      "modelId": "Mistral 5 Flash (Max)",
+      "displayName": "Mistral 5 Flash (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -3576,58 +400,58 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "d29eaf3e28e87e52fc543dbe3b859df6beaacefd9be7e79f38cb9dfe089af342",
+          "contentHash": "565662b1b6252b237ff60c63d00e936add91d16f2821400b595811236672b6b5",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:DeepSeek V4.1 Flash 1214 (High)": {
-      "canonicalId": "benchmark:DeepSeek V4.1 Flash 1214 (High)",
+    "benchmark:o3": {
+      "canonicalId": "benchmark:o3",
       "provider": null,
-      "modelId": "DeepSeek V4.1 Flash 1214 (High)",
-      "displayName": "DeepSeek V4.1 Flash 1214 (High)",
+      "modelId": "o3",
+      "displayName": "o3",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -3664,210 +488,151 @@
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "8f18f6a7fcaa83baf5e0b4b76a61c1280ec07105fe45601e8fbfae5a1725f261",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "d6a1d1d4c09a0d23741783dc1350a44e685ef5e0fd90706cae72698665c90520",
+          "sourceType": "official_benchmark"
+        }
+      ]
+    },
+    "benchmark:GLM-5.4 (Max)": {
+      "canonicalId": "benchmark:GLM-5.4 (Max)",
+      "provider": null,
+      "modelId": "GLM-5.4 (Max)",
+      "displayName": "GLM-5.4 (Max)",
+      "version": null,
+      "aliases": [],
+      "releaseDate": null,
+      "status": "unknown",
+      "deprecationDate": null,
+      "releaseType": null,
+      "access": "unknown",
+      "modalities": {
+        "input": [],
+        "output": []
+      },
+      "capabilities": [],
+      "parameterCount": null,
+      "license": null,
+      "technicalReportUrl": null,
+      "description": null,
+      "contextWindow": null,
+      "maxInputTokens": null,
+      "maxOutputTokens": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": null,
+        "outputPerMillionTokens": null,
+        "cachedInputPerMillionTokens": null
+      },
+      "availability": [],
+      "officialUrl": null,
+      "documentationUrl": null,
+      "modelCardUrl": null,
+      "hubRepo": null,
+      "sourceType": "official_benchmark",
+      "sourceOwner": "Artificial Analysis Artificial Analysis Openness Index official Data API",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
+          "sourceType": "official_benchmark"
+        },
+        {
+          "field": "benchmarkIdentity",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
+          "observedAt": "2026-12-23T20:44:53Z",
+          "contentHash": "215b066b8c03c51c9c8fdfd92d264ab0b9467716b46a3a9d2d1162874310811f",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 37,
+  "modelCount": 6,
   "sourceSummary": {
-    "official": 4,
+    "official": 0,
     "catalog": 1,
-    "benchmark": 25
+    "benchmark": 24
   },
   "events": [
-    {
-      "eventId": "454fb5db8c6773037ff0585a2240be79",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Sage-NCP-Preview-9B-Instruct 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 8.9B，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Sage-NCP-Preview-9B-Instruct",
-      "repo": "internlm/Sage-NCP-Preview-9B-Instruct",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Instruct",
-      "modelRef": "hf:internlm/Sage-NCP-Preview-9B-Instruct",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-          "observedAt": "2026-12-23T19:14:30Z",
-          "contentHash": "6887e310b055e128f56c8aba5030259c6345c65fa4ed9660da86185340f97a56",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-      "observedAt": "2026-12-23T19:14:30Z",
-      "publishedAt": "2026-12-23T19:14:30Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Sage-NCP-Preview-9B-Instruct",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
-      }
-    },
-    {
-      "eventId": "11cf74c6d98872bd682706d5376e72d5",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Sage-NCP-Preview-9B-Blender 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 8.9B，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Sage-NCP-Preview-9B-Blender",
-      "repo": "internlm/Sage-NCP-Preview-9B-Blender",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Blender",
-      "modelRef": "hf:internlm/Sage-NCP-Preview-9B-Blender",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "7baacc0fce45add711cbb76de4961a7b6c767c78588fc652c27c37a274072f43",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-      "observedAt": "2026-12-23T19:11:43Z",
-      "publishedAt": "2026-12-23T19:11:43Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Sage-NCP-Preview-9B-Blender",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
-      }
-    },
-    {
-      "eventId": "20f385b297b384bd1f432d38f35e3317",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Sage-NCP-Preview-9B-Agent 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 8.9B，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Sage-NCP-Preview-9B-Agent",
-      "repo": "internlm/Sage-NCP-Preview-9B-Agent",
-      "modelId": "internlm/Sage-NCP-Preview-9B-Agent",
-      "modelRef": "hf:internlm/Sage-NCP-Preview-9B-Agent",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-          "observedAt": "2026-12-23T19:11:43Z",
-          "contentHash": "42682eee2000064f077fe9504da8866ce57481248714fa80c33da0681413ffe5",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-      "observedAt": "2026-12-23T19:11:43Z",
-      "publishedAt": "2026-12-23T19:11:43Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Sage-NCP-Preview-9B-Agent",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
-      }
-    },
-    {
-      "eventId": "ac2c76b66ec134e38d1c415220b938cf",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "MergeBench-VL 开放权重发布",
-      "summary": "InclusionAI 在官方组织发布新模型：许可 apache-2.0。",
-      "repoId": "inclusionAI/MergeBench-VL",
-      "repo": "inclusionAI/MergeBench-VL",
-      "modelId": "inclusionAI/MergeBench-VL",
-      "modelRef": "hf:inclusionAI/MergeBench-VL",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InclusionAI",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-          "observedAt": "2026-12-23T06:55:50Z",
-          "contentHash": "390fafef7f004fe36b86483c0db453b411876f9917d756c4f7627789b869c48d",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/inclusionAI/MergeBench-VL",
-      "observedAt": "2026-12-23T06:55:50Z",
-      "publishedAt": "2026-12-23T06:55:50Z",
-      "source": "Hugging Face · InclusionAI",
-      "eventIdentity": "open-release:inclusionAI/MergeBench-VL",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/inclusionAI/MergeBench-VL",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
-      }
-    },
     {
       "eventId": "21d679df522ec479b3f2d787d5a04d72",
       "family": "benchmark",
@@ -3904,7 +669,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -3943,7 +708,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -3982,7 +747,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4021,7 +786,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4060,7 +825,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4099,7 +864,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4138,7 +903,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4177,7 +942,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4213,7 +978,7 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Muse Wonder (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4252,7 +1017,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4291,7 +1056,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4330,7 +1095,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/scicode",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4369,7 +1134,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4408,7 +1173,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4447,7 +1212,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4486,7 +1251,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4525,46 +1290,44 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
-      "eventId": "9745645755ae989f94ca75029c440388",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
+      "eventId": "2456bfe528d17fad3534e70d0f6141c5",
+      "family": "model",
+      "eventType": "catalog_model_added",
+      "eventClass": "model_catalog",
+      "trustTier": "catalog",
       "priority": "P1",
       "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "MLCR Overall 官方数据更新",
-      "summary": "MLCR Overall 官方数据发生变化；共 30 个模型 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（58.9%）、Claude Sonnet 5.6 (Max, Default Fallback)（47.8%）、Claude Fable 5.2 (Max, Default Fallback)（43.9%）。",
+      "isOfficial": false,
+      "severity": "normal",
+      "title": "Hy4.1 flash 新增可用",
+      "summary": "Hy4.1 flash 新增可用：上下文 1,048,576 tokens，价格 $0.035/$0.1405 每百万 tokens。",
       "repoId": null,
       "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-      "observedAt": "2026-12-23T07:55:19Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis MLCR Overall official public Dataset page",
-      "benchmarkId": "aa_mlcr_overall",
-      "benchmarkTitle": "MLCR Overall",
-      "release": "page_jsonld",
-      "contentHash": "c680562365e65e63b2628b3842ae26792bf382daf4b15e7a61641c2c079387ab",
-      "unit": "ratio",
-      "modelCount": 30,
-      "topModels": [
-        "Claude Opus 5.6 (Max, Default Fallback)（58.9%）",
-        "Claude Sonnet 5.6 (Max, Default Fallback)（47.8%）",
-        "Claude Fable 5.2 (Max, Default Fallback)（43.9%）"
+      "modelId": "tencent/hy4.1-flash",
+      "modelRef": "openrouter:tencent/hy4.1-flash",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "Tencent",
+      "evidence": [
+        {
+          "field": "catalogEntry",
+          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
+          "observedAt": "2026-12-24T04:01:42Z",
+          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
+          "sourceType": "openrouter_catalog"
+        }
       ],
+      "url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "observedAt": "2026-12-24T04:01:42Z",
+      "publishedAt": "2026-12-24T04:01:42Z",
+      "source": "OpenRouter · Tencent",
+      "eventIdentity": "catalog:tencent/hy4.1-flash",
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4603,44 +1366,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
-      }
-    },
-    {
-      "eventId": "2456bfe528d17fad3534e70d0f6141c5",
-      "family": "model",
-      "eventType": "catalog_model_added",
-      "eventClass": "model_catalog",
-      "trustTier": "catalog",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "Hy4.1 flash 新增可用",
-      "summary": "Hy4.1 flash 新增可用：上下文 1,048,576 tokens，价格 $0.035/$0.1405 每百万 tokens。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "tencent/hy4.1-flash",
-      "modelRef": "openrouter:tencent/hy4.1-flash",
-      "sourceType": "openrouter_catalog",
-      "sourceOwner": "Tencent",
-      "evidence": [
-        {
-          "field": "catalogEntry",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        }
-      ],
-      "url": "https://openrouter.ai/tencent/hy4.1-flash",
-      "observedAt": "2026-12-24T04:01:42Z",
-      "publishedAt": "2026-12-24T04:01:42Z",
-      "source": "OpenRouter · Tencent",
-      "eventIdentity": "catalog:tencent/hy4.1-flash",
-      "provenance": {
-        "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4676,7 +1402,7 @@
       "modelIdentity": "aa_intelligence_index:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4711,7 +1437,7 @@
       "modelIdentity": "aa_intelligence_index:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4747,7 +1473,7 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Mistral 5 Flash (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4784,7 +1510,7 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4821,7 +1547,7 @@
       "modelIdentity": "aa_openness_index:o3",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     },
     {
@@ -4857,13 +1583,13 @@
       "modelIdentity": "aa_openness_index:GLM-5.4 (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "2438dfdfbf52ad603f13387637befb78cd656e8868b084d7dca74216920d44fa"
+        "contentHash": "1e7ec7ba31c0fe9c06ad9e7a8dec6a48f1846a4927d1d95231d36489216944cc"
       }
     }
   ],
-  "eventCount": 30,
+  "eventCount": 25,
   "provenance": {
-    "workflowRunId": "51530064710",
+    "workflowRunId": "51658373828",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
