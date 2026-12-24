@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "dataSource": "benchmark-sync-static",
   "exporterVersion": "0.6.0",
-  "workflowRunId": "51302586717",
+  "workflowRunId": "51563092617",
   "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439",
-  "generatedAt": "2026-12-23T09:54:53Z",
+  "generatedAt": "2026-12-24T10:15:07Z",
   "families": [
     {
       "familyId": "livebench",
@@ -76,7 +76,7 @@
       "boards": [
         {
           "id": "aa_intelligence_index",
-          "title": "Artificial Analysis Intelligence Index v5.1",
+          "title": "Artificial Analysis Intelligence Index v5.1.1",
           "stale": false,
           "isOverall": true,
           "modelCount": 29
@@ -219,7 +219,7 @@
           "title": "Artificial Analysis Openness Index",
           "stale": false,
           "isOverall": false,
-          "modelCount": 370
+          "modelCount": 373
         },
         {
           "id": "aa_mlcr_overall",
@@ -260,7 +260,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:19Z",
+      "generatedAt": "2026-12-24T10:14:29Z",
       "taskCount": 7,
       "source": {
         "name": "LiveBench dated official leaderboard CSV",
@@ -547,7 +547,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:09Z",
+      "generatedAt": "2026-12-24T10:14:13Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Coding dated official leaderboard CSV",
@@ -834,7 +834,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:25Z",
+      "generatedAt": "2026-12-24T10:14:40Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Reasoning dated official leaderboard CSV",
@@ -1121,7 +1121,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:13Z",
+      "generatedAt": "2026-12-24T10:14:47Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Data Analysis dated official leaderboard CSV",
@@ -1408,7 +1408,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:17Z",
+      "generatedAt": "2026-12-24T10:14:26Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Long-Horizon dated official leaderboard CSV",
@@ -1695,7 +1695,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:06Z",
+      "generatedAt": "2026-12-24T10:14:12Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Browser dated official leaderboard CSV",
@@ -1982,7 +1982,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:30Z",
+      "generatedAt": "2026-12-24T10:14:28Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Research dated official leaderboard CSV",
@@ -2269,7 +2269,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-23T09:54:10Z",
+      "generatedAt": "2026-12-24T10:14:44Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Design dated official leaderboard CSV",
@@ -2546,17 +2546,17 @@
       "rankingId": "aa_intelligence_index",
       "benchmarkId": "artificial_analysis_intelligence_index",
       "familyId": "aa",
-      "title": "Artificial Analysis Intelligence Index v5.1",
+      "title": "Artificial Analysis Intelligence Index v5.1.1",
       "category": "artificial_analysis_intelligence_index",
-      "release": "v5.1",
-      "releaseId": "v5.1",
+      "release": "v5.1.1",
+      "releaseId": "v5.1.1",
       "metric": "Artificial Analysis Intelligence Index: Score",
       "unit": "score",
-      "comparisonKey": "aa_intelligence_index:v5.1",
+      "comparisonKey": "aa_intelligence_index:v5.1.1",
       "stale": false,
-      "snapshotId": "94f5f42fdae5228228f2f61577aa51ede57e01031737607661008b2155576eee",
-      "contentHash": "94f5f42fdae5228228f2f61577aa51ede57e01031737607661008b2155576eee",
-      "generatedAt": "2026-12-23T09:53:17Z",
+      "snapshotId": "0e3e3c982950fb942787b72e4e40fc625ea8bd015d8140b1ee5ead076fdd9d7f",
+      "contentHash": "0e3e3c982950fb942787b72e4e40fc625ea8bd015d8140b1ee5ead076fdd9d7f",
+      "generatedAt": "2026-12-24T10:13:33Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Intelligence Index official public page",
@@ -2569,20 +2569,20 @@
       "coverage": {
         "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 110
+        "totalModels": 111
       },
       "entries": [
         [
           "Claude Opus 5.6 (Max, Default Fallback)",
           "Claude Opus 5.6",
-          64.82,
+          65.23,
           null,
           "max with fallback"
         ],
         [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
-          61.62,
+          61.89,
           null,
           "max with fallback"
         ],
@@ -2594,30 +2594,30 @@
           "max"
         ],
         [
-          "Claude Sonnet 5.6 (Max, Default Fallback)",
-          "Claude Sonnet 5.6",
-          59.14,
-          null,
-          "max with fallback"
-        ],
-        [
           "Gemini 4 Neon (Xhigh)",
           "Gemini 4 Neon",
-          59.1,
+          59.39,
           null,
           "xhigh"
         ],
         [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          59.31,
+          null,
+          "max with fallback"
+        ],
+        [
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon",
-          55.12,
+          55.32,
           null,
           "high"
         ],
         [
           "Gemini Helium (Xhigh)",
           "Gemini Helium",
-          54.76,
+          55.31,
           null,
           "xhigh"
         ],
@@ -2631,7 +2631,7 @@
         [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
-          46.99,
+          47.06,
           null,
           "max"
         ],
@@ -2643,37 +2643,44 @@
           "max"
         ],
         [
-          "Kimi K3.1 Pro (Max)",
-          "Kimi K3.1 Pro",
-          43.06,
+          "MiniMax-M4 (Max)",
+          "MiniMax-M4",
+          43.39,
           null,
           "max"
         ],
         [
-          "MiniMax-M4 (Max)",
-          "MiniMax-M4",
-          42.71,
+          "Kimi K3.1 Pro (Max)",
+          "Kimi K3.1 Pro",
+          43.16,
           null,
           "max"
         ],
         [
           "Muse Wonder (Max)",
           "Muse Wonder",
-          39.88,
+          40.31,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (Max)",
+          "DeepSeek V4.1 Flash 1214",
+          39.57,
           null,
           "max"
         ],
         [
           "Qwen4 Max",
           "Qwen4 Max",
-          39.24,
+          39.44,
           null,
           null
         ],
         [
-          "DeepSeek V4.1 Flash 1214 (Max)",
-          "DeepSeek V4.1 Flash 1214",
-          37.67,
+          "Muse Ember 1.1 (Max)",
+          "Muse Ember 1.1",
+          37.37,
           null,
           "max"
         ],
@@ -2685,39 +2692,32 @@
           "max"
         ],
         [
-          "Muse Ember 1.1 (Max)",
-          "Muse Ember 1.1",
-          37.09,
-          null,
-          "max"
-        ],
-        [
           "Mistral 5 Flash (Max)",
           "Mistral 5 Flash",
-          36.67,
+          36.74,
           null,
           "max"
         ],
         [
           "Amazon Ergo",
           "Amazon Ergo",
-          34.83,
+          35.07,
           null,
           null
         ],
         [
-          "Claude Haiku 5.5 (Max)",
-          "Claude Haiku 5.5",
-          34.05,
-          null,
-          "max"
-        ],
-        [
           "Grok 4.7 (Xhigh)",
           "Grok 4.7",
-          34.01,
+          34.39,
           null,
           "xhigh"
+        ],
+        [
+          "Claude Haiku 5.5 (Max)",
+          "Claude Haiku 5.5",
+          34.15,
+          null,
+          "max"
         ],
         [
           "Tencent Hy4",
@@ -2736,7 +2736,7 @@
         [
           "Inkling 2 Small",
           "Inkling 2 Small",
-          27.76,
+          27.88,
           null,
           null
         ],
@@ -2750,14 +2750,14 @@
         [
           "Qwen4 35B A3B (Xhigh)",
           "Qwen4 35B A3B",
-          23.92,
+          23.97,
           null,
           "xhigh"
         ],
         [
           "Solar Mini 4.5",
           "Solar Mini 4.5",
-          22.71,
+          22.76,
           null,
           null
         ],
@@ -2789,9 +2789,9 @@
       "unit": "raw",
       "comparisonKey": "aa_briefcase_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "0c628b957bcdb5752aa8a013007563d30e7aaf62b4f84815c9cbabf79f241325",
-      "contentHash": "0c628b957bcdb5752aa8a013007563d30e7aaf62b4f84815c9cbabf79f241325",
-      "generatedAt": "2026-12-23T09:53:20Z",
+      "snapshotId": "ad0283add8b030243008f14bc0073e1f9453b36ba6ef237c37d572043ccf47a0",
+      "contentHash": "ad0283add8b030243008f14bc0073e1f9453b36ba6ef237c37d572043ccf47a0",
+      "generatedAt": "2026-12-24T10:13:32Z",
       "taskCount": null,
       "source": {
         "name": "AA-Briefcase v1.1 official public page",
@@ -3045,9 +3045,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_automationbench_v1_5:v1.5",
       "stale": false,
-      "snapshotId": "044782e364f9d501c73ba8e45f3d0c9c36a6186a0fc8036987beb488272984f4",
-      "contentHash": "044782e364f9d501c73ba8e45f3d0c9c36a6186a0fc8036987beb488272984f4",
-      "generatedAt": "2026-12-23T09:53:18Z",
+      "snapshotId": "c7ec36d61f940383c4bb1d8ea169822e8223be73ab3b211928f466ae92df6309",
+      "contentHash": "c7ec36d61f940383c4bb1d8ea169822e8223be73ab3b211928f466ae92df6309",
+      "generatedAt": "2026-12-24T10:13:31Z",
       "taskCount": null,
       "source": {
         "name": "AutomationBench-AA v1.5 official public page",
@@ -3280,9 +3280,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_frontiercode_v2_0:v2.0",
       "stale": false,
-      "snapshotId": "61333320cd8b83d006be569464fc675e4df7f8ddcf871a9d81949bbc659fe04b",
-      "contentHash": "61333320cd8b83d006be569464fc675e4df7f8ddcf871a9d81949bbc659fe04b",
-      "generatedAt": "2026-12-23T09:53:50Z",
+      "snapshotId": "adb886725b376a4ac83dae58cb784330fa89c2034dfbeb5aecd724b77cc26889",
+      "contentHash": "adb886725b376a4ac83dae58cb784330fa89c2034dfbeb5aecd724b77cc26889",
+      "generatedAt": "2026-12-24T10:13:51Z",
       "taskCount": null,
       "source": {
         "name": "FrontierCode-AA 2.0 official public page",
@@ -3522,9 +3522,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_gdp_pdf_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "448bd249a56651134c28f5bff646c57d9780fcd66f9f77e7b350cb36939ca744",
-      "contentHash": "448bd249a56651134c28f5bff646c57d9780fcd66f9f77e7b350cb36939ca744",
-      "generatedAt": "2026-12-23T09:53:37Z",
+      "snapshotId": "84002d747b808bd8761e2f4ebc33b0b361beee42cb84ae26bc397b4c617d1e30",
+      "contentHash": "84002d747b808bd8761e2f4ebc33b0b361beee42cb84ae26bc397b4c617d1e30",
+      "generatedAt": "2026-12-24T10:13:50Z",
       "taskCount": null,
       "source": {
         "name": "GDP.pdf v1.1 official public page",
@@ -3771,9 +3771,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_hle_diamond:page",
       "stale": false,
-      "snapshotId": "295b53c74f7ac034428f4e4c8b59f88372077914d7cc98b731b89d73722092c7",
-      "contentHash": "295b53c74f7ac034428f4e4c8b59f88372077914d7cc98b731b89d73722092c7",
-      "generatedAt": "2026-12-23T09:53:55Z",
+      "snapshotId": "7b67508c1f1fa43759430bfc294ec017b61dfa7a435c91bfec75dc075d79238a",
+      "contentHash": "7b67508c1f1fa43759430bfc294ec017b61dfa7a435c91bfec75dc075d79238a",
+      "generatedAt": "2026-12-24T10:14:08Z",
       "taskCount": null,
       "source": {
         "name": "HLE-Diamond official public page",
@@ -4013,9 +4013,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_critpt_v2_hard:v2:hard",
       "stale": false,
-      "snapshotId": "8a754d0a8951d3813ce57aae9eb8ee89ef87c80f1eda513e4031910aa26ad581",
-      "contentHash": "8a754d0a8951d3813ce57aae9eb8ee89ef87c80f1eda513e4031910aa26ad581",
-      "generatedAt": "2026-12-23T09:53:35Z",
+      "snapshotId": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
+      "contentHash": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
+      "generatedAt": "2026-12-24T10:13:48Z",
       "taskCount": null,
       "source": {
         "name": "CritPt v2 (Hard Subset) official public page",
@@ -4255,9 +4255,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_terminal_bench_science_v0_1:v0.1",
       "stale": false,
-      "snapshotId": "c50d3b30339b8e3c30c7de7491dad2f6073912dd1f60046ec1cfe5fd0c13411f",
-      "contentHash": "c50d3b30339b8e3c30c7de7491dad2f6073912dd1f60046ec1cfe5fd0c13411f",
-      "generatedAt": "2026-12-23T09:54:46Z",
+      "snapshotId": "e4950d8f32942a3b14eb4fbe1a2b47d3eb6ba1557bcf14c757f7160ec7e9daa0",
+      "contentHash": "e4950d8f32942a3b14eb4fbe1a2b47d3eb6ba1557bcf14c757f7160ec7e9daa0",
+      "generatedAt": "2026-12-24T10:15:01Z",
       "taskCount": null,
       "source": {
         "name": "Terminal-Bench-Science 0.1 official public page",
@@ -4281,6 +4281,13 @@
           "max"
         ],
         [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "Claude Opus 5.6",
+          0.8,
+          null,
+          "max with fallback"
+        ],
+        [
           "GPT-6.2 Astra (Xhigh)",
           "GPT-6.2 Astra",
           0.7857,
@@ -4288,32 +4295,25 @@
           "xhigh"
         ],
         [
-          "Claude Opus 5.6 (Max, Default Fallback)",
-          "Claude Opus 5.6",
-          0.7762,
-          null,
-          "max with fallback"
-        ],
-        [
           "Claude Fable 5.2 (Max, Default Fallback)",
           "Claude Fable 5.2",
-          0.7333,
-          null,
-          "max with fallback"
-        ],
-        [
-          "Claude Sonnet 5.6 (Max, Default Fallback)",
-          "Claude Sonnet 5.6",
-          0.7048,
+          0.7476,
           null,
           "max with fallback"
         ],
         [
           "Gemini 4 Neon (Xhigh)",
           "Gemini 4 Neon",
-          0.7,
+          0.719,
           null,
           "xhigh"
+        ],
+        [
+          "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "Claude Sonnet 5.6",
+          0.7095,
+          null,
+          "max with fallback"
         ],
         [
           "GPT-6.2 Sol (Max)",
@@ -4325,28 +4325,35 @@
         [
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon",
-          0.6476,
+          0.6571,
           null,
           "high"
         ],
         [
           "Gemini Helium (Xhigh)",
           "Gemini Helium",
-          0.5905,
+          0.6238,
           null,
           "xhigh"
         ],
         [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
-          0.5762,
+          0.581,
           null,
           "max"
         ],
         [
           "MiniMax-M4 (Max)",
           "MiniMax-M4",
-          0.4333,
+          0.4619,
+          null,
+          "max"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (Max)",
+          "DeepSeek V4.1 Flash 1214",
+          0.4143,
           null,
           "max"
         ],
@@ -4365,23 +4372,16 @@
           "max"
         ],
         [
-          "DeepSeek V4.1 Flash 1214 (Max)",
-          "DeepSeek V4.1 Flash 1214",
-          0.3048,
-          null,
-          "max"
-        ],
-        [
           "Muse Ember 1.1 (Max)",
           "Muse Ember 1.1",
-          0.2714,
+          0.2905,
           null,
           "max"
         ],
         [
           "Muse Wonder (Max)",
           "Muse Wonder",
-          0.2571,
+          0.2857,
           null,
           "max"
         ],
@@ -4402,9 +4402,16 @@
         [
           "Mistral 5 Flash (Max)",
           "Mistral 5 Flash",
-          0.2286,
+          0.2333,
           null,
           "max"
+        ],
+        [
+          "Amazon Ergo",
+          "Amazon Ergo",
+          0.2048,
+          null,
+          null
         ],
         [
           "Claude Haiku 5.5 (Max)",
@@ -4414,16 +4421,16 @@
           "max"
         ],
         [
-          "Amazon Ergo",
-          "Amazon Ergo",
-          0.1952,
-          null,
-          null
-        ],
-        [
           "Muse Glimmer 1.5 (Xhigh)",
           "Muse Glimmer 1.5",
           0.181,
+          null,
+          "xhigh"
+        ],
+        [
+          "Grok 4.7 (Xhigh)",
+          "Grok 4.7",
+          0.1333,
           null,
           "xhigh"
         ],
@@ -4435,13 +4442,6 @@
           null
         ],
         [
-          "Grok 4.7 (Xhigh)",
-          "Grok 4.7",
-          0.1143,
-          null,
-          "xhigh"
-        ],
-        [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.0857,
@@ -4451,7 +4451,7 @@
         [
           "Inkling 2 Small",
           "Inkling 2 Small",
-          0.0571,
+          0.0619,
           null,
           null
         ],
@@ -4504,9 +4504,9 @@
       "unit": "ratio",
       "comparisonKey": "terminal_bench_v4_0:page_jsonld",
       "stale": false,
-      "snapshotId": "863f90f303d0987548d582f56ccb86dfff0d1f7cae3f39bef8e1242be0040811",
-      "contentHash": "863f90f303d0987548d582f56ccb86dfff0d1f7cae3f39bef8e1242be0040811",
-      "generatedAt": "2026-12-23T09:54:48Z",
+      "snapshotId": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
+      "contentHash": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
+      "generatedAt": "2026-12-24T10:15:00Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
@@ -4725,9 +4725,9 @@
       "unit": "ratio",
       "comparisonKey": "humanitys_last_exam:page_jsonld",
       "stale": false,
-      "snapshotId": "24bfa8f7274eabaac582799371350bb6a9fd37050dee4bad4f1e6957eecef503",
-      "contentHash": "24bfa8f7274eabaac582799371350bb6a9fd37050dee4bad4f1e6957eecef503",
-      "generatedAt": "2026-12-23T09:54:03Z",
+      "snapshotId": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
+      "contentHash": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
+      "generatedAt": "2026-12-24T10:14:11Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Humanity's Last Exam official public Dataset page",
@@ -4948,7 +4948,7 @@
       "stale": false,
       "snapshotId": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
       "contentHash": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
-      "generatedAt": "2026-12-23T09:53:53Z",
+      "generatedAt": "2026-12-24T10:14:14Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GPQA Diamond official public Dataset page",
@@ -5167,9 +5167,9 @@
       "unit": "ratio",
       "comparisonKey": "scicode:page_jsonld",
       "stale": false,
-      "snapshotId": "af4c28dbdfe1ed058d08431c07c23c3102303f93f5d2206cc881e6610d4379f9",
-      "contentHash": "af4c28dbdfe1ed058d08431c07c23c3102303f93f5d2206cc881e6610d4379f9",
-      "generatedAt": "2026-12-23T09:54:38Z",
+      "snapshotId": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
+      "contentHash": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
+      "generatedAt": "2026-12-24T10:14:48Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis SciCode official public Dataset page",
@@ -5388,9 +5388,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_lcr:page_jsonld",
       "stale": false,
-      "snapshotId": "fb9ac38ab6530a1e808af2eb034faa6656a6bd99fd6f7ec6db2c26a2157b4454",
-      "contentHash": "fb9ac38ab6530a1e808af2eb034faa6656a6bd99fd6f7ec6db2c26a2157b4454",
-      "generatedAt": "2026-12-23T09:53:19Z",
+      "snapshotId": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
+      "contentHash": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
+      "generatedAt": "2026-12-24T10:13:32Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis AA LCR official public Dataset page",
@@ -5609,9 +5609,9 @@
       "unit": "score",
       "comparisonKey": "aa_omniscience_index_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "afc6d1322c0d9b802c36351c95ade6abc7cc21f92ccb2f18f83b8684eeb75caa",
-      "contentHash": "afc6d1322c0d9b802c36351c95ade6abc7cc21f92ccb2f18f83b8684eeb75caa",
-      "generatedAt": "2026-12-23T09:53:19Z",
+      "snapshotId": "19660f62e27501ec1c268cb20e916388b42b267f63f333d469a8e8c2baf3eca8",
+      "contentHash": "19660f62e27501ec1c268cb20e916388b42b267f63f333d469a8e8c2baf3eca8",
+      "generatedAt": "2026-12-24T10:13:34Z",
       "taskCount": null,
       "source": {
         "name": "AA-Omniscience v1.1 official public page",
@@ -5851,9 +5851,9 @@
       "unit": "ratio",
       "comparisonKey": "critpt:page_jsonld",
       "stale": false,
-      "snapshotId": "af6a4c7db53731f49fc2a9dcf7533fc366cc7ec447321b3ab697589f223c6d3f",
-      "contentHash": "af6a4c7db53731f49fc2a9dcf7533fc366cc7ec447321b3ab697589f223c6d3f",
-      "generatedAt": "2026-12-23T09:53:34Z",
+      "snapshotId": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
+      "contentHash": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
+      "generatedAt": "2026-12-24T10:13:47Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis CritPt official public Dataset page",
@@ -6072,9 +6072,9 @@
       "unit": "raw",
       "comparisonKey": "gdpval_aa_elo:page_jsonld",
       "stale": false,
-      "snapshotId": "5272fe9530f3ad037219c0872fcf191bf98fa92085138bf45c984fc0345fe075",
-      "contentHash": "5272fe9530f3ad037219c0872fcf191bf98fa92085138bf45c984fc0345fe075",
-      "generatedAt": "2026-12-23T09:53:39Z",
+      "snapshotId": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
+      "contentHash": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
+      "generatedAt": "2026-12-24T10:13:54Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
@@ -6295,7 +6295,7 @@
       "stale": false,
       "snapshotId": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
       "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
-      "generatedAt": "2026-12-23T09:54:47Z",
+      "generatedAt": "2026-12-24T10:15:06Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
@@ -6516,7 +6516,7 @@
       "stale": false,
       "snapshotId": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
       "contentHash": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
-      "generatedAt": "2026-12-23T09:54:53Z",
+      "generatedAt": "2026-12-24T10:15:07Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v2.1 official public Dataset page",
@@ -6737,7 +6737,7 @@
       "stale": false,
       "snapshotId": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
       "contentHash": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
-      "generatedAt": "2026-12-23T09:53:58Z",
+      "generatedAt": "2026-12-24T10:14:09Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis IFBench official public Dataset page",
@@ -6956,9 +6956,9 @@
       "unit": "ratio",
       "comparisonKey": "mmmu_pro:page_jsonld",
       "stale": false,
-      "snapshotId": "8df27c1efc30a1ea3ecca0bc21efcc4b40f22356707cc7ec7baaef76cfcc26d1",
-      "contentHash": "8df27c1efc30a1ea3ecca0bc21efcc4b40f22356707cc7ec7baaef76cfcc26d1",
-      "generatedAt": "2026-12-23T09:54:31Z",
+      "snapshotId": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
+      "contentHash": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
+      "generatedAt": "2026-12-24T10:14:46Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MMMU-Pro official public Dataset page",
@@ -7177,9 +7177,9 @@
       "unit": "score",
       "comparisonKey": "artificial_analysis_openness_index:page_jsonld",
       "stale": false,
-      "snapshotId": "0095bdbbca34baafa6c66b670609f7abdd0e2f8cc4cbd5274f2b6ba61c7234f5",
-      "contentHash": "0095bdbbca34baafa6c66b670609f7abdd0e2f8cc4cbd5274f2b6ba61c7234f5",
-      "generatedAt": "2026-12-23T09:53:19Z",
+      "snapshotId": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
+      "contentHash": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
+      "generatedAt": "2026-12-24T10:13:28Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Artificial Analysis Openness Index official Data API",
@@ -7190,9 +7190,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 370,
+        "collectedModels": 373,
         "isComplete": true,
-        "totalModels": 370
+        "totalModels": 373
       },
       "entries": [
         [
@@ -7924,18 +7924,25 @@
           "max"
         ],
         [
-          "Mistral 5 Flash (Max)",
-          "Mistral 5 Flash",
-          44.44,
-          null,
-          "max"
-        ],
-        [
           "DeepSeek V4.1 Flash 1214 (High)",
           "DeepSeek V4.1 Flash 1214",
           44.44,
           null,
           "high"
+        ],
+        [
+          "GLM-5.4 (Max)",
+          "GLM-5.4",
+          44.44,
+          null,
+          "max"
+        ],
+        [
+          "Mistral 5 Flash (Max)",
+          "Mistral 5 Flash",
+          44.44,
+          null,
+          "max"
         ],
         [
           "Mistral 5 Nano (Max)",
@@ -7957,6 +7964,13 @@
           44.44,
           null,
           "xhigh"
+        ],
+        [
+          "GLM-5.4 (Low)",
+          "GLM-5.4",
+          44.44,
+          null,
+          "low"
         ],
         [
           "GLM-5.3-Flash (Max)",
@@ -8325,6 +8339,13 @@
         [
           "DeepSeek V4 Pro 0813 (High)",
           "DeepSeek V4 Pro 0813",
+          44.44,
+          null,
+          "high"
+        ],
+        [
+          "GLM-5.4 (High)",
+          "GLM-5.4",
           44.44,
           null,
           "high"
@@ -9799,9 +9820,9 @@
       "unit": "ratio",
       "comparisonKey": "mlcr_overall:page_jsonld",
       "stale": false,
-      "snapshotId": "c680562365e65e63b2628b3842ae26792bf382daf4b15e7a61641c2c079387ab",
-      "contentHash": "c680562365e65e63b2628b3842ae26792bf382daf4b15e7a61641c2c079387ab",
-      "generatedAt": "2026-12-23T09:54:28Z",
+      "snapshotId": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
+      "contentHash": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
+      "generatedAt": "2026-12-24T10:14:45Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MLCR Overall official public Dataset page",
@@ -10043,7 +10064,7 @@
       "stale": false,
       "snapshotId": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
       "contentHash": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
-      "generatedAt": "2026-12-23T09:53:52Z",
+      "generatedAt": "2026-12-24T10:13:53Z",
       "taskCount": null,
       "source": {
         "name": "DeepSWE v1.1 official leaderboard JSON",
