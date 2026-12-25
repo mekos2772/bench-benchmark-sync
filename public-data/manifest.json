@@ -13,9 +13,9 @@
     "today": {
       "path": "today/today-events.json",
       "collectorStatePath": "today/today-state.json",
-      "generatedAt": "2026-12-24T20:06:05Z",
+      "generatedAt": "2026-12-25T00:04:45Z",
       "collectorStatus": "ok",
-      "eventCount": 25
+      "eventCount": 22
     },
     "usage": {
       "path": "usage/usage-rankings.json",
