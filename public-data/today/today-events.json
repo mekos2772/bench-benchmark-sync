@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-25T05:44:14Z",
-  "windowStart": "2026-12-24T05:44:14Z",
+  "generatedAt": "2026-12-25T18:58:22Z",
+  "windowStart": "2026-12-24T18:58:22Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,283 +10,180 @@
     "benchmark"
   ],
   "models": {
-    "benchmark:Muse Wonder (Max)": {
-      "canonicalId": "benchmark:Muse Wonder (Max)",
-      "provider": null,
-      "modelId": "Muse Wonder (Max)",
-      "displayName": "Muse Wonder (Max)",
+    "openrouter:moonshotai/kimi-k3.2-flash": {
+      "canonicalId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "provider": "Moonshot AI",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
       "version": null,
       "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
+      "releaseDate": "2026-12-25T13:57:46Z",
+      "status": "available",
       "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
+      "releaseType": "catalog_addition",
+      "access": "closed_api",
       "modalities": {
-        "input": [],
-        "output": []
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
       },
-      "capabilities": [],
+      "capabilities": [
+        "推理",
+        "结构化输出",
+        "工具调用"
+      ],
       "parameterCount": null,
       "license": null,
       "technicalReportUrl": null,
       "description": null,
-      "contextWindow": null,
+      "contextWindow": 1048576,
       "maxInputTokens": null,
-      "maxOutputTokens": null,
+      "maxOutputTokens": 943718,
       "pricing": {
         "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
+        "inputPerMillionTokens": 0.3,
+        "outputPerMillionTokens": 1.2,
+        "cachedInputPerMillionTokens": 0.006
       },
-      "availability": [],
+      "availability": [
+        "OpenRouter"
+      ],
       "officialUrl": null,
       "documentationUrl": null,
-      "modelCardUrl": null,
+      "modelCardUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
       "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Terminal-Bench-Science 0.1 official public page",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "Moonshot AI",
       "evidence": [
         {
           "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "provider",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "releaseDate",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "releaseType",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "contextWindow",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "maxOutputTokens",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "modelCardUrl",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Tencent Hy4": {
-      "canonicalId": "benchmark:Tencent Hy4",
-      "provider": null,
-      "modelId": "Tencent Hy4",
-      "displayName": "Tencent Hy4",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis Intelligence Index official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
+          "field": "capabilities",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
+          "field": "availability",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
+          "field": "modalities",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Mistral 5 Flash (Max)": {
-      "canonicalId": "benchmark:Mistral 5 Flash (Max)",
-      "provider": null,
-      "modelId": "Mistral 5 Flash (Max)",
-      "displayName": "Mistral 5 Flash (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Terminal-Bench-Science 0.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
-          "sourceType": "official_benchmark"
+          "field": "pricing",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
         }
       ]
     }
   },
-  "modelCount": 3,
+  "modelCount": 1,
   "sourceSummary": {
     "official": 0,
-    "catalog": 0,
-    "benchmark": 21
+    "catalog": 1,
+    "benchmark": 8
   },
   "events": [
     {
-      "eventId": "21d679df522ec479b3f2d787d5a04d72",
+      "eventId": "d0eb305fd369c1efad1edb3799bc76e5",
       "family": "benchmark",
       "eventType": "benchmark_updated",
       "eventClass": "benchmark",
@@ -295,8 +192,8 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "AutomationBench-AA v1.5 官方数据更新",
-      "summary": "AutomationBench-AA v1.5 官方数据发生变化；共 29 个模型 · 数据版本 v1.5 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（91.8%）、Gemini 4 Neon (Xhigh)（89.3%）、Gemini 4 Hydrogen (Xhigh)（85.4%）。",
+      "title": "Artificial Analysis Intelligence Index 官方数据更新",
+      "summary": "Artificial Analysis Intelligence Index 官方数据发生变化；共 29 个模型 · 数据版本 v5.1.1 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（65.23）、Claude Fable 5.2 (Max, Default Fallback)（61.89）、GPT-6.3 Astra (Max)（61.46）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -304,63 +201,24 @@
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
-      "source": "AutomationBench-AA v1.5 official public page",
-      "benchmarkId": "aa_automationbench_v1_5",
-      "benchmarkTitle": "AutomationBench-AA v1.5",
-      "release": "v1.5",
-      "contentHash": "c7ec36d61f940383c4bb1d8ea169822e8223be73ab3b211928f466ae92df6309",
-      "unit": "ratio",
+      "source": "Artificial Analysis Intelligence Index official public page",
+      "benchmarkId": "aa_intelligence_index",
+      "benchmarkTitle": "Artificial Analysis Intelligence Index",
+      "release": "v5.1.1",
+      "contentHash": "7f21a543f733dabdab1adb8477c7af3891dc6688b2c08dc9064b8fe73cb98779",
+      "unit": "score",
       "modelCount": 29,
       "topModels": [
-        "Claude Opus 5.6 (Max, Default Fallback)（91.8%）",
-        "Gemini 4 Neon (Xhigh)（89.3%）",
-        "Gemini 4 Hydrogen (Xhigh)（85.4%）"
+        "Claude Opus 5.6 (Max, Default Fallback)（65.23）",
+        "Claude Fable 5.2 (Max, Default Fallback)（61.89）",
+        "GPT-6.3 Astra (Max)（61.46）"
       ],
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "AA-Briefcase v1.1 官方数据更新",
-      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 32 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）、Claude Opus 5.5 (Max, Default Fallback)（1787.44）、Claude Fable 5.2 (Max, Default Fallback)（1777.53）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "AA-Briefcase v1.1 official public page",
-      "benchmarkId": "aa_briefcase_v1_1",
-      "benchmarkTitle": "AA-Briefcase v1.1",
-      "release": "v1.1",
-      "contentHash": "ad0283add8b030243008f14bc0073e1f9453b36ba6ef237c37d572043ccf47a0",
-      "unit": "raw",
-      "modelCount": 32,
-      "topModels": [
-        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）",
-        "Claude Opus 5.5 (Max, Default Fallback)（1787.44）",
-        "Claude Fable 5.2 (Max, Default Fallback)（1777.53）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
@@ -383,13 +241,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
       "source": "FrontierCode-AA 2.0 official public page",
       "benchmarkId": "aa_frontiercode_v2_0",
       "benchmarkTitle": "FrontierCode 2.0",
       "release": "v2.0",
-      "contentHash": "adb886725b376a4ac83dae58cb784330fa89c2034dfbeb5aecd724b77cc26889",
+      "contentHash": "9f0428a3d8399b48eca8c7c268eae9bbd39b3859c2432606ac3e867d5de3a9e6",
       "unit": "ratio",
       "modelCount": 30,
       "topModels": [
@@ -399,11 +257,11 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
-      "eventId": "d0eb305fd369c1efad1edb3799bc76e5",
+      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
       "family": "benchmark",
       "eventType": "benchmark_updated",
       "eventClass": "benchmark",
@@ -412,8 +270,8 @@
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "Artificial Analysis Intelligence Index 官方数据更新",
-      "summary": "Artificial Analysis Intelligence Index 官方数据发生变化；共 29 个模型 · 数据版本 v5.1.1 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（65.23）、Claude Fable 5.2 (Max, Default Fallback)（61.89）、GPT-6.3 Astra (Max)（61.46）。",
+      "title": "AA-Briefcase v1.1 官方数据更新",
+      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 32 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）、Claude Opus 5.5 (Max, Default Fallback)（1787.44）、Claude Fable 5.2 (Max, Default Fallback)（1777.53）。",
       "repoId": null,
       "repo": null,
       "modelId": null,
@@ -421,24 +279,63 @@
       "sourceType": null,
       "sourceOwner": null,
       "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
-      "source": "Artificial Analysis Intelligence Index official public page",
-      "benchmarkId": "aa_intelligence_index",
-      "benchmarkTitle": "Artificial Analysis Intelligence Index",
-      "release": "v5.1.1",
-      "contentHash": "0e3e3c982950fb942787b72e4e40fc625ea8bd015d8140b1ee5ead076fdd9d7f",
-      "unit": "score",
-      "modelCount": 29,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "contentHash": "ada9718f0bf967d499f64cc019449a3a0957ed00384c80746f098780187b5c99",
+      "unit": "raw",
+      "modelCount": 32,
       "topModels": [
-        "Claude Opus 5.6 (Max, Default Fallback)（65.23）",
-        "Claude Fable 5.2 (Max, Default Fallback)（61.89）",
-        "GPT-6.3 Astra (Max)（61.46）"
+        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）",
+        "Claude Opus 5.5 (Max, Default Fallback)（1787.44）",
+        "Claude Fable 5.2 (Max, Default Fallback)（1777.53）"
       ],
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+      }
+    },
+    {
+      "eventId": "21d679df522ec479b3f2d787d5a04d72",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "AutomationBench-AA v1.5 官方数据更新",
+      "summary": "AutomationBench-AA v1.5 官方数据发生变化；共 29 个模型 · 数据版本 v1.5 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（91.8%）、Gemini 4 Neon (Xhigh)（89.3%）、Gemini 4 Hydrogen (Xhigh)（85.4%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "AutomationBench-AA v1.5 official public page",
+      "benchmarkId": "aa_automationbench_v1_5",
+      "benchmarkTitle": "AutomationBench-AA v1.5",
+      "release": "v1.5",
+      "contentHash": "cc20a9bca69253731d526150273d8b2233403b0020be83848fd972c3396f5949",
+      "unit": "ratio",
+      "modelCount": 29,
+      "topModels": [
+        "Claude Opus 5.6 (Max, Default Fallback)（91.8%）",
+        "Gemini 4 Neon (Xhigh)（89.3%）",
+        "Gemini 4 Hydrogen (Xhigh)（85.4%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
@@ -461,13 +358,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
       "source": "HLE-Diamond official public page",
       "benchmarkId": "aa_hle_diamond",
       "benchmarkTitle": "HLE-Diamond",
       "release": "page",
-      "contentHash": "7b67508c1f1fa43759430bfc294ec017b61dfa7a435c91bfec75dc075d79238a",
+      "contentHash": "49fafdddc8214b2e58d2bdcae021cdd626046afb847bd4895dc54614f40ea15b",
       "unit": "ratio",
       "modelCount": 30,
       "topModels": [
@@ -477,7 +374,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
@@ -500,13 +397,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
       "source": "GDP.pdf v1.1 official public page",
       "benchmarkId": "aa_gdp_pdf_v1_1",
       "benchmarkTitle": "GDP.pdf v1.1",
       "release": "v1.1",
-      "contentHash": "84002d747b808bd8761e2f4ebc33b0b361beee42cb84ae26bc397b4c617d1e30",
+      "contentHash": "ca882b222bfd6ecb09a637f0fdafd8caa0252a6120d56676f249cb644cc9d0f0",
       "unit": "ratio",
       "modelCount": 31,
       "topModels": [
@@ -516,46 +413,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "a83d56a28c3db0d04f42153ab91e7e34",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "CritPt v2 (Hard Subset) 官方数据更新",
-      "summary": "CritPt v2 (Hard Subset) 官方数据发生变化；共 30 个模型 · 数据版本 v2:hard · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（76.5%）、GPT-6.3 Astra (Max)（72.0%）、Claude Opus 5.6 (Max, Default Fallback)（70.5%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "CritPt v2 (Hard Subset) official public page",
-      "benchmarkId": "aa_critpt_v2_hard",
-      "benchmarkTitle": "CritPt v2 (Hard Subset)",
-      "release": "v2:hard",
-      "contentHash": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
-      "unit": "ratio",
-      "modelCount": 30,
-      "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（76.5%）",
-        "GPT-6.3 Astra (Max)（72.0%）",
-        "Claude Opus 5.6 (Max, Default Fallback)（70.5%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
@@ -578,13 +436,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
       "source": "Terminal-Bench-Science 0.1 official public page",
       "benchmarkId": "aa_terminal_bench_science_v0_1",
       "benchmarkTitle": "Terminal-Bench-Science 0.1",
       "release": "v0.1",
-      "contentHash": "e4950d8f32942a3b14eb4fbe1a2b47d3eb6ba1557bcf14c757f7160ec7e9daa0",
+      "contentHash": "240f20634a40d97ed8a59d8a54915627794d3d196711f910f0d088e1a18135a6",
       "unit": "ratio",
       "modelCount": 31,
       "topModels": [
@@ -594,238 +452,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "f2b716779837317dff98c4900c654c82",
-      "family": "benchmark",
-      "eventType": "significant_score_change",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Muse Wonder (Max) 分数变化",
-      "summary": "Terminal-Bench-Science 0.1 分数从 25.7% 变为 28.6%（+2.9%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "Muse Wonder (Max)",
-      "modelRef": "benchmark:Muse Wonder (Max)",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Terminal-Bench-Science 0.1 official public page",
-      "benchmarkId": "aa_terminal_bench_science_v0_1",
-      "benchmarkTitle": "Terminal-Bench-Science 0.1",
-      "release": "v0.1",
-      "previousScore": 0.257142857142857,
-      "score": 0.285714285714286,
-      "delta": 0.02857142857142897,
-      "unit": "ratio",
-      "modelIdentity": "aa_terminal_bench_science_v0_1:Muse Wonder (Max)",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "003b89c8c09d48cdfb9b7ccfe666d1f9",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Humanity's Last Exam 官方数据更新",
-      "summary": "Humanity's Last Exam 官方数据发生变化；共 27 个模型 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（74.3%）、Claude Opus 5.5 (Max, Default Fallback)（61.4%）、Claude Fable 5.1 (Max, Default Fallback)（59.1%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Humanity's Last Exam official public Dataset page",
-      "benchmarkId": "aa_humanitys_last_exam",
-      "benchmarkTitle": "Humanity's Last Exam",
-      "release": "page_jsonld",
-      "contentHash": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（74.3%）",
-        "Claude Opus 5.5 (Max, Default Fallback)（61.4%）",
-        "Claude Fable 5.1 (Max, Default Fallback)（59.1%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "67cfc5b1185c6e69926e83d2eb7aa978",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "Terminal-Bench 4.0 官方数据更新",
-      "summary": "Terminal-Bench 4.0 官方数据发生变化；共 27 个模型 · 当前前列：Kimi K3.1 Pro (Max)（67.2%）、Gemini 4 Carbon (High)（65.2%）、GPT-6.2 Astra (Xhigh)（64.1%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
-      "benchmarkId": "aa_terminal_bench_v4_0",
-      "benchmarkTitle": "Terminal-Bench 4.0",
-      "release": "page_jsonld",
-      "contentHash": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Kimi K3.1 Pro (Max)（67.2%）",
-        "Gemini 4 Carbon (High)（65.2%）",
-        "GPT-6.2 Astra (Xhigh)（64.1%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "d7e6288b80d905660a213aca60a84ca8",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "SciCode 官方数据更新",
-      "summary": "SciCode 官方数据发生变化；共 27 个模型 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（67.7%）、Claude Opus 5.5 (Max, Default Fallback)（66.9%）、Claude Fable 5.1 (Max, Default Fallback)（63.1%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/scicode",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis SciCode official public Dataset page",
-      "benchmarkId": "aa_scicode",
-      "benchmarkTitle": "SciCode",
-      "release": "page_jsonld",
-      "contentHash": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（67.7%）",
-        "Claude Opus 5.5 (Max, Default Fallback)（66.9%）",
-        "Claude Fable 5.1 (Max, Default Fallback)（63.1%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/scicode",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "dc20ee1a608920992b40cf8fd6c88477",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "AA LCR 官方数据更新",
-      "summary": "AA LCR 官方数据发生变化；共 27 个模型 · 当前前列：Kimi K3 (Max)（88.7%）、Step 5 Preview（88.3%）、Kimi K3.1 Pro (Max)（86.3%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis AA LCR official public Dataset page",
-      "benchmarkId": "aa_lcr",
-      "benchmarkTitle": "AA LCR",
-      "release": "page_jsonld",
-      "contentHash": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Kimi K3 (Max)（88.7%）",
-        "Step 5 Preview（88.3%）",
-        "Kimi K3.1 Pro (Max)（86.3%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "17900dff48b32f6df584fcfd74c3763e",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "CritPt 官方数据更新",
-      "summary": "CritPt 官方数据发生变化；共 27 个模型 · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（35.4%）、Muse Wonder Full (Max)（32.9%）、GPT-5.6 Sol (Max)（32.3%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/critpt",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis CritPt official public Dataset page",
-      "benchmarkId": "aa_critpt",
-      "benchmarkTitle": "CritPt",
-      "release": "page_jsonld",
-      "contentHash": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "Claude Fable 5.2 (Max, Default Fallback)（35.4%）",
-        "Muse Wonder Full (Max)（32.9%）",
-        "GPT-5.6 Sol (Max)（32.3%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
@@ -848,13 +475,13 @@
       "sourceOwner": null,
       "evidence": [],
       "url": "https://artificialanalysis.ai/evaluations/omniscience",
-      "observedAt": "2026-12-24T06:49:47Z",
+      "observedAt": "2026-12-25T18:58:22Z",
       "publishedAt": null,
       "source": "AA-Omniscience v1.1 official public page",
       "benchmarkId": "aa_omniscience_index_v1_1",
       "benchmarkTitle": "AA-Omniscience v1.1",
       "release": "v1.1",
-      "contentHash": "19660f62e27501ec1c268cb20e916388b42b267f63f333d469a8e8c2baf3eca8",
+      "contentHash": "e149d0e292fbf5acb104d5038adfe25fcd7d4875acdea171eb6f2234820506b7",
       "unit": "score",
       "modelCount": 30,
       "topModels": [
@@ -864,235 +491,50 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     },
     {
-      "eventId": "a69764de374688f9007ef89f474aa7f7",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
+      "eventId": "1e7729e2d4d04d12bf530a0974d5c23d",
+      "family": "model",
+      "eventType": "catalog_model_added",
+      "eventClass": "model_catalog",
+      "trustTier": "catalog",
       "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "GDPval-AA Elo 官方数据更新",
-      "summary": "GDPval-AA Elo 官方数据发生变化；共 27 个模型 · 当前前列：Claude Opus 5.5 (Max, Default Fallback)（1866.27）、Muse Wonder Full (Max)（1857.09）、Kimi K3.1 Pro (Max)（1856.85）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis GDPval-AA Elo official public Dataset page",
-      "benchmarkId": "aa_gdpval_elo",
-      "benchmarkTitle": "GDPval-AA Elo",
-      "release": "page_jsonld",
-      "contentHash": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
-      "unit": "raw",
-      "modelCount": 27,
-      "topModels": [
-        "Claude Opus 5.5 (Max, Default Fallback)（1866.27）",
-        "Muse Wonder Full (Max)（1857.09）",
-        "Kimi K3.1 Pro (Max)（1856.85）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "67c2e30b49b6f59353d3b1778937e0c3",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "MMMU-Pro 官方数据更新",
-      "summary": "MMMU-Pro 官方数据发生变化；共 27 个模型 · 当前前列：GPT-6.2 Astra (Max)（89.5%）、Gemini 4 Carbon (Medium)（89.2%）、GPT-6.3 Astra (Max)（88.5%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis MMMU-Pro official public Dataset page",
-      "benchmarkId": "aa_mmmu_pro",
-      "benchmarkTitle": "MMMU-Pro",
-      "release": "page_jsonld",
-      "contentHash": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
-      "unit": "ratio",
-      "modelCount": 27,
-      "topModels": [
-        "GPT-6.2 Astra (Max)（89.5%）",
-        "Gemini 4 Carbon (Medium)（89.2%）",
-        "GPT-6.3 Astra (Max)（88.5%）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "c62246cfd5ec3329d0d4319ced577295",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "Tencent Hy4 新上榜",
-      "summary": "Tencent Hy4 进入 Artificial Analysis Intelligence Index，当前分数 32.22（第 22 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "Tencent Hy4",
-      "modelRef": "benchmark:Tencent Hy4",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Intelligence Index official public page",
-      "benchmarkId": "aa_intelligence_index",
-      "benchmarkTitle": "Artificial Analysis Intelligence Index",
-      "release": "v5.1.1",
-      "score": 32.2165328078716,
-      "rank": null,
-      "displayRank": 22,
-      "unit": "score",
-      "modelIdentity": "aa_intelligence_index:Tencent Hy4",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "43429a81cdc45788119d5481d5e59a72",
-      "family": "benchmark",
-      "eventType": "model_removed_from_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "Tencent Hy4 移出榜单",
-      "summary": "Tencent Hy4 不再出现在 Artificial Analysis Intelligence Index 当前官方数据中（此前分数 32.22）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "Tencent Hy4",
-      "modelRef": "benchmark:Tencent Hy4",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Artificial Analysis Intelligence Index official public page",
-      "benchmarkId": "aa_intelligence_index",
-      "benchmarkTitle": "Artificial Analysis Intelligence Index",
-      "release": "v5.1",
-      "previousScore": 32.2165328078716,
-      "previousRank": null,
-      "unit": "score",
-      "modelIdentity": "aa_intelligence_index:Tencent Hy4",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "a1c4ebe68daf760e6b9405adad04ac98",
-      "family": "benchmark",
-      "eventType": "score_changed",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "Mistral 5 Flash (Max) 分数变化",
-      "summary": "Terminal-Bench-Science 0.1 分数从 22.9% 变为 23.3%（+0.5%）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "Mistral 5 Flash (Max)",
-      "modelRef": "benchmark:Mistral 5 Flash (Max)",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Terminal-Bench-Science 0.1 official public page",
-      "benchmarkId": "aa_terminal_bench_science_v0_1",
-      "benchmarkTitle": "Terminal-Bench-Science 0.1",
-      "release": "v0.1",
-      "previousScore": 0.228571428571429,
-      "score": 0.233333333333333,
-      "delta": 0.004761904761903996,
-      "unit": "ratio",
-      "modelIdentity": "aa_terminal_bench_science_v0_1:Mistral 5 Flash (Max)",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
-      }
-    },
-    {
-      "eventId": "95d8c2646e1a465dfd864f27e0f6f061",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
       "visibility": "primary",
       "isOfficial": false,
       "severity": "normal",
-      "title": "Tencent Hy4 排名位置变化",
-      "summary": "Terminal-Bench-Science 0.1 按当前分数推导的列表位置从 23 变为 24；官方 rank 未提供。",
+      "title": "Kimi K3.2 Flash 新增可用",
+      "summary": "Kimi K3.2 Flash 新增可用：上下文 1,048,576 tokens，价格 $0.3/$1.2 每百万 tokens。",
       "repoId": null,
       "repo": null,
-      "modelId": "Tencent Hy4",
-      "modelRef": "benchmark:Tencent Hy4",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-      "observedAt": "2026-12-24T06:49:47Z",
-      "publishedAt": null,
-      "source": "Terminal-Bench-Science 0.1 official public page",
-      "benchmarkId": "aa_terminal_bench_science_v0_1",
-      "benchmarkTitle": "Terminal-Bench-Science 0.1",
-      "release": "v0.1",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 23,
-      "displayRank": 24,
-      "rankSource": "derived",
-      "modelIdentity": "aa_terminal_bench_science_v0_1:Tencent Hy4",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "modelRef": "openrouter:moonshotai/kimi-k3.2-flash",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "Moonshot AI",
+      "evidence": [
+        {
+          "field": "catalogEntry",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "sourceType": "openrouter_catalog"
+        }
+      ],
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "observedAt": "2026-12-25T13:57:46Z",
+      "publishedAt": "2026-12-25T13:57:46Z",
+      "source": "OpenRouter · Moonshot AI",
+      "eventIdentity": "catalog:moonshotai/kimi-k3.2-flash",
       "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
+        "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
       }
     }
   ],
-  "eventCount": 21,
+  "eventCount": 9,
   "provenance": {
-    "workflowRunId": "51734010560",
+    "workflowRunId": "51832839838",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
