@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-25T00:04:45Z",
-  "windowStart": "2026-12-24T00:04:45Z",
+  "generatedAt": "2026-12-25T05:44:14Z",
+  "windowStart": "2026-12-24T05:44:14Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,176 +10,6 @@
     "benchmark"
   ],
   "models": {
-    "openrouter:tencent/hy4.1-flash": {
-      "canonicalId": "openrouter:tencent/hy4.1-flash",
-      "provider": "Tencent",
-      "modelId": "tencent/hy4.1-flash",
-      "displayName": "Hy4.1 flash",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-24T04:01:42Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "catalog_addition",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [
-        "推理",
-        "结构化输出",
-        "工具调用"
-      ],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": 1048576,
-      "maxInputTokens": null,
-      "maxOutputTokens": 65536,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": 0.035,
-        "outputPerMillionTokens": 0.1405,
-        "cachedInputPerMillionTokens": 0.0015
-      },
-      "availability": [
-        "OpenRouter"
-      ],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-      "hubRepo": "tencent/Hy4.1-flash",
-      "sourceType": "openrouter_catalog",
-      "sourceOwner": "Tencent",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "maxOutputTokens",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "capabilities",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        },
-        {
-          "field": "pricing",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        }
-      ]
-    },
     "benchmark:Muse Wonder (Max)": {
       "canonicalId": "benchmark:Muse Wonder (Max)",
       "provider": null,
@@ -222,49 +52,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "10e811cb1e379f26f4d61577d843b8e93b0d94aaf5f98f7563041cad0d9709cb",
+          "contentHash": "b08cdce47bbb5862dc9c4e5943d39a6e0885b0df402e719e9f3d2685b72be724",
           "sourceType": "official_benchmark"
         }
       ]
@@ -311,49 +141,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "1f7d8ff0f2125583905accb71ab1c7f13369087505dac39082205d83420ef303",
+          "contentHash": "e6d40682800a26d9422eabdb267602ad17924ea86a4caf96a1b7332f0e51dc4f",
           "sourceType": "official_benchmark"
         }
       ]
@@ -400,58 +230,58 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
           "observedAt": "2026-12-24T06:49:47Z",
-          "contentHash": "be7e847b03310aa416f70ea068f6e8c7bb37a477819b6bccfe2fe4d74adfdd05",
+          "contentHash": "1d672f675e833a307a5ef410d11bfbd24a488248e50a8b85e74028d20459ed92",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 4,
+  "modelCount": 3,
   "sourceSummary": {
     "official": 0,
-    "catalog": 1,
+    "catalog": 0,
     "benchmark": 21
   },
   "events": [
@@ -491,7 +321,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -530,7 +360,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -569,7 +399,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -608,7 +438,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -647,7 +477,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -686,7 +516,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -725,7 +555,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -764,7 +594,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -800,7 +630,7 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Muse Wonder (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -839,7 +669,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -878,7 +708,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -917,7 +747,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/scicode",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -956,7 +786,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-long-context-reasoning",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -995,7 +825,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/critpt",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1034,7 +864,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1073,7 +903,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1112,44 +942,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mmmu-pro",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
-      }
-    },
-    {
-      "eventId": "2456bfe528d17fad3534e70d0f6141c5",
-      "family": "model",
-      "eventType": "catalog_model_added",
-      "eventClass": "model_catalog",
-      "trustTier": "catalog",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "Hy4.1 flash 新增可用",
-      "summary": "Hy4.1 flash 新增可用：上下文 1,048,576 tokens，价格 $0.035/$0.1405 每百万 tokens。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "tencent/hy4.1-flash",
-      "modelRef": "openrouter:tencent/hy4.1-flash",
-      "sourceType": "openrouter_catalog",
-      "sourceOwner": "Tencent",
-      "evidence": [
-        {
-          "field": "catalogEntry",
-          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-          "observedAt": "2026-12-24T04:01:42Z",
-          "contentHash": "08f1d2f4b5a4f489aa1c041a5bbfef14f113273696827b0ba6eb5a55418a6c6d",
-          "sourceType": "openrouter_catalog"
-        }
-      ],
-      "url": "https://openrouter.ai/tencent/hy4.1-flash",
-      "observedAt": "2026-12-24T04:01:42Z",
-      "publishedAt": "2026-12-24T04:01:42Z",
-      "source": "OpenRouter · Tencent",
-      "eventIdentity": "catalog:tencent/hy4.1-flash",
-      "provenance": {
-        "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1185,7 +978,7 @@
       "modelIdentity": "aa_intelligence_index:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1220,7 +1013,7 @@
       "modelIdentity": "aa_intelligence_index:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1256,7 +1049,7 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Mistral 5 Flash (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     },
     {
@@ -1293,13 +1086,13 @@
       "modelIdentity": "aa_terminal_bench_science_v0_1:Tencent Hy4",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "ef40b63e1d726ea03cfb58ff8d2965a6f5dcb52c9566c6f4ad45ce45109a6695"
+        "contentHash": "1dcbb1bc4edce4afd26f9682ea6dbc4c234785511e1c54d4d6e55e2d54cdf7f3"
       }
     }
   ],
-  "eventCount": 22,
+  "eventCount": 21,
   "provenance": {
-    "workflowRunId": "51690979934",
+    "workflowRunId": "51734010560",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }

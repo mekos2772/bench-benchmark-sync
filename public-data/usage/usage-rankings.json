@@ -1,240 +1,186 @@
 {
   "schemaVersion": 1,
   "dataSource": "usage-rankings",
-  "generatedAt": "2026-12-24T07:28:43Z",
-  "collectorStatus": "ok",
-  "errors": [],
+  "generatedAt": "2026-12-25T07:42:50Z",
+  "collectorStatus": "partial",
+  "errors": [
+    "opencode: unrecognized OpenCode date: 'DEC 21 - DEC 25'"
+  ],
   "openrouter": {
     "status": "ok",
     "source": "OpenRouter",
     "sourceUrl": "https://openrouter.ai/rankings",
     "license": "CC BY 4.0",
-    "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-24T07:28:40.653Z. Licensed under CC BY 4.0.",
-    "date": "2026-12-23",
+    "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-25T07:42:47.403Z. Licensed under CC BY 4.0.",
+    "date": "2026-12-24",
     "metric": "daily_tokens",
     "unit": "tokens",
-    "asOf": "2026-12-24T07:28:40.653Z",
+    "asOf": "2026-12-25T07:42:47.403Z",
     "note": "官方日榜 token 量，不含 other，不是调用次数，也不代表模型能力。",
     "entries": [
       {
         "model": "deepseek/deepseek-v4.1-flash-20261214",
-        "tokens": 15749344313235,
+        "tokens": 14746179683324,
         "rank": 1
       },
       {
         "model": "deepseek/deepseek-v4.1-flash-20261017",
-        "tokens": 4619541085623,
+        "tokens": 4235537460735,
         "rank": 2
       },
       {
-        "model": "deepseek/deepseek-v4.1-flash-20260910",
-        "tokens": 1681420438734,
+        "model": "tencent/hy4.1-flash-20261224",
+        "tokens": 2389597614194,
         "rank": 3
       },
       {
-        "model": "openai/gpt-6-luna-20260922",
-        "tokens": 1204042543090,
+        "model": "deepseek/deepseek-v4.1-flash-20260910",
+        "tokens": 1547655319212,
         "rank": 4
       },
       {
-        "model": "z-ai/glm-5.3-flash-20260826",
-        "tokens": 1078997162011,
+        "model": "openai/gpt-6-luna-20260922",
+        "tokens": 1030501815781,
         "rank": 5
       },
       {
-        "model": "tencent/hy4-flash-20261116",
-        "tokens": 1041597868166,
+        "model": "meta/muse-ember-1.1-20261208",
+        "tokens": 951835800286,
         "rank": 6
       },
       {
-        "model": "meta/muse-ember-1.1-20261208",
-        "tokens": 965489755370,
+        "model": "moonshotai/kimi-k3.1-pro-20261023",
+        "tokens": 918910375969,
         "rank": 7
       },
       {
-        "model": "moonshotai/kimi-k3.1-pro-20261023",
-        "tokens": 827339124074,
+        "model": "z-ai/glm-5.3-flash-20260826",
+        "tokens": 894466341096,
         "rank": 8
       },
       {
-        "model": "anthropic/claude-opus-5.5-20260921",
-        "tokens": 824925991530,
+        "model": "upstage/solar-mini-4-5-20261125",
+        "tokens": 737076744681,
         "rank": 9
       },
       {
-        "model": "upstage/solar-mini-4-5-20261125",
-        "tokens": 719686923698,
+        "model": "anthropic/claude-opus-5.5-20260921",
+        "tokens": 607321921032,
         "rank": 10
       },
       {
-        "model": "anthropic/claude-haiku-5.5-20261007",
-        "tokens": 492680798672,
+        "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
+        "tokens": 490525810896,
         "rank": 11
       },
       {
         "model": "mistralai/mistral-5-flash-20261217",
-        "tokens": 455296472764,
+        "tokens": 430457499919,
         "rank": 12
       },
       {
-        "model": "typesafe/jev-1.13-20260917",
-        "tokens": 455047554614,
+        "model": "google/gemini-4-neon-20261118",
+        "tokens": 427452770960,
         "rank": 13
       },
       {
-        "model": "google/gemini-4-neon-20261118",
-        "tokens": 430776912203,
+        "model": "perplexity/pplx-decider-v1.3-20261112:free",
+        "tokens": 422258898876,
         "rank": 14
       },
       {
-        "model": "nvidia/nemotron-3.5-super-vl-20261015:free",
-        "tokens": 425011043194,
+        "model": "anthropic/claude-haiku-5.5-20261007",
+        "tokens": 404042852568,
         "rank": 15
       },
       {
-        "model": "z-ai/glm-5.3-20260816",
-        "tokens": 377001253615,
+        "model": "minimax/minimax-m3.1-flash-20261019",
+        "tokens": 385168459055,
         "rank": 16
       },
       {
-        "model": "minimax/minimax-m3.1-flash-20261019",
-        "tokens": 348086401941,
+        "model": "qwen/qwen4-35b-a3b-20261203",
+        "tokens": 355761608883,
         "rank": 17
       },
       {
-        "model": "openai/gpt-6.2-sol-20261117",
-        "tokens": 340981280374,
+        "model": "minimax/minimax-m4-20261203",
+        "tokens": 355072031594,
         "rank": 18
       },
       {
-        "model": "anthropic/claude-opus-5.6-20261221",
-        "tokens": 337226598424,
+        "model": "typesafe/jev-1.13-20260917",
+        "tokens": 342053501738,
         "rank": 19
       },
       {
-        "model": "anthropic/claude-sonnet-5.5-20260928",
-        "tokens": 328531075006,
+        "model": "z-ai/glm-5.3-20260816",
+        "tokens": 334394212441,
         "rank": 20
       },
       {
-        "model": "typesafe/jev-1.14-20261014",
-        "tokens": 324336530658,
+        "model": "anthropic/claude-opus-5.6-20261221",
+        "tokens": 305608496893,
         "rank": 21
       },
       {
-        "model": "qwen/qwen4-35b-a3b-20261203",
-        "tokens": 316042689368,
+        "model": "deepseek/deepseek-v4-flash-20260731",
+        "tokens": 265020034273,
         "rank": 22
       },
       {
-        "model": "perplexity/pplx-decider-v1.3-20261112:free",
-        "tokens": 289651277424,
+        "model": "typesafe/jev-1.14-20261014",
+        "tokens": 262967764850,
         "rank": 23
       },
       {
-        "model": "deepseek/deepseek-v4-flash-20260423",
-        "tokens": 287744612444,
+        "model": "typesafe/jev-1.16-20261216",
+        "tokens": 261061927378,
         "rank": 24
       },
       {
-        "model": "nvidia/nemotron-3-ultra-550b-a55b-20260604:free",
-        "tokens": 283448167369,
+        "model": "mistralai/mistral-5-nano-20261217",
+        "tokens": 254728700423,
         "rank": 25
       },
       {
-        "model": "google/gemini-3.8-flash-20260902",
-        "tokens": 258696512237,
+        "model": "anthropic/claude-sonnet-5.5-20260928",
+        "tokens": 248262207602,
         "rank": 26
       },
       {
-        "model": "deepseek/deepseek-v4-flash-20260731",
-        "tokens": 252465082755,
+        "model": "tencent/hy4-flash-20261116",
+        "tokens": 247906899431,
         "rank": 27
       },
       {
-        "model": "typesafe/jev-1.16-20261216",
-        "tokens": 249134806594,
+        "model": "xiaomi/mimo-v2.6-flash-20260921",
+        "tokens": 244437802371,
         "rank": 28
       },
       {
-        "model": "xiaomi/mimo-v2.6-flash-20260921",
-        "tokens": 246479755538,
+        "model": "deepseek/deepseek-v4-flash-20260423",
+        "tokens": 244119047314,
         "rank": 29
       },
       {
-        "model": "mistralai/mistral-5-nano-20261217",
-        "tokens": 244264126402,
+        "model": "openai/gpt-6.2-sol-20261117",
+        "tokens": 213879059827,
         "rank": 30
       }
     ]
   },
   "opencode": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "OpenCode",
     "sourceUrl": "https://opencode.ai/data",
     "license": null,
-    "attribution": "数据来自 OpenCode 公开统计页 opencode.ai/data。",
-    "date": "2026-12-23",
+    "attribution": null,
+    "date": null,
     "metric": "daily_tokens",
     "unit": "tokens",
-    "asOf": "2026-12-24T07:13:19.000Z",
-    "selection": "latest_complete_day",
-    "note": "公开页每日 token 量，按页面单位换算为 tokens；不是调用次数，也不代表模型能力。",
-    "entries": [
-      {
-        "model": "deepseek-v4.1-flash",
-        "tokens": 43493200000000,
-        "changePercent": -6.9,
-        "rank": 1
-      },
-      {
-        "model": "subq-savant-1.4",
-        "tokens": 9066400000000,
-        "changePercent": -3.1,
-        "rank": 2
-      },
-      {
-        "model": "muse-ember-1.1",
-        "tokens": 2422700000000,
-        "changePercent": -3.4,
-        "rank": 3
-      },
-      {
-        "model": "hy4-flash",
-        "tokens": 1692300000000,
-        "changePercent": -3.4,
-        "rank": 4
-      },
-      {
-        "model": "deepseek-v4.1-flash-fast",
-        "tokens": 601100000000,
-        "changePercent": -5.9,
-        "rank": 5
-      },
-      {
-        "model": "iceman",
-        "tokens": 544100000000,
-        "changePercent": -1.8,
-        "rank": 6
-      },
-      {
-        "model": "mimo-v2.6-flash",
-        "tokens": 395000000000,
-        "changePercent": -7.0,
-        "rank": 7
-      },
-      {
-        "model": "glm-5.3-flash",
-        "tokens": 334300000000,
-        "changePercent": -12.1,
-        "rank": 8
-      },
-      {
-        "model": "nemotron-3.5-lightning",
-        "tokens": 174800000000,
-        "changePercent": -3.6,
-        "rank": 9
-      }
-    ]
+    "asOf": null,
+    "note": "OpenCode 日榜暂不可用。",
+    "entries": []
   }
 }

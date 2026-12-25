@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "dataSource": "benchmark-sync-static",
   "exporterVersion": "0.6.0",
-  "workflowRunId": "51563092617",
+  "workflowRunId": "51769769595",
   "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439",
-  "generatedAt": "2026-12-24T10:15:07Z",
+  "generatedAt": "2026-12-25T10:24:38Z",
   "families": [
     {
       "familyId": "livebench",
@@ -260,7 +260,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:29Z",
+      "generatedAt": "2026-12-25T10:24:00Z",
       "taskCount": 7,
       "source": {
         "name": "LiveBench dated official leaderboard CSV",
@@ -547,7 +547,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:13Z",
+      "generatedAt": "2026-12-25T10:23:50Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Coding dated official leaderboard CSV",
@@ -834,7 +834,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:40Z",
+      "generatedAt": "2026-12-25T10:24:20Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Reasoning dated official leaderboard CSV",
@@ -1121,7 +1121,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:47Z",
+      "generatedAt": "2026-12-25T10:23:52Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Data Analysis dated official leaderboard CSV",
@@ -1408,7 +1408,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:26Z",
+      "generatedAt": "2026-12-25T10:23:59Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Long-Horizon dated official leaderboard CSV",
@@ -1695,7 +1695,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:12Z",
+      "generatedAt": "2026-12-25T10:23:42Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Browser dated official leaderboard CSV",
@@ -1982,7 +1982,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:28Z",
+      "generatedAt": "2026-12-25T10:24:07Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Research dated official leaderboard CSV",
@@ -2269,7 +2269,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-24T10:14:44Z",
+      "generatedAt": "2026-12-25T10:23:54Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Design dated official leaderboard CSV",
@@ -2556,7 +2556,7 @@
       "stale": false,
       "snapshotId": "0e3e3c982950fb942787b72e4e40fc625ea8bd015d8140b1ee5ead076fdd9d7f",
       "contentHash": "0e3e3c982950fb942787b72e4e40fc625ea8bd015d8140b1ee5ead076fdd9d7f",
-      "generatedAt": "2026-12-24T10:13:33Z",
+      "generatedAt": "2026-12-25T10:23:05Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Intelligence Index official public page",
@@ -2791,7 +2791,7 @@
       "stale": false,
       "snapshotId": "ad0283add8b030243008f14bc0073e1f9453b36ba6ef237c37d572043ccf47a0",
       "contentHash": "ad0283add8b030243008f14bc0073e1f9453b36ba6ef237c37d572043ccf47a0",
-      "generatedAt": "2026-12-24T10:13:32Z",
+      "generatedAt": "2026-12-25T10:23:01Z",
       "taskCount": null,
       "source": {
         "name": "AA-Briefcase v1.1 official public page",
@@ -3047,7 +3047,7 @@
       "stale": false,
       "snapshotId": "c7ec36d61f940383c4bb1d8ea169822e8223be73ab3b211928f466ae92df6309",
       "contentHash": "c7ec36d61f940383c4bb1d8ea169822e8223be73ab3b211928f466ae92df6309",
-      "generatedAt": "2026-12-24T10:13:31Z",
+      "generatedAt": "2026-12-25T10:22:58Z",
       "taskCount": null,
       "source": {
         "name": "AutomationBench-AA v1.5 official public page",
@@ -3282,7 +3282,7 @@
       "stale": false,
       "snapshotId": "adb886725b376a4ac83dae58cb784330fa89c2034dfbeb5aecd724b77cc26889",
       "contentHash": "adb886725b376a4ac83dae58cb784330fa89c2034dfbeb5aecd724b77cc26889",
-      "generatedAt": "2026-12-24T10:13:51Z",
+      "generatedAt": "2026-12-25T10:23:21Z",
       "taskCount": null,
       "source": {
         "name": "FrontierCode-AA 2.0 official public page",
@@ -3524,7 +3524,7 @@
       "stale": false,
       "snapshotId": "84002d747b808bd8761e2f4ebc33b0b361beee42cb84ae26bc397b4c617d1e30",
       "contentHash": "84002d747b808bd8761e2f4ebc33b0b361beee42cb84ae26bc397b4c617d1e30",
-      "generatedAt": "2026-12-24T10:13:50Z",
+      "generatedAt": "2026-12-25T10:23:23Z",
       "taskCount": null,
       "source": {
         "name": "GDP.pdf v1.1 official public page",
@@ -3773,7 +3773,7 @@
       "stale": false,
       "snapshotId": "7b67508c1f1fa43759430bfc294ec017b61dfa7a435c91bfec75dc075d79238a",
       "contentHash": "7b67508c1f1fa43759430bfc294ec017b61dfa7a435c91bfec75dc075d79238a",
-      "generatedAt": "2026-12-24T10:14:08Z",
+      "generatedAt": "2026-12-25T10:23:51Z",
       "taskCount": null,
       "source": {
         "name": "HLE-Diamond official public page",
@@ -4015,7 +4015,7 @@
       "stale": false,
       "snapshotId": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
       "contentHash": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
-      "generatedAt": "2026-12-24T10:13:48Z",
+      "generatedAt": "2026-12-25T10:23:21Z",
       "taskCount": null,
       "source": {
         "name": "CritPt v2 (Hard Subset) official public page",
@@ -4257,7 +4257,7 @@
       "stale": false,
       "snapshotId": "e4950d8f32942a3b14eb4fbe1a2b47d3eb6ba1557bcf14c757f7160ec7e9daa0",
       "contentHash": "e4950d8f32942a3b14eb4fbe1a2b47d3eb6ba1557bcf14c757f7160ec7e9daa0",
-      "generatedAt": "2026-12-24T10:15:01Z",
+      "generatedAt": "2026-12-25T10:24:24Z",
       "taskCount": null,
       "source": {
         "name": "Terminal-Bench-Science 0.1 official public page",
@@ -4506,7 +4506,7 @@
       "stale": false,
       "snapshotId": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
       "contentHash": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
-      "generatedAt": "2026-12-24T10:15:00Z",
+      "generatedAt": "2026-12-25T10:24:33Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
@@ -4727,7 +4727,7 @@
       "stale": false,
       "snapshotId": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
       "contentHash": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
-      "generatedAt": "2026-12-24T10:14:11Z",
+      "generatedAt": "2026-12-25T10:23:39Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Humanity's Last Exam official public Dataset page",
@@ -4948,7 +4948,7 @@
       "stale": false,
       "snapshotId": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
       "contentHash": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
-      "generatedAt": "2026-12-24T10:14:14Z",
+      "generatedAt": "2026-12-25T10:23:32Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GPQA Diamond official public Dataset page",
@@ -5169,7 +5169,7 @@
       "stale": false,
       "snapshotId": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
       "contentHash": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
-      "generatedAt": "2026-12-24T10:14:48Z",
+      "generatedAt": "2026-12-25T10:24:17Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis SciCode official public Dataset page",
@@ -5390,7 +5390,7 @@
       "stale": false,
       "snapshotId": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
       "contentHash": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
-      "generatedAt": "2026-12-24T10:13:32Z",
+      "generatedAt": "2026-12-25T10:23:02Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis AA LCR official public Dataset page",
@@ -5611,7 +5611,7 @@
       "stale": false,
       "snapshotId": "19660f62e27501ec1c268cb20e916388b42b267f63f333d469a8e8c2baf3eca8",
       "contentHash": "19660f62e27501ec1c268cb20e916388b42b267f63f333d469a8e8c2baf3eca8",
-      "generatedAt": "2026-12-24T10:13:34Z",
+      "generatedAt": "2026-12-25T10:23:02Z",
       "taskCount": null,
       "source": {
         "name": "AA-Omniscience v1.1 official public page",
@@ -5853,7 +5853,7 @@
       "stale": false,
       "snapshotId": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
       "contentHash": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
-      "generatedAt": "2026-12-24T10:13:47Z",
+      "generatedAt": "2026-12-25T10:23:14Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis CritPt official public Dataset page",
@@ -6074,7 +6074,7 @@
       "stale": false,
       "snapshotId": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
       "contentHash": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
-      "generatedAt": "2026-12-24T10:13:54Z",
+      "generatedAt": "2026-12-25T10:23:32Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
@@ -6295,7 +6295,7 @@
       "stale": false,
       "snapshotId": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
       "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
-      "generatedAt": "2026-12-24T10:15:06Z",
+      "generatedAt": "2026-12-25T10:24:37Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
@@ -6516,7 +6516,7 @@
       "stale": false,
       "snapshotId": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
       "contentHash": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
-      "generatedAt": "2026-12-24T10:15:07Z",
+      "generatedAt": "2026-12-25T10:24:38Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v2.1 official public Dataset page",
@@ -6737,7 +6737,7 @@
       "stale": false,
       "snapshotId": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
       "contentHash": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
-      "generatedAt": "2026-12-24T10:14:09Z",
+      "generatedAt": "2026-12-25T10:23:36Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis IFBench official public Dataset page",
@@ -6958,7 +6958,7 @@
       "stale": false,
       "snapshotId": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
       "contentHash": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
-      "generatedAt": "2026-12-24T10:14:46Z",
+      "generatedAt": "2026-12-25T10:24:14Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MMMU-Pro official public Dataset page",
@@ -7179,7 +7179,7 @@
       "stale": false,
       "snapshotId": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
       "contentHash": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
-      "generatedAt": "2026-12-24T10:13:28Z",
+      "generatedAt": "2026-12-25T10:23:02Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Artificial Analysis Openness Index official Data API",
@@ -9822,7 +9822,7 @@
       "stale": false,
       "snapshotId": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
       "contentHash": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
-      "generatedAt": "2026-12-24T10:14:45Z",
+      "generatedAt": "2026-12-25T10:24:05Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MLCR Overall official public Dataset page",
@@ -10064,7 +10064,7 @@
       "stale": false,
       "snapshotId": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
       "contentHash": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
-      "generatedAt": "2026-12-24T10:13:53Z",
+      "generatedAt": "2026-12-25T10:23:19Z",
       "taskCount": null,
       "source": {
         "name": "DeepSWE v1.1 official leaderboard JSON",
