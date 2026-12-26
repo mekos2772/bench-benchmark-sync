@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-25T23:16:45Z",
-  "windowStart": "2026-12-24T23:16:45Z",
+  "generatedAt": "2026-12-26T09:43:02Z",
+  "windowStart": "2026-12-25T09:43:02Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -64,112 +64,112 @@
           "field": "canonicalId",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "provider",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "modelId",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "displayName",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "releaseDate",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "status",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "releaseType",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "access",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "contextWindow",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "maxOutputTokens",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "modelCardUrl",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "capabilities",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "availability",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "modalities",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         },
         {
           "field": "pricing",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         }
       ]
@@ -218,7 +218,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -257,7 +257,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -296,7 +296,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -335,7 +335,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -374,7 +374,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -413,7 +413,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -452,7 +452,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -491,7 +491,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
@@ -517,7 +517,7 @@
           "field": "catalogEntry",
           "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
           "observedAt": "2026-12-25T13:57:46Z",
-          "contentHash": "e0379ad4ae219b3b998f9514ea89fb6f18c307743ec3013900b92fbe5df2cd36",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
           "sourceType": "openrouter_catalog"
         }
       ],
@@ -528,13 +528,13 @@
       "eventIdentity": "catalog:moonshotai/kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     }
   ],
   "eventCount": 9,
   "provenance": {
-    "workflowRunId": "51862942254",
+    "workflowRunId": "51929768721",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
