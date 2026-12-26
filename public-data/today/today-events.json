@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-25T18:58:22Z",
-  "windowStart": "2026-12-24T18:58:22Z",
+  "generatedAt": "2026-12-25T23:16:45Z",
+  "windowStart": "2026-12-24T23:16:45Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -218,7 +218,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -257,7 +257,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -296,7 +296,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -335,7 +335,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -374,7 +374,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -413,7 +413,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -452,7 +452,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -491,7 +491,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     },
     {
@@ -528,13 +528,13 @@
       "eventIdentity": "catalog:moonshotai/kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-        "contentHash": "8e99563a2d4aaab5b8ee703e055ad3f995a003aebda4fc663ef22cd4711b24b7"
+        "contentHash": "23a9e92ca962a81c18b346e15ee8caedc1b8e66423ca9a3601ba35f00376bd36"
       }
     }
   ],
   "eventCount": 9,
   "provenance": {
-    "workflowRunId": "51832839838",
+    "workflowRunId": "51862942254",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
