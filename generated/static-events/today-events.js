@@ -1,8 +1,8 @@
 module.exports = {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-09-26T14:19:45Z",
-  "windowStart": "2026-09-25T14:19:45Z",
+  "generatedAt": "2026-12-26T09:43:02Z",
+  "windowStart": "2026-12-25T09:43:02Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,648 +10,531 @@ module.exports = {
     "benchmark"
   ],
   "models": {
-    "hf:internlm/Intern-Decision-4B": {
-      "canonicalId": "hf:internlm/Intern-Decision-4B",
-      "provider": "InternLM",
-      "modelId": "internlm/Intern-Decision-4B",
-      "displayName": "Intern-Decision-4B",
+    "openrouter:moonshotai/kimi-k3.2-flash": {
+      "canonicalId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "provider": "Moonshot AI",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
       "version": null,
       "aliases": [],
-      "releaseDate": "2026-09-26T05:36:37Z",
+      "releaseDate": "2026-12-25T13:57:46Z",
       "status": "available",
       "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
+      "releaseType": "catalog_addition",
+      "access": "closed_api",
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
-      "capabilities": [],
-      "parameterCount": 4539265536,
-      "license": "apache-2.0",
+      "capabilities": [
+        "推理",
+        "结构化输出",
+        "工具调用"
+      ],
+      "parameterCount": null,
+      "license": null,
       "technicalReportUrl": null,
-      "description": "Demo | Model Weights | GitHub *Intern-Decision-4B** is a multimodal structured decision model fine-tuned from It accepts a shared state, a schema of named questions, and optional images, and returns an answer distribution for every question in one model forward pass.",
-      "contextWindow": 262144,
+      "description": null,
+      "contextWindow": 1048576,
       "maxInputTokens": null,
-      "maxOutputTokens": null,
+      "maxOutputTokens": 943718,
       "pricing": {
         "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
+        "inputPerMillionTokens": 0.3,
+        "outputPerMillionTokens": 1.2,
+        "cachedInputPerMillionTokens": 0.006
       },
       "availability": [
-        "Hugging Face"
+        "OpenRouter"
       ],
-      "officialUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
+      "officialUrl": null,
       "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-      "hubRepo": "internlm/Intern-Decision-4B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
+      "modelCardUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "hubRepo": null,
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "Moonshot AI",
       "evidence": [
         {
           "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:internlm/Intern-Decision-2B": {
-      "canonicalId": "hf:internlm/Intern-Decision-2B",
-      "provider": "InternLM",
-      "modelId": "internlm/Intern-Decision-2B",
-      "displayName": "Intern-Decision-2B",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-09-26T05:36:19Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 2213241664,
-      "license": "apache-2.0",
-      "technicalReportUrl": null,
-      "description": "Demo | Model Weights | GitHub *Intern-Decision-2B** is a multimodal structured decision model fine-tuned from It accepts a shared state, a schema of named questions, and optional images, and returns an answer distribution for every question in one model forward pass.",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-      "hubRepo": "internlm/Intern-Decision-2B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
+          "field": "maxOutputTokens",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
+        },
+        {
+          "field": "capabilities",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
           "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:internlm/Intern-Decision-0.8B": {
-      "canonicalId": "hf:internlm/Intern-Decision-0.8B",
-      "provider": "InternLM",
-      "modelId": "internlm/Intern-Decision-0.8B",
-      "displayName": "Intern-Decision-0.8B",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-09-26T05:35:57Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 852985920,
-      "license": "apache-2.0",
-      "technicalReportUrl": null,
-      "description": "Demo | Model Weights | GitHub *Intern-Decision-0.8B** is a multimodal structured decision model fine-tuned from It accepts a shared state, a schema of named questions, and optional images, and returns an answer distribution for every question in one model forward pass.",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-      "hubRepo": "internlm/Intern-Decision-0.8B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         },
         {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
+          "field": "pricing",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         }
       ]
     }
   },
-  "modelCount": 3,
+  "modelCount": 1,
   "sourceSummary": {
-    "official": 3,
-    "catalog": 0,
-    "benchmark": 0
+    "official": 0,
+    "catalog": 1,
+    "benchmark": 8
   },
   "events": [
     {
-      "eventId": "53988aa400d6340cd071d338fed502bc",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
+      "eventId": "d0eb305fd369c1efad1edb3799bc76e5",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
       "trustTier": "official",
-      "priority": "P0",
+      "priority": "P1",
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "Intern-Decision-4B 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 4.5B，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Intern-Decision-4B",
-      "repo": "internlm/Intern-Decision-4B",
-      "modelId": "internlm/Intern-Decision-4B",
-      "modelRef": "hf:internlm/Intern-Decision-4B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-          "observedAt": "2026-09-26T05:36:37Z",
-          "contentHash": "0df5f56b196357616b8eba675421ac40117d97ec04585aa2e3a3abb60338c53f",
-          "sourceType": "hub_official_org"
-        }
+      "title": "Artificial Analysis Intelligence Index 官方数据更新",
+      "summary": "Artificial Analysis Intelligence Index 官方数据发生变化；共 29 个模型 · 数据版本 v5.1.1 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（65.23）、Claude Fable 5.2 (Max, Default Fallback)（61.89）、GPT-6.3 Astra (Max)（61.46）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "Artificial Analysis Intelligence Index official public page",
+      "benchmarkId": "aa_intelligence_index",
+      "benchmarkTitle": "Artificial Analysis Intelligence Index",
+      "release": "v5.1.1",
+      "contentHash": "7f21a543f733dabdab1adb8477c7af3891dc6688b2c08dc9064b8fe73cb98779",
+      "unit": "score",
+      "modelCount": 29,
+      "topModels": [
+        "Claude Opus 5.6 (Max, Default Fallback)（65.23）",
+        "Claude Fable 5.2 (Max, Default Fallback)（61.89）",
+        "GPT-6.3 Astra (Max)（61.46）"
       ],
-      "url": "https://huggingface.co/internlm/Intern-Decision-4B",
-      "observedAt": "2026-09-26T05:36:37Z",
-      "publishedAt": "2026-09-26T05:36:37Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Intern-Decision-4B",
       "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-4B",
-        "contentHash": "2e1a3f5c2c60ea42fc42099a3f42af2652cbaec53ec188131cce424946955343"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
-      "eventId": "482daa410ee78cd6abb0851fed5f5c38",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
+      "eventId": "584e08cc2aeb6f8f784ada199478e20a",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
       "trustTier": "official",
-      "priority": "P0",
+      "priority": "P1",
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "Intern-Decision-2B 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 2.2B，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Intern-Decision-2B",
-      "repo": "internlm/Intern-Decision-2B",
-      "modelId": "internlm/Intern-Decision-2B",
-      "modelRef": "hf:internlm/Intern-Decision-2B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-          "observedAt": "2026-09-26T05:36:19Z",
-          "contentHash": "da02346f90b07d85b42e8312356b8de13d33ea7e770759cc5dac05510180b9bd",
-          "sourceType": "hub_official_org"
-        }
+      "title": "FrontierCode 2.0 官方数据更新",
+      "summary": "FrontierCode 2.0 官方数据发生变化；共 30 个模型 · 数据版本 v2.0 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（50.9%）、Claude Sonnet 5.6 (Max, Default Fallback)（48.9%）、Claude Fable 5.2 (Max, Default Fallback)（48.8%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "FrontierCode-AA 2.0 official public page",
+      "benchmarkId": "aa_frontiercode_v2_0",
+      "benchmarkTitle": "FrontierCode 2.0",
+      "release": "v2.0",
+      "contentHash": "9f0428a3d8399b48eca8c7c268eae9bbd39b3859c2432606ac3e867d5de3a9e6",
+      "unit": "ratio",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Opus 5.6 (Max, Default Fallback)（50.9%）",
+        "Claude Sonnet 5.6 (Max, Default Fallback)（48.9%）",
+        "Claude Fable 5.2 (Max, Default Fallback)（48.8%）"
       ],
-      "url": "https://huggingface.co/internlm/Intern-Decision-2B",
-      "observedAt": "2026-09-26T05:36:19Z",
-      "publishedAt": "2026-09-26T05:36:19Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Intern-Decision-2B",
       "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-2B",
-        "contentHash": "2e1a3f5c2c60ea42fc42099a3f42af2652cbaec53ec188131cce424946955343"
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     },
     {
-      "eventId": "0441e061660b5ef1b31d83a07fdbdb66",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
+      "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
       "trustTier": "official",
-      "priority": "P0",
+      "priority": "P1",
       "visibility": "primary",
       "isOfficial": true,
       "severity": "important",
-      "title": "Intern-Decision-0.8B 开放权重发布",
-      "summary": "InternLM 在官方组织发布新模型：参数量 853.0M，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "internlm/Intern-Decision-0.8B",
-      "repo": "internlm/Intern-Decision-0.8B",
-      "modelId": "internlm/Intern-Decision-0.8B",
-      "modelRef": "hf:internlm/Intern-Decision-0.8B",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InternLM",
+      "title": "AA-Briefcase v1.1 官方数据更新",
+      "summary": "AA-Briefcase v1.1 官方数据发生变化；共 32 个模型 · 数据版本 v1.1 · 当前前列：Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）、Claude Opus 5.5 (Max, Default Fallback)（1787.44）、Claude Fable 5.2 (Max, Default Fallback)（1777.53）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "contentHash": "ada9718f0bf967d499f64cc019449a3a0957ed00384c80746f098780187b5c99",
+      "unit": "raw",
+      "modelCount": 32,
+      "topModels": [
+        "Claude Sonnet 5.5 (Max, Default Fallback)（1804.23）",
+        "Claude Opus 5.5 (Max, Default Fallback)（1787.44）",
+        "Claude Fable 5.2 (Max, Default Fallback)（1777.53）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "21d679df522ec479b3f2d787d5a04d72",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "AutomationBench-AA v1.5 官方数据更新",
+      "summary": "AutomationBench-AA v1.5 官方数据发生变化；共 29 个模型 · 数据版本 v1.5 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（91.8%）、Gemini 4 Neon (Xhigh)（89.3%）、Gemini 4 Hydrogen (Xhigh)（85.4%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "AutomationBench-AA v1.5 official public page",
+      "benchmarkId": "aa_automationbench_v1_5",
+      "benchmarkTitle": "AutomationBench-AA v1.5",
+      "release": "v1.5",
+      "contentHash": "cc20a9bca69253731d526150273d8b2233403b0020be83848fd972c3396f5949",
+      "unit": "ratio",
+      "modelCount": 29,
+      "topModels": [
+        "Claude Opus 5.6 (Max, Default Fallback)（91.8%）",
+        "Gemini 4 Neon (Xhigh)（89.3%）",
+        "Gemini 4 Hydrogen (Xhigh)（85.4%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "5e7e03d5f8344dac858b50b2eb5d26b9",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "HLE-Diamond 官方数据更新",
+      "summary": "HLE-Diamond 官方数据发生变化；共 30 个模型 · 数据版本 page · 当前前列：Claude Fable 5.2 (Max, Default Fallback)（80.2%）、Claude Opus 5.6 (Max, Default Fallback)（75.9%）、GPT-6.3 Astra (Max)（73.9%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "HLE-Diamond official public page",
+      "benchmarkId": "aa_hle_diamond",
+      "benchmarkTitle": "HLE-Diamond",
+      "release": "page",
+      "contentHash": "49fafdddc8214b2e58d2bdcae021cdd626046afb847bd4895dc54614f40ea15b",
+      "unit": "ratio",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Fable 5.2 (Max, Default Fallback)（80.2%）",
+        "Claude Opus 5.6 (Max, Default Fallback)（75.9%）",
+        "GPT-6.3 Astra (Max)（73.9%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "f33a6719d3cc0be44d3a08740418c4bb",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "GDP.pdf v1.1 官方数据更新",
+      "summary": "GDP.pdf v1.1 官方数据发生变化；共 31 个模型 · 数据版本 v1.1 · 当前前列：Kimi K3.1 Pro (Max)（50.6%）、Muse Wonder Full (Max)（50.0%）、Kimi K3.2 Flash (Max)（49.0%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "GDP.pdf v1.1 official public page",
+      "benchmarkId": "aa_gdp_pdf_v1_1",
+      "benchmarkTitle": "GDP.pdf v1.1",
+      "release": "v1.1",
+      "contentHash": "ca882b222bfd6ecb09a637f0fdafd8caa0252a6120d56676f249cb644cc9d0f0",
+      "unit": "ratio",
+      "modelCount": 31,
+      "topModels": [
+        "Kimi K3.1 Pro (Max)（50.6%）",
+        "Muse Wonder Full (Max)（50.0%）",
+        "Kimi K3.2 Flash (Max)（49.0%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "2ebbdebb580f3b850b985b6d13568a3c",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "Terminal-Bench-Science 0.1 官方数据更新",
+      "summary": "Terminal-Bench-Science 0.1 官方数据发生变化；共 31 个模型 · 数据版本 v0.1 · 当前前列：GPT-6.3 Astra (Max)（82.9%）、Claude Opus 5.6 (Max, Default Fallback)（80.0%）、GPT-6.2 Astra (Xhigh)（78.6%）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "Terminal-Bench-Science 0.1 official public page",
+      "benchmarkId": "aa_terminal_bench_science_v0_1",
+      "benchmarkTitle": "Terminal-Bench-Science 0.1",
+      "release": "v0.1",
+      "contentHash": "240f20634a40d97ed8a59d8a54915627794d3d196711f910f0d088e1a18135a6",
+      "unit": "ratio",
+      "modelCount": 31,
+      "topModels": [
+        "GPT-6.3 Astra (Max)（82.9%）",
+        "Claude Opus 5.6 (Max, Default Fallback)（80.0%）",
+        "GPT-6.2 Astra (Xhigh)（78.6%）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "8882786be3cc316adda8000960fbe3d7",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "AA-Omniscience v1.1 官方数据更新",
+      "summary": "AA-Omniscience v1.1 官方数据发生变化；共 30 个模型 · 数据版本 v1.1 · 当前前列：Claude Opus 5.6 (Max, Default Fallback)（68.83）、Claude Fable 5.2 (Max, Default Fallback)（66.77）、Claude Sonnet 5.6 (Max, Default Fallback)（61.77）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/omniscience",
+      "observedAt": "2026-12-25T18:58:22Z",
+      "publishedAt": null,
+      "source": "AA-Omniscience v1.1 official public page",
+      "benchmarkId": "aa_omniscience_index_v1_1",
+      "benchmarkTitle": "AA-Omniscience v1.1",
+      "release": "v1.1",
+      "contentHash": "e149d0e292fbf5acb104d5038adfe25fcd7d4875acdea171eb6f2234820506b7",
+      "unit": "score",
+      "modelCount": 30,
+      "topModels": [
+        "Claude Opus 5.6 (Max, Default Fallback)（68.83）",
+        "Claude Fable 5.2 (Max, Default Fallback)（66.77）",
+        "Claude Sonnet 5.6 (Max, Default Fallback)（61.77）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
+      }
+    },
+    {
+      "eventId": "1e7729e2d4d04d12bf530a0974d5c23d",
+      "family": "model",
+      "eventType": "catalog_model_added",
+      "eventClass": "model_catalog",
+      "trustTier": "catalog",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": false,
+      "severity": "normal",
+      "title": "Kimi K3.2 Flash 新增可用",
+      "summary": "Kimi K3.2 Flash 新增可用：上下文 1,048,576 tokens，价格 $0.3/$1.2 每百万 tokens。",
+      "repoId": null,
+      "repo": null,
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "modelRef": "openrouter:moonshotai/kimi-k3.2-flash",
+      "sourceType": "openrouter_catalog",
+      "sourceOwner": "Moonshot AI",
       "evidence": [
         {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-          "observedAt": "2026-09-26T05:35:57Z",
-          "contentHash": "c1d6394bb7975f49eb228e22378889e60b0087838e7a09d7195d6863ec4aada7",
-          "sourceType": "hub_official_org"
+          "field": "catalogEntry",
+          "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+          "observedAt": "2026-12-25T13:57:46Z",
+          "contentHash": "9b411d75d51c609a53bf1f20479b0b172eda48df22ebd6a72062754ad772aab3",
+          "sourceType": "openrouter_catalog"
         }
       ],
-      "url": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-      "observedAt": "2026-09-26T05:35:57Z",
-      "publishedAt": "2026-09-26T05:35:57Z",
-      "source": "Hugging Face · InternLM",
-      "eventIdentity": "open-release:internlm/Intern-Decision-0.8B",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "observedAt": "2026-12-25T13:57:46Z",
+      "publishedAt": "2026-12-25T13:57:46Z",
+      "source": "OpenRouter · Moonshot AI",
+      "eventIdentity": "catalog:moonshotai/kimi-k3.2-flash",
       "provenance": {
-        "sourceUrl": "https://huggingface.co/internlm/Intern-Decision-0.8B",
-        "contentHash": "2e1a3f5c2c60ea42fc42099a3f42af2652cbaec53ec188131cce424946955343"
+        "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+        "contentHash": "3ce1e29f8aec5d66baf9a755afef1079e8b56f919bb1f095b918a98265649bd7"
       }
     }
   ],
-  "eventCount": 3,
+  "eventCount": 9,
   "provenance": {
-    "workflowRunId": "36248119686",
-    "mainCommit": "e555c8a0c9d7aadc5132bbc31e31d45af89da0eb"
+    "workflowRunId": "51929768721",
+    "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 };
