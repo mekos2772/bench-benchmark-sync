@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
   "generatedAt": "2026-12-26T19:46:24Z",
-  "windowStart": "2026-12-27T00:01:47Z",
+  "windowStart": "2026-12-27T05:41:24Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
