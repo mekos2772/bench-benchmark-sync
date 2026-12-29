@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "dataSource": "benchmark-sync-static",
   "exporterVersion": "0.6.0",
-  "workflowRunId": "52283637255",
+  "workflowRunId": "52504666355",
   "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439",
-  "generatedAt": "2026-12-28T11:19:42Z",
+  "generatedAt": "2026-12-29T10:53:16Z",
   "families": [
     {
       "familyId": "livebench",
@@ -121,7 +121,7 @@
           "title": "CritPt v2 (Hard Subset)",
           "stale": false,
           "isOverall": false,
-          "modelCount": 30
+          "modelCount": 29
         },
         {
           "id": "aa_terminal_bench_science_v0_1",
@@ -219,14 +219,14 @@
           "title": "Artificial Analysis Openness Index",
           "stale": false,
           "isOverall": false,
-          "modelCount": 373
+          "modelCount": 375
         },
         {
           "id": "aa_mlcr_overall",
           "title": "MLCR Overall",
           "stale": false,
           "isOverall": false,
-          "modelCount": 30
+          "modelCount": 29
         }
       ]
     },
@@ -260,7 +260,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:19:17Z",
+      "generatedAt": "2026-12-29T10:52:21Z",
       "taskCount": 7,
       "source": {
         "name": "LiveBench dated official leaderboard CSV",
@@ -547,7 +547,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:18:46Z",
+      "generatedAt": "2026-12-29T10:52:16Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Coding dated official leaderboard CSV",
@@ -834,7 +834,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:19:04Z",
+      "generatedAt": "2026-12-29T10:52:24Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Reasoning dated official leaderboard CSV",
@@ -1121,7 +1121,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:18:45Z",
+      "generatedAt": "2026-12-29T10:52:22Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Data Analysis dated official leaderboard CSV",
@@ -1408,7 +1408,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:19:05Z",
+      "generatedAt": "2026-12-29T10:52:21Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Long-Horizon dated official leaderboard CSV",
@@ -1695,7 +1695,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:18:54Z",
+      "generatedAt": "2026-12-29T10:52:07Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Browser dated official leaderboard CSV",
@@ -1982,7 +1982,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:19:04Z",
+      "generatedAt": "2026-12-29T10:52:33Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Research dated official leaderboard CSV",
@@ -2269,7 +2269,7 @@
       "stale": false,
       "snapshotId": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
       "contentHash": "c20bc4b56cc00b90cdfde9de992eba34fb2f28695c65d5de76cf0abd0bb61f70",
-      "generatedAt": "2026-12-28T11:18:50Z",
+      "generatedAt": "2026-12-29T10:52:23Z",
       "taskCount": 1,
       "source": {
         "name": "LiveBench Design dated official leaderboard CSV",
@@ -2554,9 +2554,9 @@
       "unit": "score",
       "comparisonKey": "aa_intelligence_index:v5.1.1",
       "stale": false,
-      "snapshotId": "7f21a543f733dabdab1adb8477c7af3891dc6688b2c08dc9064b8fe73cb98779",
-      "contentHash": "7f21a543f733dabdab1adb8477c7af3891dc6688b2c08dc9064b8fe73cb98779",
-      "generatedAt": "2026-12-28T11:17:48Z",
+      "snapshotId": "21127f86327541d2da7ee268fbc91b4f1346be7701dce4e420a21a0ce249433b",
+      "contentHash": "21127f86327541d2da7ee268fbc91b4f1346be7701dce4e420a21a0ce249433b",
+      "generatedAt": "2026-12-29T10:51:25Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Intelligence Index official public page",
@@ -2569,7 +2569,7 @@
       "coverage": {
         "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 112
+        "totalModels": 118
       },
       "entries": [
         [
@@ -2657,6 +2657,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          41.1,
+          null,
+          null
+        ],
+        [
           "Muse Wonder (Max)",
           "Muse Wonder",
           40.31,
@@ -2718,13 +2725,6 @@
           34.15,
           null,
           "max"
-        ],
-        [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          32.22,
-          null,
-          null
         ],
         [
           "Muse Glimmer 1.5 (Xhigh)",
@@ -2789,9 +2789,9 @@
       "unit": "raw",
       "comparisonKey": "aa_briefcase_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "acc7517c5057e4329e65c4c61c12a1d5f613283d8b2d9575d589f944dca7efdd",
-      "contentHash": "acc7517c5057e4329e65c4c61c12a1d5f613283d8b2d9575d589f944dca7efdd",
-      "generatedAt": "2026-12-28T11:17:51Z",
+      "snapshotId": "01ab4b0592d571e9fa996f0a8bac68ced95ce23e076c3cf7b3985383b5cda08e",
+      "contentHash": "01ab4b0592d571e9fa996f0a8bac68ced95ce23e076c3cf7b3985383b5cda08e",
+      "generatedAt": "2026-12-29T10:51:30Z",
       "taskCount": null,
       "source": {
         "name": "AA-Briefcase v1.1 official public page",
@@ -2804,7 +2804,7 @@
       "coverage": {
         "collectedModels": 32,
         "isComplete": false,
-        "totalModels": 349
+        "totalModels": 355
       },
       "entries": [
         [
@@ -2906,6 +2906,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          1632.93,
+          null,
+          null
+        ],
+        [
           "DeepSeek V4.1 Flash 1214 (Max)",
           "DeepSeek V4.1 Flash 1214",
           1632.11,
@@ -2983,13 +2990,6 @@
           "xhigh"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          1440.9,
-          null,
-          null
-        ],
-        [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra",
           1396.22,
@@ -3045,9 +3045,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_automationbench_v1_5:v1.5",
       "stale": false,
-      "snapshotId": "cc20a9bca69253731d526150273d8b2233403b0020be83848fd972c3396f5949",
-      "contentHash": "cc20a9bca69253731d526150273d8b2233403b0020be83848fd972c3396f5949",
-      "generatedAt": "2026-12-28T11:18:02Z",
+      "snapshotId": "da271216e864492eff3ee52d341a04b05d5b3a6c5c1e09a6f69fd93f372badf4",
+      "contentHash": "da271216e864492eff3ee52d341a04b05d5b3a6c5c1e09a6f69fd93f372badf4",
+      "generatedAt": "2026-12-29T10:51:27Z",
       "taskCount": null,
       "source": {
         "name": "AutomationBench-AA v1.5 official public page",
@@ -3060,7 +3060,7 @@
       "coverage": {
         "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 155
+        "totalModels": 161
       },
       "entries": [
         [
@@ -3120,6 +3120,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          0.7871,
+          null,
+          null
+        ],
+        [
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon",
           0.7751,
@@ -3158,13 +3165,6 @@
           "Amazon Ergo",
           "Amazon Ergo",
           0.7008,
-          null,
-          null
-        ],
-        [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.6895,
           null,
           null
         ],
@@ -3280,9 +3280,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_frontiercode_v2_0:v2.0",
       "stale": false,
-      "snapshotId": "9f0428a3d8399b48eca8c7c268eae9bbd39b3859c2432606ac3e867d5de3a9e6",
-      "contentHash": "9f0428a3d8399b48eca8c7c268eae9bbd39b3859c2432606ac3e867d5de3a9e6",
-      "generatedAt": "2026-12-28T11:18:28Z",
+      "snapshotId": "ade352cdb892d92998b45170891ca6d6668fce46922b71c5025fa49c91c60dcc",
+      "contentHash": "ade352cdb892d92998b45170891ca6d6668fce46922b71c5025fa49c91c60dcc",
+      "generatedAt": "2026-12-29T10:51:48Z",
       "taskCount": null,
       "source": {
         "name": "FrontierCode-AA 2.0 official public page",
@@ -3295,7 +3295,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 214
+        "totalModels": 220
       },
       "entries": [
         [
@@ -3383,13 +3383,6 @@
           "max"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.3122,
-          null,
-          null
-        ],
-        [
           "Muse Ember 1.1 (Max)",
           "Muse Ember 1.1",
           0.2973,
@@ -3474,6 +3467,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          0.2391,
+          null,
+          null
+        ],
+        [
           "Solar Mini 4.5",
           "Solar Mini 4.5",
           0.1678,
@@ -3522,9 +3522,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_gdp_pdf_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "ca882b222bfd6ecb09a637f0fdafd8caa0252a6120d56676f249cb644cc9d0f0",
-      "contentHash": "ca882b222bfd6ecb09a637f0fdafd8caa0252a6120d56676f249cb644cc9d0f0",
-      "generatedAt": "2026-12-28T11:18:20Z",
+      "snapshotId": "546bc2437450f6bdb0a9521d1c3c642a8c8269328ea51419820b25c21264303c",
+      "contentHash": "546bc2437450f6bdb0a9521d1c3c642a8c8269328ea51419820b25c21264303c",
+      "generatedAt": "2026-12-29T10:51:47Z",
       "taskCount": null,
       "source": {
         "name": "GDP.pdf v1.1 official public page",
@@ -3537,7 +3537,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 117
+        "totalModels": 123
       },
       "entries": [
         [
@@ -3548,16 +3548,16 @@
           "max"
         ],
         [
+          "Kimi K3.2 Flash (High)",
+          "Kimi K3.2 Flash",
+          0.504,
+          null,
+          "high"
+        ],
+        [
           "Muse Wonder Full (Max)",
           "Muse Wonder Full",
           0.5,
-          null,
-          "max"
-        ],
-        [
-          "Kimi K3.2 Flash (Max)",
-          "Kimi K3.2 Flash",
-          0.49,
           null,
           "max"
         ],
@@ -3653,13 +3653,6 @@
           "xhigh"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.4,
-          null,
-          null
-        ],
-        [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.394,
@@ -3679,6 +3672,13 @@
           0.388,
           null,
           "max"
+        ],
+        [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          0.38,
+          null,
+          null
         ],
         [
           "Gemini Helium (Xhigh)",
@@ -3771,9 +3771,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_hle_diamond:page",
       "stale": false,
-      "snapshotId": "49fafdddc8214b2e58d2bdcae021cdd626046afb847bd4895dc54614f40ea15b",
-      "contentHash": "49fafdddc8214b2e58d2bdcae021cdd626046afb847bd4895dc54614f40ea15b",
-      "generatedAt": "2026-12-28T11:18:29Z",
+      "snapshotId": "e3ce5daf736908c8a092aa97b16c4c719b670dd4aaf20aa9116f9e7c5ec2d17e",
+      "contentHash": "e3ce5daf736908c8a092aa97b16c4c719b670dd4aaf20aa9116f9e7c5ec2d17e",
+      "generatedAt": "2026-12-29T10:52:05Z",
       "taskCount": null,
       "source": {
         "name": "HLE-Diamond official public page",
@@ -3786,7 +3786,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 255
+        "totalModels": 261
       },
       "entries": [
         [
@@ -3888,6 +3888,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          0.371,
+          null,
+          null
+        ],
+        [
           "GLM-5.4 (Max)",
           "GLM-5.4",
           0.369,
@@ -3907,13 +3914,6 @@
           0.327,
           null,
           "max"
-        ],
-        [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.327,
-          null,
-          null
         ],
         [
           "Claude Haiku 5.5 (Max)",
@@ -4013,9 +4013,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_critpt_v2_hard:v2:hard",
       "stale": false,
-      "snapshotId": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
-      "contentHash": "5434885a44157e0f06fad264def48d5fddf577734e62d703dba6e5f2ced35738",
-      "generatedAt": "2026-12-28T11:18:02Z",
+      "snapshotId": "824420c68364c73154bc09eeaeb4f1087c5ec12367d457c558dda6bedde5f6b4",
+      "contentHash": "824420c68364c73154bc09eeaeb4f1087c5ec12367d457c558dda6bedde5f6b4",
+      "generatedAt": "2026-12-29T10:51:49Z",
       "taskCount": null,
       "source": {
         "name": "CritPt v2 (Hard Subset) official public page",
@@ -4026,9 +4026,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 30,
+        "collectedModels": 29,
         "isComplete": false,
-        "totalModels": 215
+        "totalModels": 217
       },
       "entries": [
         [
@@ -4172,13 +4172,6 @@
           "max"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.39,
-          null,
-          null
-        ],
-        [
           "Muse Glimmer 1.5 (Xhigh)",
           "Muse Glimmer 1.5",
           0.385,
@@ -4255,9 +4248,9 @@
       "unit": "ratio",
       "comparisonKey": "aa_terminal_bench_science_v0_1:v0.1",
       "stale": false,
-      "snapshotId": "240f20634a40d97ed8a59d8a54915627794d3d196711f910f0d088e1a18135a6",
-      "contentHash": "240f20634a40d97ed8a59d8a54915627794d3d196711f910f0d088e1a18135a6",
-      "generatedAt": "2026-12-28T11:19:25Z",
+      "snapshotId": "5cdc82cf80d9e7edfaf544c633ce2e2593347d1dd7a9e34b02023ac064eea8fc",
+      "contentHash": "5cdc82cf80d9e7edfaf544c633ce2e2593347d1dd7a9e34b02023ac064eea8fc",
+      "generatedAt": "2026-12-29T10:52:46Z",
       "taskCount": null,
       "source": {
         "name": "Terminal-Bench-Science 0.1 official public page",
@@ -4270,7 +4263,7 @@
       "coverage": {
         "collectedModels": 31,
         "isComplete": false,
-        "totalModels": 227
+        "totalModels": 233
       },
       "entries": [
         [
@@ -4358,6 +4351,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          0.3905,
+          null,
+          null
+        ],
+        [
           "Muse Wonder Full (Max)",
           "Muse Wonder Full",
           0.3714,
@@ -4435,13 +4435,6 @@
           "xhigh"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.1286,
-          null,
-          null
-        ],
-        [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna",
           0.0857,
@@ -4504,9 +4497,9 @@
       "unit": "ratio",
       "comparisonKey": "terminal_bench_v4_0:page_jsonld",
       "stale": false,
-      "snapshotId": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
-      "contentHash": "5a05d72923db5c78ce5abdc956749d5f645898f1ef3bf95879a942c2d2c07f2b",
-      "generatedAt": "2026-12-28T11:19:31Z",
+      "snapshotId": "9cdef698aa2367836330190ecff504291c841c2c874eba2d8116cd1b64a4d386",
+      "contentHash": "9cdef698aa2367836330190ecff504291c841c2c874eba2d8116cd1b64a4d386",
+      "generatedAt": "2026-12-29T10:52:58Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v4.0 official public Dataset page",
@@ -4656,9 +4649,9 @@
           "max"
         ],
         [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.3737,
+          "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+          "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+          0.4242,
           null,
           null
         ],
@@ -4727,7 +4720,7 @@
       "stale": false,
       "snapshotId": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
       "contentHash": "a5a61bef64225c93681a29bb6173a75c037aba510fbd0a4975b08c750ac8944b",
-      "generatedAt": "2026-12-28T11:18:48Z",
+      "generatedAt": "2026-12-29T10:52:05Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Humanity's Last Exam official public Dataset page",
@@ -4948,7 +4941,7 @@
       "stale": false,
       "snapshotId": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
       "contentHash": "2fbba266c83710b250013aaa22e76e7fee1d5d4097ed0e4e6841a49bd38ffe51",
-      "generatedAt": "2026-12-28T11:18:24Z",
+      "generatedAt": "2026-12-29T10:52:06Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GPQA Diamond official public Dataset page",
@@ -5169,7 +5162,7 @@
       "stale": false,
       "snapshotId": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
       "contentHash": "23e9991abe9a16057a4b2e5dc6ef4a1cf77358947830987b9c2d892bd58d5933",
-      "generatedAt": "2026-12-28T11:19:29Z",
+      "generatedAt": "2026-12-29T10:52:40Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis SciCode official public Dataset page",
@@ -5390,7 +5383,7 @@
       "stale": false,
       "snapshotId": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
       "contentHash": "aa61b84b154ba5f105eaade943ebb374b332b99e3ff6e991ebf569ce5d7ab82c",
-      "generatedAt": "2026-12-28T11:18:09Z",
+      "generatedAt": "2026-12-29T10:51:27Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis AA LCR official public Dataset page",
@@ -5609,9 +5602,9 @@
       "unit": "score",
       "comparisonKey": "aa_omniscience_index_v1_1:v1.1",
       "stale": false,
-      "snapshotId": "e149d0e292fbf5acb104d5038adfe25fcd7d4875acdea171eb6f2234820506b7",
-      "contentHash": "e149d0e292fbf5acb104d5038adfe25fcd7d4875acdea171eb6f2234820506b7",
-      "generatedAt": "2026-12-28T11:17:51Z",
+      "snapshotId": "6d4bd45c8527a31ad77ae30204a461680501a499e25c0adfc73020512fd8ef51",
+      "contentHash": "6d4bd45c8527a31ad77ae30204a461680501a499e25c0adfc73020512fd8ef51",
+      "generatedAt": "2026-12-29T10:51:28Z",
       "taskCount": null,
       "source": {
         "name": "AA-Omniscience v1.1 official public page",
@@ -5624,7 +5617,7 @@
       "coverage": {
         "collectedModels": 30,
         "isComplete": false,
-        "totalModels": 228
+        "totalModels": 234
       },
       "entries": [
         [
@@ -5726,6 +5719,13 @@
           "max"
         ],
         [
+          "Ling 3.3 Flash",
+          "Ling 3.3 Flash",
+          20.33,
+          null,
+          null
+        ],
+        [
           "Amazon Ergo",
           "Amazon Ergo",
           19.07,
@@ -5773,13 +5773,6 @@
           6.83,
           null,
           "max"
-        ],
-        [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          5.4,
-          null,
-          null
         ],
         [
           "Solar Mini 4.5",
@@ -5853,7 +5846,7 @@
       "stale": false,
       "snapshotId": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
       "contentHash": "850bc3a81256b6f137b986658fdb703d1d6e60c363cd49b7b2da00cf9cc59c25",
-      "generatedAt": "2026-12-28T11:18:07Z",
+      "generatedAt": "2026-12-29T10:51:44Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis CritPt official public Dataset page",
@@ -6074,7 +6067,7 @@
       "stale": false,
       "snapshotId": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
       "contentHash": "899c60ef1d11eb75d71698f87e22bea25350cc57665f4af5f341fa11e4faca58",
-      "generatedAt": "2026-12-28T11:18:20Z",
+      "generatedAt": "2026-12-29T10:51:56Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis GDPval-AA Elo official public Dataset page",
@@ -6295,7 +6288,7 @@
       "stale": false,
       "snapshotId": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
       "contentHash": "5a9373ec96865cd5817f8366e2fc946b4ab6345c5d95747e87da36bda699f205",
-      "generatedAt": "2026-12-28T11:19:36Z",
+      "generatedAt": "2026-12-29T10:52:58Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench Hard official public Dataset page",
@@ -6516,7 +6509,7 @@
       "stale": false,
       "snapshotId": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
       "contentHash": "a6298b600329e3ae5ce8c5664c2fbfb201f0189e9825221282977035eabc6166",
-      "generatedAt": "2026-12-28T11:19:42Z",
+      "generatedAt": "2026-12-29T10:53:16Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Terminal-Bench v2.1 official public Dataset page",
@@ -6737,7 +6730,7 @@
       "stale": false,
       "snapshotId": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
       "contentHash": "04c768f3b115f90e0188a70056168c04b665ceeb960b406d8ecbf4b298a738dc",
-      "generatedAt": "2026-12-28T11:18:37Z",
+      "generatedAt": "2026-12-29T10:52:03Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis IFBench official public Dataset page",
@@ -6958,7 +6951,7 @@
       "stale": false,
       "snapshotId": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
       "contentHash": "e6809c8d6025997e26e40dc700419e0436d3a25fdfc52ef200ee56fb511e04a1",
-      "generatedAt": "2026-12-28T11:19:14Z",
+      "generatedAt": "2026-12-29T10:52:41Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MMMU-Pro official public Dataset page",
@@ -7177,9 +7170,9 @@
       "unit": "score",
       "comparisonKey": "artificial_analysis_openness_index:page_jsonld",
       "stale": false,
-      "snapshotId": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
-      "contentHash": "894514885b8b519b638bde77e3a4b09905d0e73bcdcfee195913bbd25dc31e24",
-      "generatedAt": "2026-12-28T11:17:46Z",
+      "snapshotId": "07b57ccfe19e7af98e76197c0fe2e47303e9ea8e190a31c769f268db28de98c0",
+      "contentHash": "07b57ccfe19e7af98e76197c0fe2e47303e9ea8e190a31c769f268db28de98c0",
+      "generatedAt": "2026-12-29T10:51:29Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis Artificial Analysis Openness Index official Data API",
@@ -7190,9 +7183,9 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 373,
+        "collectedModels": 375,
         "isComplete": true,
-        "totalModels": 373
+        "totalModels": 375
       },
       "entries": [
         [
@@ -7945,6 +7938,13 @@
           "max"
         ],
         [
+          "DeepSeek V4.1 Flash 1214 (Low)",
+          "DeepSeek V4.1 Flash 1214",
+          44.44,
+          null,
+          "low"
+        ],
+        [
           "Mistral 5 Nano (Max)",
           "Mistral 5 Nano",
           44.44,
@@ -7978,6 +7978,13 @@
           44.44,
           null,
           "max"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+          "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+          44.44,
+          null,
+          null
         ],
         [
           "Muse Glimmer (High)",
@@ -9820,9 +9827,9 @@
       "unit": "ratio",
       "comparisonKey": "mlcr_overall:page_jsonld",
       "stale": false,
-      "snapshotId": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
-      "contentHash": "ccccdb930d5277f3eb7eb711f86b22cc3f2e0b6d8ec2bd67cb0f1b5aec6b4eda",
-      "generatedAt": "2026-12-28T11:19:08Z",
+      "snapshotId": "9afde5fe1cd6b865d1f939bf27f967943d8e78215ab7ddc22c590c92265c6cce",
+      "contentHash": "9afde5fe1cd6b865d1f939bf27f967943d8e78215ab7ddc22c590c92265c6cce",
+      "generatedAt": "2026-12-29T10:52:40Z",
       "taskCount": null,
       "source": {
         "name": "Artificial Analysis MLCR Overall official public Dataset page",
@@ -9833,7 +9840,7 @@
         "categoriesUrl": null
       },
       "coverage": {
-        "collectedModels": 30,
+        "collectedModels": 29,
         "isComplete": false,
         "totalModels": 223
       },
@@ -9900,13 +9907,6 @@
           0.3389,
           null,
           "max"
-        ],
-        [
-          "Tencent Hy4",
-          "Tencent Hy4",
-          0.3278,
-          null,
-          null
         ],
         [
           "DeepSeek V4.1 Flash 1214 (Max)",
@@ -10064,7 +10064,7 @@
       "stale": false,
       "snapshotId": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
       "contentHash": "a7c15d66288fd249c020b9931c017b92d1a3b90e480b3ff34974b752bd030019",
-      "generatedAt": "2026-12-28T11:18:13Z",
+      "generatedAt": "2026-12-29T10:51:47Z",
       "taskCount": null,
       "source": {
         "name": "DeepSWE v1.1 official leaderboard JSON",
