@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-30T08:42:49Z",
-  "windowStart": "2026-12-29T08:42:49Z",
+  "generatedAt": "2026-12-30T16:31:49Z",
+  "windowStart": "2026-12-29T16:31:49Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,6 +10,179 @@
     "benchmark"
   ],
   "models": {
+    "hf:inclusionAI/LLaDA3.0-Air-Preview": {
+      "canonicalId": "hf:inclusionAI/LLaDA3.0-Air-Preview",
+      "provider": "InclusionAI",
+      "modelId": "inclusionAI/LLaDA3.0-Air-Preview",
+      "displayName": "LLaDA3.0-Air-Preview",
+      "version": null,
+      "aliases": [],
+      "releaseDate": "2026-12-30T08:16:34Z",
+      "status": "available",
+      "deprecationDate": null,
+      "releaseType": "open_weights_release",
+      "access": "open_weights",
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": [],
+      "parameterCount": 124868107953,
+      "license": "mit",
+      "technicalReportUrl": null,
+      "description": "*LLaDA3.0-Air-Preview** is a vision-language model with over 100 billion parameters. Its **self-speculative decoding (Self-Spec)** uses block diffusion (BD) to draft tokens in parallel and a single autoregressive (AR) pass to verify them. No separate draft model is required. **Speed** — Compared with AR on the same model, Self-Spec delivered end-to-end speedups of **3.27×** on general tasks, **2.44×** per model step on agentic tasks, and **2.58×** on vision-language tasks. **Reasoning** — 93.33 on AIME 2026 and 86.11 on GPQA Diamond. **Vision and tool use** — 90.82 on OmniDocBench 1.5 and 73.0",
+      "contextWindow": 262144,
+      "maxInputTokens": null,
+      "maxOutputTokens": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPerMillionTokens": null,
+        "outputPerMillionTokens": null,
+        "cachedInputPerMillionTokens": null
+      },
+      "availability": [
+        "Hugging Face"
+      ],
+      "officialUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "documentationUrl": null,
+      "modelCardUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "hubRepo": "inclusionAI/LLaDA3.0-Air-Preview",
+      "sourceType": "hub_official_org",
+      "sourceOwner": "InclusionAI",
+      "evidence": [
+        {
+          "field": "canonicalId",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "provider",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "modelId",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "displayName",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "releaseDate",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "status",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "releaseType",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "access",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "parameterCount",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "license",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "description",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "contextWindow",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "officialUrl",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "modelCardUrl",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "hubRepo",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "sourceOwner",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "availability",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        },
+        {
+          "field": "modalities",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        }
+      ]
+    },
     "hf:openbmb/MiniCPM-o-5_5-int4": {
       "canonicalId": "hf:openbmb/MiniCPM-o-5_5-int4",
       "provider": "OpenBMB",
@@ -62,491 +235,134 @@
           "field": "canonicalId",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "provider",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "modelId",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "displayName",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "releaseDate",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "status",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "releaseType",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "access",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "parameterCount",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "license",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "technicalReportUrl",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "description",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "contextWindow",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "officialUrl",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "modelCardUrl",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "hubRepo",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "availability",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         },
         {
           "field": "modalities",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "hf:openbmb/MiniCPM-o-5_5-VL-only-DSpark": {
-      "canonicalId": "hf:openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "provider": "OpenBMB",
-      "modelId": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "displayName": "MiniCPM-o-5_5-VL-only-DSpark",
-      "version": null,
-      "aliases": [],
-      "releaseDate": "2026-12-29T10:15:28Z",
-      "status": "available",
-      "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": [],
-      "parameterCount": 389235457,
-      "license": "apache-2.0",
-      "technicalReportUrl": "https://arxiv.org/abs/2607.05147",
-      "description": "`MiniCPM-o-5.5 VL-only DSpark` is a DSpark draft checkpoint trained for exact pairing with the MiniCPM-o-5.5 target model and its tokenizer. **Only for Text and Vision, Not for Duplex mode.**",
-      "contextWindow": 262144,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "hubRepo": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "OpenBMB",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "technicalReportUrl",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        }
-      ]
-    },
-    "benchmark:Muse Wonder Full (Max)": {
-      "canonicalId": "benchmark:Muse Wonder Full (Max)",
-      "provider": null,
-      "modelId": "Muse Wonder Full (Max)",
-      "displayName": "Muse Wonder Full (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "fbcda924e8a06bc220acaf1832874c11f769585ea4b5c3064963b1e708b88736",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Muse Wonder (Max)": {
-      "canonicalId": "benchmark:Muse Wonder (Max)",
-      "provider": null,
-      "modelId": "Muse Wonder (Max)",
-      "displayName": "Muse Wonder (Max)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "Artificial Analysis GDPval-AA Elo official public Dataset page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-          "observedAt": "2026-12-30T01:50:13Z",
-          "contentHash": "cdc369a4a90d12434d8bc5bcdd43e1a0cf5b752a40c6340d2c85bfdbf324bc5a",
-          "sourceType": "official_benchmark"
         }
       ]
     },
@@ -592,1829 +408,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://livebench.ai/",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "be338af1be7be5e35c94519ecfb4ff9954b79bf2726266fb80675896f992f20e",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:claude-haiku-5.5": {
-      "canonicalId": "benchmark:claude-haiku-5.5",
-      "provider": null,
-      "modelId": "claude-haiku-5.5",
-      "displayName": "claude-haiku-5.5",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "99bec9ba0f2a626fb12270ad9a5ac5907a80a4d1705d1cf8b60c62c113c48b63",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:deepseek-v4.1-flash-1017": {
-      "canonicalId": "benchmark:deepseek-v4.1-flash-1017",
-      "provider": null,
-      "modelId": "deepseek-v4.1-flash-1017",
-      "displayName": "deepseek-v4.1-flash-1017",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "a0e86d8bccfed096bfa1b296eea4e32f1b2ef0044eb5a79a82e305b08432cd9c",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:deepseek-v4.1-flash-1214": {
-      "canonicalId": "benchmark:deepseek-v4.1-flash-1214",
-      "provider": null,
-      "modelId": "deepseek-v4.1-flash-1214",
-      "displayName": "deepseek-v4.1-flash-1214",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ef02ba5ed8c03bf06210be875e5467fbb946ff1fb49ebee441ed2dc31bea2eb1",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:ergo-1.0": {
-      "canonicalId": "benchmark:ergo-1.0",
-      "provider": null,
-      "modelId": "ergo-1.0",
-      "displayName": "ergo-1.0",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5b683cc6c287c07dae141e5b574a33bb442fa4178d0dcdf76a43c3e03273780d",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:glm-5.3-flash": {
-      "canonicalId": "benchmark:glm-5.3-flash",
-      "provider": null,
-      "modelId": "glm-5.3-flash",
-      "displayName": "glm-5.3-flash",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9bd71a5ff8fea7cf2e26449857a990234542fd98a932255e0d3e46a973462c3f",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:glm-5.4": {
-      "canonicalId": "benchmark:glm-5.4",
-      "provider": null,
-      "modelId": "glm-5.4",
-      "displayName": "glm-5.4",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e30ee9f5b1b6a97fc7f9c28c07cfb91157a71d151e03ceb8388bc54d54a2c3bd",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gpt-6-luna": {
-      "canonicalId": "benchmark:gpt-6-luna",
-      "provider": null,
-      "modelId": "gpt-6-luna",
-      "displayName": "gpt-6-luna",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "848146453f89c0de500d4992b52413ac7ad34952b7c8bc5dcd350382a55c4a56",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:grok-4.7": {
-      "canonicalId": "benchmark:grok-4.7",
-      "provider": null,
-      "modelId": "grok-4.7",
-      "displayName": "grok-4.7",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "08dfae369d61e0a049531019ed15e98ddc963335a799906b2f546ce76d71415b",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:inkling-2-mini": {
-      "canonicalId": "benchmark:inkling-2-mini",
-      "provider": null,
-      "modelId": "inkling-2-mini",
-      "displayName": "inkling-2-mini",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7ca965c139b6f5166c511d94ffb12165c9c0da111ae2247e2a9d1b85ce058023",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:inkling-2-small": {
-      "canonicalId": "benchmark:inkling-2-small",
-      "provider": null,
-      "modelId": "inkling-2-small",
-      "displayName": "inkling-2-small",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "fe408963d2313f2ddea5f7c5b4be8756d8bf18edd45dc682ae26bcfe60730a0b",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:minimax-m4": {
-      "canonicalId": "benchmark:minimax-m4",
-      "provider": null,
-      "modelId": "minimax-m4",
-      "displayName": "minimax-m4",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fa2232f7c35bd951895bf2c286f797cebe4820eef7b476422c4e41d34bf7de9",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:mistral-5-flash": {
-      "canonicalId": "benchmark:mistral-5-flash",
-      "provider": null,
-      "modelId": "mistral-5-flash",
-      "displayName": "mistral-5-flash",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e855a537a5261a18a67f557ce1d4e3f946f7b35eff8d22a6591ddbd746affe87",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:mistral-5-nano": {
-      "canonicalId": "benchmark:mistral-5-nano",
-      "provider": null,
-      "modelId": "mistral-5-nano",
-      "displayName": "mistral-5-nano",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "5abe1844e23bd0be8afc032cdd2756b303e03e24fdc284359ddbddabf1c19908",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:mistral-large-4-0": {
-      "canonicalId": "benchmark:mistral-large-4-0",
-      "provider": null,
-      "modelId": "mistral-large-4-0",
-      "displayName": "mistral-large-4-0",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "980cc6167fc4aa933c1ac75433d843573e7a87ede81996cae727cc0282e1643e",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:muse-ember-1.1": {
-      "canonicalId": "benchmark:muse-ember-1.1",
-      "provider": null,
-      "modelId": "muse-ember-1.1",
-      "displayName": "muse-ember-1.1",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "e874268fa5fefa0b75411ae538e76db00c5faa31b11e01e8f6c598b80bb75e7b",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:muse-glimmer-1.5": {
-      "canonicalId": "benchmark:muse-glimmer-1.5",
-      "provider": null,
-      "modelId": "muse-glimmer-1.5",
-      "displayName": "muse-glimmer-1.5",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7b0e9e99c3073f6a558465e907123778c88b78d71f5ba17caa0a5ddc6626ddf1",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:muse-spark-1.3": {
-      "canonicalId": "benchmark:muse-spark-1.3",
-      "provider": null,
-      "modelId": "muse-spark-1.3",
-      "displayName": "muse-spark-1.3",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba4788c4202b15296a7921c0d7d8b59b2cd79eed72e468ec03ba6bfbb8052a9d",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:muse-wonder-1.0": {
-      "canonicalId": "benchmark:muse-wonder-1.0",
-      "provider": null,
-      "modelId": "muse-wonder-1.0",
-      "displayName": "muse-wonder-1.0",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "feb774ed9dfd51db225717e946f74831e4fe14cbe6237854b7bc54774a26a235",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:nemotron-super-vl-3.5-nvfp4": {
-      "canonicalId": "benchmark:nemotron-super-vl-3.5-nvfp4",
-      "provider": null,
-      "modelId": "nemotron-super-vl-3.5-nvfp4",
-      "displayName": "nemotron-super-vl-3.5-nvfp4",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "b674441f71fd36d69dd3ab402007b20e033eab530a663043b6fe8b3321b6f905",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:nemotron-super-vl-3.5": {
-      "canonicalId": "benchmark:nemotron-super-vl-3.5",
-      "provider": null,
-      "modelId": "nemotron-super-vl-3.5",
-      "displayName": "nemotron-super-vl-3.5",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "cdd18cc3cfa95cd7afd77a99057426873f4931d2518eee850f4e61a2888522b3",
+          "contentHash": "ea773368e69ad8367058d0066ed404beff029058c7f9046fdf3e9e57201394a5",
           "sourceType": "official_benchmark"
         }
       ]
@@ -2461,316 +497,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://livebench.ai/",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "01256ce54cb281c4a2a0af30250a06780276fdd4228b768c2c3ce70b03c2a43d",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:mimo-v2.6-pro": {
-      "canonicalId": "benchmark:mimo-v2.6-pro",
-      "provider": null,
-      "modelId": "mimo-v2.6-pro",
-      "displayName": "mimo-v2.6-pro",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "1adf5e1a71b35897df6b50ead7435655f9f65d06230cdf0fae9d6f2054c83bdf",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:minimax-m3.1-flash": {
-      "canonicalId": "benchmark:minimax-m3.1-flash",
-      "provider": null,
-      "modelId": "minimax-m3.1-flash",
-      "displayName": "minimax-m3.1-flash",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "9a6b034f62d0783935c337f9866501263b4767c0dc8e46f8771c4c329c4cb2e3",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:kimi-k3.1-pro": {
-      "canonicalId": "benchmark:kimi-k3.1-pro",
-      "provider": null,
-      "modelId": "kimi-k3.1-pro",
-      "displayName": "kimi-k3.1-pro",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "2d1da75768f7a771f3daea109a746c6a889a1dcef6514fc2cbbdbd1f946d2f44",
+          "contentHash": "3bb1976bc0f032665de64745fd81bc433aa56a7445b2845f4c48857c9c9bc9fe",
           "sourceType": "official_benchmark"
         }
       ]
@@ -2817,592 +586,58 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://livebench.ai/",
           "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c8815e869c7b7bcbf84102bfbc75aa4a54df067c74781dd60836470a9827e348",
+          "contentHash": "0c96f7b7ecf579df88edbccc42c40938e30b3d27baf8c14fb461e46ce4aa8b44",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:claude-sonnet-5.5": {
-      "canonicalId": "benchmark:claude-sonnet-5.5",
+    "benchmark:Muse Wonder Full (Max)": {
+      "canonicalId": "benchmark:Muse Wonder Full (Max)",
       "provider": null,
-      "modelId": "claude-sonnet-5.5",
-      "displayName": "claude-sonnet-5.5",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Coding dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3eb6ed209c00a79bd25d991ac8b1f654654d9de69a1ecef70a39c450e18aa16a",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gemini-4-hydrogen": {
-      "canonicalId": "benchmark:gemini-4-hydrogen",
-      "provider": null,
-      "modelId": "gemini-4-hydrogen",
-      "displayName": "gemini-4-hydrogen",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Coding dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "bb7325d43899c428d578e9d58b6c71e402c0f53f6cae7e930b0aa4d7d09c1d02",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:claude-fable-5.2": {
-      "canonicalId": "benchmark:claude-fable-5.2",
-      "provider": null,
-      "modelId": "claude-fable-5.2",
-      "displayName": "claude-fable-5.2",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Reasoning dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "baeca136757504220fba6f614d3c7c3fa7b343193b7ade73b469d22293088be4",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:claude-sonnet-5.6": {
-      "canonicalId": "benchmark:claude-sonnet-5.6",
-      "provider": null,
-      "modelId": "claude-sonnet-5.6",
-      "displayName": "claude-sonnet-5.6",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Reasoning dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "29be38f5bc5596ac8200c60b21cb44c95d331d301af076f2c4edd6091bb8f2e1",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gemini-4-neon": {
-      "canonicalId": "benchmark:gemini-4-neon",
-      "provider": null,
-      "modelId": "gemini-4-neon",
-      "displayName": "gemini-4-neon",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Reasoning dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "869b67683f537962058b9b6eeb586bcae3809990e1c797e2c581c8ff4dcc7367",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gpt-6.1-terra": {
-      "canonicalId": "benchmark:gpt-6.1-terra",
-      "provider": null,
-      "modelId": "gpt-6.1-terra",
-      "displayName": "gpt-6.1-terra",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Reasoning dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "7bdb09369c96540c8cdf9bcd3ac9b3731d4be8a256fd18187ba070eada3915eb",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:GLM-5.4 (Max)": {
-      "canonicalId": "benchmark:GLM-5.4 (Max)",
-      "provider": null,
-      "modelId": "GLM-5.4 (Max)",
-      "displayName": "GLM-5.4 (Max)",
+      "modelId": "Muse Wonder Full (Max)",
+      "displayName": "Muse Wonder Full (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -3439,59 +674,59 @@
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3c66e0c07edf26b5478417207312dd04b06bcc21281115a5df05d6901cf0bf00",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "64550817fc2f7e7c4da1b2a0e4405a6b672bf998e69beda5d93c95e27eaa137e",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:claude-opus-5.5": {
-      "canonicalId": "benchmark:claude-opus-5.5",
+    "benchmark:Muse Wonder (Max)": {
+      "canonicalId": "benchmark:Muse Wonder (Max)",
       "provider": null,
-      "modelId": "claude-opus-5.5",
-      "displayName": "claude-opus-5.5",
+      "modelId": "Muse Wonder (Max)",
+      "displayName": "Muse Wonder (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -3523,64 +758,64 @@
       "modelCardUrl": null,
       "hubRepo": null,
       "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Research dated official leaderboard CSV",
+      "sourceOwner": "Artificial Analysis GDPval-AA Elo official public Dataset page",
       "evidence": [
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "078bb062e22bdb6b8efb852ae3132336ba339c335cf2d2d4a883495c54ac31a2",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+          "observedAt": "2026-12-30T01:50:13Z",
+          "contentHash": "564d05260333e9da8dc9ce1045f658eb794558966fbc27fba7bbaa63b42800ab",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:gemini-4-carbon": {
-      "canonicalId": "benchmark:gemini-4-carbon",
+    "benchmark:GPT-6.3 Astra (Max)": {
+      "canonicalId": "benchmark:GPT-6.3 Astra (Max)",
       "provider": null,
-      "modelId": "gemini-4-carbon",
-      "displayName": "gemini-4-carbon",
+      "modelId": "GPT-6.3 Astra (Max)",
+      "displayName": "GPT-6.3 Astra (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -3612,334 +847,104 @@
       "modelCardUrl": null,
       "hubRepo": null,
       "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Research dated official leaderboard CSV",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
       "evidence": [
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "ba17a1c1e1f5a8c5a291afa141543c95d06c5a6a65bb94230e6f5358759c6a93",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gemini-helium": {
-      "canonicalId": "benchmark:gemini-helium",
-      "provider": null,
-      "modelId": "gemini-helium",
-      "displayName": "gemini-helium",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Research dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "aeea78fbb68cfca8b3a532794ab94e1e025fef5d89b5b4bbe4233f2402cac577",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gpt-6.2-sol": {
-      "canonicalId": "benchmark:gpt-6.2-sol",
-      "provider": null,
-      "modelId": "gpt-6.2-sol",
-      "displayName": "gpt-6.2-sol",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Research dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "51c80ee06c65cbcd7654c3bb7593ecdb982c4681a6a53a75fb47cbaea058d06b",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:gpt-6.3-astra": {
-      "canonicalId": "benchmark:gpt-6.3-astra",
-      "provider": null,
-      "modelId": "gpt-6.3-astra",
-      "displayName": "gpt-6.3-astra",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Research dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "571404f559f5e56cb96c4beb419f32e77a757aa67ccfba8db84e446a35e8892f",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-30T16:31:49Z",
+          "contentHash": "0c482b4d23d13acf439266882f124aa57af5abf6bd4e8d54983c2f876840df67",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 42,
+  "modelCount": 8,
   "sourceSummary": {
     "official": 2,
     "catalog": 0,
     "benchmark": 29
   },
   "events": [
+    {
+      "eventId": "13a58e857b0495ba8de4ed8668a65983",
+      "family": "model",
+      "eventType": "official_model_release",
+      "eventClass": "model_release",
+      "trustTier": "official",
+      "priority": "P0",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LLaDA3.0-Air-Preview 开放权重发布",
+      "summary": "InclusionAI 在官方组织发布新模型：参数量 124.9B，上下文 262,144 tokens，许可 mit。",
+      "repoId": "inclusionAI/LLaDA3.0-Air-Preview",
+      "repo": "inclusionAI/LLaDA3.0-Air-Preview",
+      "modelId": "inclusionAI/LLaDA3.0-Air-Preview",
+      "modelRef": "hf:inclusionAI/LLaDA3.0-Air-Preview",
+      "sourceType": "hub_official_org",
+      "sourceOwner": "InclusionAI",
+      "evidence": [
+        {
+          "field": "modelRepository",
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "observedAt": "2026-12-30T08:16:34Z",
+          "contentHash": "1de38d8ccfe4d0a3268effe77612278e541d6e5b0008f8bec48d0eacc5e28875",
+          "sourceType": "hub_official_org"
+        }
+      ],
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "observedAt": "2026-12-30T08:16:34Z",
+      "publishedAt": "2026-12-30T08:16:34Z",
+      "source": "Hugging Face · InclusionAI",
+      "eventIdentity": "open-release:inclusionAI/LLaDA3.0-Air-Preview",
+      "provenance": {
+        "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
     {
       "eventId": "9eaaa1b44b5c0894ed014a700ae9403a",
       "family": "model",
@@ -3963,7 +968,7 @@
           "field": "modelRepository",
           "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
           "observedAt": "2026-12-29T17:02:12Z",
-          "contentHash": "cdbf50f1f4c062de62f81904ebeac901b2810b9fe74dfd50674fbf0c40e98d4a",
+          "contentHash": "5a27e374a25967144576df38cee81b2a7dc487064ec61b4aa50a904bf2d0cf30",
           "sourceType": "hub_official_org"
         }
       ],
@@ -3974,278 +979,7 @@
       "eventIdentity": "open-release:openbmb/MiniCPM-o-5_5-int4",
       "provenance": {
         "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "bed430599d49cfa960d513b550b8a61f",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "MiniCPM-o-5_5-VL-only-DSpark 开放权重发布",
-      "summary": "OpenBMB 在官方组织发布新模型：参数量 389.2M，上下文 262,144 tokens，许可 apache-2.0。",
-      "repoId": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "repo": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "modelId": "openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "modelRef": "hf:openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "OpenBMB",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-          "observedAt": "2026-12-29T10:15:28Z",
-          "contentHash": "fa16e66ab56c5d3e61d82d2e66865d7dda528071f8d8d7c7a342b85423b3a1b7",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "observedAt": "2026-12-29T10:15:28Z",
-      "publishedAt": "2026-12-29T10:15:28Z",
-      "source": "Hugging Face · OpenBMB",
-      "eventIdentity": "open-release:openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "86cc7a52d0842d437316fc340dbccd4b",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Browser 官方数据更新",
-      "summary": "LiveBench Browser 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（97.40）、gpt-6.3-astra（96.60）、gemini-helium（96.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Browser dated official leaderboard CSV",
-      "benchmarkId": "livebench_browser",
-      "benchmarkTitle": "LiveBench Browser",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.6（97.40）",
-        "gpt-6.3-astra（96.60）",
-        "gemini-helium（96.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "2efa1d477289a2fc947ad9e2bbe8e66e",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Long Agentic 官方数据更新",
-      "summary": "LiveBench Long Agentic 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-fable-5.2（82.90）、gemini-4-neon（82.60）、claude-opus-5.6（80.00）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "benchmarkId": "livebench_long_horizon",
-      "benchmarkTitle": "LiveBench Long Agentic",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-fable-5.2（82.90）",
-        "gemini-4-neon（82.60）",
-        "claude-opus-5.6（80.00）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "8980b7eb12c084180a2ee05008e4aeab",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Overall 官方数据更新",
-      "summary": "LiveBench Overall 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（87.36）、gemini-4-neon（85.69）、claude-fable-5.2（85.12）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench dated official leaderboard CSV",
-      "benchmarkId": "livebench_overall",
-      "benchmarkTitle": "LiveBench Overall",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.6（87.36）",
-        "gemini-4-neon（85.69）",
-        "claude-fable-5.2（85.12）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "ac7b154817c3cc22954123d7fdb8ea0e",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Coding 官方数据更新",
-      "summary": "LiveBench Coding 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gpt-6.3-astra（88.60）、claude-opus-5.6（88.50）、claude-sonnet-5.6（88.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Coding dated official leaderboard CSV",
-      "benchmarkId": "livebench_coding",
-      "benchmarkTitle": "LiveBench Coding",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "gpt-6.3-astra（88.60）",
-        "claude-opus-5.6（88.50）",
-        "claude-sonnet-5.6（88.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "0e913bc433a90d85aac43cadd837f4ef",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Reasoning 官方数据更新",
-      "summary": "LiveBench Reasoning 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.5（92.20）、qwen4-max（92.20）、claude-opus-5.6（92.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Reasoning dated official leaderboard CSV",
-      "benchmarkId": "livebench_reasoning",
-      "benchmarkTitle": "LiveBench Reasoning",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.5（92.20）",
-        "qwen4-max（92.20）",
-        "claude-opus-5.6（92.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "2337b4a3b64a7e65de965dd208889cb7",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Data Analysis 官方数据更新",
-      "summary": "LiveBench Data Analysis 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gemini-4-carbon（86.50）、gemini-4-neon（85.30）、claude-opus-5.6（84.90）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Data Analysis dated official leaderboard CSV",
-      "benchmarkId": "livebench_data_analysis",
-      "benchmarkTitle": "LiveBench Data Analysis",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "gemini-4-carbon（86.50）",
-        "gemini-4-neon（85.30）",
-        "claude-opus-5.6（84.90）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4284,7 +1018,241 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "86cc7a52d0842d437316fc340dbccd4b",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Browser 官方数据更新",
+      "summary": "LiveBench Browser 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（97.40）、gpt-6.3-astra（96.60）、gemini-helium（96.10）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench Browser dated official leaderboard CSV",
+      "benchmarkId": "livebench_browser",
+      "benchmarkTitle": "LiveBench Browser",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "claude-opus-5.6（97.40）",
+        "gpt-6.3-astra（96.60）",
+        "gemini-helium（96.10）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "2efa1d477289a2fc947ad9e2bbe8e66e",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Long Agentic 官方数据更新",
+      "summary": "LiveBench Long Agentic 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-fable-5.2（82.90）、gemini-4-neon（82.60）、claude-opus-5.6（80.00）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench Long-Horizon dated official leaderboard CSV",
+      "benchmarkId": "livebench_long_horizon",
+      "benchmarkTitle": "LiveBench Long Agentic",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "claude-fable-5.2（82.90）",
+        "gemini-4-neon（82.60）",
+        "claude-opus-5.6（80.00）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "8980b7eb12c084180a2ee05008e4aeab",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Overall 官方数据更新",
+      "summary": "LiveBench Overall 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（87.36）、gemini-4-neon（85.69）、claude-fable-5.2（85.12）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench dated official leaderboard CSV",
+      "benchmarkId": "livebench_overall",
+      "benchmarkTitle": "LiveBench Overall",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "claude-opus-5.6（87.36）",
+        "gemini-4-neon（85.69）",
+        "claude-fable-5.2（85.12）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "ac7b154817c3cc22954123d7fdb8ea0e",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Coding 官方数据更新",
+      "summary": "LiveBench Coding 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gpt-6.3-astra（88.60）、claude-opus-5.6（88.50）、claude-sonnet-5.6（88.10）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench Coding dated official leaderboard CSV",
+      "benchmarkId": "livebench_coding",
+      "benchmarkTitle": "LiveBench Coding",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "gpt-6.3-astra（88.60）",
+        "claude-opus-5.6（88.50）",
+        "claude-sonnet-5.6（88.10）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "0e913bc433a90d85aac43cadd837f4ef",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Reasoning 官方数据更新",
+      "summary": "LiveBench Reasoning 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.5（92.20）、qwen4-max（92.20）、claude-opus-5.6（92.10）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench Reasoning dated official leaderboard CSV",
+      "benchmarkId": "livebench_reasoning",
+      "benchmarkTitle": "LiveBench Reasoning",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "claude-opus-5.5（92.20）",
+        "qwen4-max（92.20）",
+        "claude-opus-5.6（92.10）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "2337b4a3b64a7e65de965dd208889cb7",
+      "family": "benchmark",
+      "eventType": "benchmark_updated",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P1",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "important",
+      "title": "LiveBench Data Analysis 官方数据更新",
+      "summary": "LiveBench Data Analysis 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gemini-4-carbon（86.50）、gemini-4-neon（85.30）、claude-opus-5.6（84.90）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": null,
+      "modelRef": null,
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://livebench.ai/",
+      "observedAt": "2026-12-30T08:42:49Z",
+      "publishedAt": null,
+      "source": "LiveBench Data Analysis dated official leaderboard CSV",
+      "benchmarkId": "livebench_data_analysis",
+      "benchmarkTitle": "LiveBench Data Analysis",
+      "release": "2026-12-16",
+      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
+      "unit": "score",
+      "modelCount": 38,
+      "topModels": [
+        "gemini-4-carbon（86.50）",
+        "gemini-4-neon（85.30）",
+        "claude-opus-5.6（84.90）"
+      ],
+      "provenance": {
+        "sourceUrl": "https://livebench.ai/",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4323,7 +1291,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4362,7 +1330,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4401,7 +1369,43 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
+      }
+    },
+    {
+      "eventId": "4283a45359f92fd93eb0b1e8337257e9",
+      "family": "benchmark",
+      "eventType": "score_changed",
+      "eventClass": "benchmark",
+      "trustTier": "official",
+      "priority": "P2",
+      "visibility": "primary",
+      "isOfficial": true,
+      "severity": "normal",
+      "title": "Muse Wonder Full (Max) 分数变化",
+      "summary": "AA-Briefcase v1.1 分数从 1729.32 变为 1714.14（-15.18）。",
+      "repoId": null,
+      "repo": null,
+      "modelId": "Muse Wonder Full (Max)",
+      "modelRef": "benchmark:Muse Wonder Full (Max)",
+      "sourceType": null,
+      "sourceOwner": null,
+      "evidence": [],
+      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+      "observedAt": "2026-12-30T01:50:13Z",
+      "publishedAt": null,
+      "source": "AA-Briefcase v1.1 official public page",
+      "benchmarkId": "aa_briefcase_v1_1",
+      "benchmarkTitle": "AA-Briefcase v1.1",
+      "release": "v1.1",
+      "previousScore": 1729.32,
+      "score": 1714.14,
+      "delta": -15.179999999999836,
+      "unit": "raw",
+      "modelIdentity": "aa_briefcase_v1_1:Muse Wonder Full (Max)",
+      "provenance": {
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4437,7 +1441,7 @@
       "modelIdentity": "livebench_browser:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4474,7 +1478,7 @@
       "modelIdentity": "livebench_browser:qwen4-35b-a3b",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4510,7 +1514,7 @@
       "modelIdentity": "livebench_long_horizon:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4547,7 +1551,7 @@
       "modelIdentity": "livebench_long_horizon:qwen4-35b-a3b",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4583,7 +1587,7 @@
       "modelIdentity": "livebench_overall:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4620,7 +1624,7 @@
       "modelIdentity": "livebench_overall:qwen4-max",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4656,7 +1660,7 @@
       "modelIdentity": "livebench_coding:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4693,7 +1697,7 @@
       "modelIdentity": "livebench_coding:qwen4-max",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4729,7 +1733,7 @@
       "modelIdentity": "livebench_reasoning:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4766,7 +1770,7 @@
       "modelIdentity": "livebench_reasoning:qwen4-35b-a3b",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4802,7 +1806,7 @@
       "modelIdentity": "livebench_data_analysis:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4839,43 +1843,7 @@
       "modelIdentity": "livebench_data_analysis:qwen4-35b-a3b",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
-      }
-    },
-    {
-      "eventId": "4283a45359f92fd93eb0b1e8337257e9",
-      "family": "benchmark",
-      "eventType": "score_changed",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "Muse Wonder Full (Max) 分数变化",
-      "summary": "AA-Briefcase v1.1 分数从 1729.32 变为 1714.14（-15.18）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "Muse Wonder Full (Max)",
-      "modelRef": "benchmark:Muse Wonder Full (Max)",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-      "observedAt": "2026-12-30T01:50:13Z",
-      "publishedAt": null,
-      "source": "AA-Briefcase v1.1 official public page",
-      "benchmarkId": "aa_briefcase_v1_1",
-      "benchmarkTitle": "AA-Briefcase v1.1",
-      "release": "v1.1",
-      "previousScore": 1729.32,
-      "score": 1714.14,
-      "delta": -15.179999999999836,
-      "unit": "raw",
-      "modelIdentity": "aa_briefcase_v1_1:Muse Wonder Full (Max)",
-      "provenance": {
-        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4911,7 +1879,7 @@
       "modelIdentity": "livebench_design:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4948,7 +1916,7 @@
       "modelIdentity": "livebench_design:qwen4-35b-a3b",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -4984,7 +1952,7 @@
       "modelIdentity": "livebench_research:kimi-k3.2-flash",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -5021,7 +1989,7 @@
       "modelIdentity": "livebench_research:qwen4-max",
       "provenance": {
         "sourceUrl": "https://livebench.ai/",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -5057,7 +2025,7 @@
       "modelIdentity": "aa_gdpval_elo:Muse Wonder Full (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     },
     {
@@ -5094,13 +2062,13 @@
       "modelIdentity": "aa_gdpval_elo:Muse Wonder (Max)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdpval-aa",
-        "contentHash": "9fb829474fb905415288ad0bc3cfa7009c6240d163bb7b02d2ad0c53888fa4e9"
+        "contentHash": "e5814974b332d6a69026090538b541bd23f8aa8b2f165c9c83741217dd773b85"
       }
     }
   ],
   "eventCount": 31,
   "provenance": {
-    "workflowRunId": "52714123888",
+    "workflowRunId": "52792376062",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
