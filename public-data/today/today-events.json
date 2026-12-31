@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataSource": "today-activity-aggregator",
-  "generatedAt": "2026-12-31T02:50:01Z",
-  "windowStart": "2026-12-30T02:50:01Z",
+  "generatedAt": "2026-12-31T09:53:31Z",
+  "windowStart": "2026-12-30T09:53:31Z",
   "collectorStatus": "ok",
   "staleAfterMinutes": 360,
   "families": [
@@ -10,33 +10,28 @@
     "benchmark"
   ],
   "models": {
-    "hf:inclusionAI/LLaDA3.0-Air-Preview": {
-      "canonicalId": "hf:inclusionAI/LLaDA3.0-Air-Preview",
-      "provider": "InclusionAI",
-      "modelId": "inclusionAI/LLaDA3.0-Air-Preview",
-      "displayName": "LLaDA3.0-Air-Preview",
+    "benchmark:Gemini Helium (Xhigh)": {
+      "canonicalId": "benchmark:Gemini Helium (Xhigh)",
+      "provider": null,
+      "modelId": "Gemini Helium (Xhigh)",
+      "displayName": "Gemini Helium (Xhigh)",
       "version": null,
       "aliases": [],
-      "releaseDate": "2026-12-30T08:16:34Z",
-      "status": "available",
+      "releaseDate": null,
+      "status": "unknown",
       "deprecationDate": null,
-      "releaseType": "open_weights_release",
-      "access": "open_weights",
+      "releaseType": null,
+      "access": "unknown",
       "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
+        "input": [],
+        "output": []
       },
       "capabilities": [],
-      "parameterCount": 124868107953,
-      "license": "mit",
+      "parameterCount": null,
+      "license": null,
       "technicalReportUrl": null,
-      "description": "*LLaDA3.0-Air-Preview** is a vision-language model with over 100 billion parameters. Its **self-speculative decoding (Self-Spec)** uses block diffusion (BD) to draft tokens in parallel and a single autoregressive (AR) pass to verify them. No separate draft model is required. **Speed** — Compared with AR on the same model, Self-Spec delivered end-to-end speedups of **3.27×** on general tasks, **2.44×** per model step on agentic tasks, and **2.58×** on vision-language tasks. **Reasoning** — 93.33 on AIME 2026 and 86.11 on GPQA Diamond. **Vision and tool use** — 90.82 on OmniDocBench 1.5 and 73.0",
-      "contextWindow": 262144,
+      "description": null,
+      "contextWindow": null,
       "maxInputTokens": null,
       "maxOutputTokens": null,
       "pricing": {
@@ -45,141 +40,62 @@
         "outputPerMillionTokens": null,
         "cachedInputPerMillionTokens": null
       },
-      "availability": [
-        "Hugging Face"
-      ],
-      "officialUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "availability": [],
+      "officialUrl": null,
       "documentationUrl": null,
-      "modelCardUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-      "hubRepo": "inclusionAI/LLaDA3.0-Air-Preview",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InclusionAI",
+      "modelCardUrl": null,
+      "hubRepo": null,
+      "sourceType": "official_benchmark",
+      "sourceOwner": "AA-Briefcase v1.1 official public page",
       "evidence": [
         {
           "field": "canonicalId",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "provider",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseDate",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
           "field": "status",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "releaseType",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
           "field": "access",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "parameterCount",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "license",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "description",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "contextWindow",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "officialUrl",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modelCardUrl",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "hubRepo",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "sourceUrl": "",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         },
         {
-          "field": "availability",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        },
-        {
-          "field": "modalities",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
+          "field": "benchmarkIdentity",
+          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "observedAt": "2026-12-31T02:50:01Z",
+          "contentHash": "ce165e9396f164c81629d2eb1b2d31c16d0990ba3f110c4d7a99369964cf8c7e",
+          "sourceType": "official_benchmark"
         }
       ]
     },
@@ -225,49 +141,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "e9862af7ce00d901c92d2c355d525d08ab8c41e988a36261f4a1bedad7b013d1",
+          "contentHash": "dcf78d6c5c4639e45c04e1ecaf922472dfde31a6364e15f0bc2ca59b76af19c3",
           "sourceType": "official_benchmark"
         }
       ]
@@ -314,49 +230,49 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "0d0a95705ab842651fd94ab27fc32cb769ad7c1ae38dc3e98f647024f04f84c4",
+          "contentHash": "bc20362f93e81f8c0f4f8b144b552f1d47c50cef7aa9c051552d526f720deb06",
           "sourceType": "official_benchmark"
         }
       ]
@@ -403,325 +319,58 @@
           "field": "canonicalId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
           "observedAt": "2026-12-30T22:20:34Z",
-          "contentHash": "75b8da58a0b16723f74209727fe7d32cfb8e82ef0aa66432a08bc8e5dabf709a",
+          "contentHash": "3fe2590c1dffdf9a255add4a0a120d7ab77dc5e3b26a84f633b54aa290657eed",
           "sourceType": "official_benchmark"
         }
       ]
     },
-    "benchmark:kimi-k3.2-flash": {
-      "canonicalId": "benchmark:kimi-k3.2-flash",
+    "benchmark:DeepSeek V4.1 Flash 1214 (Max)": {
+      "canonicalId": "benchmark:DeepSeek V4.1 Flash 1214 (Max)",
       "provider": null,
-      "modelId": "kimi-k3.2-flash",
-      "displayName": "kimi-k3.2-flash",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "c7463eec8e0e2c3e93bae2294c72cb92055ce06dbee43d4f97784e6578e51470",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:qwen4-35b-a3b": {
-      "canonicalId": "benchmark:qwen4-35b-a3b",
-      "provider": null,
-      "modelId": "qwen4-35b-a3b",
-      "displayName": "qwen4-35b-a3b",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench Browser dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "93a274ea3b92043d6af300df27464035ee416b15894acd9a0a3a03ac884de4e5",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:qwen4-max": {
-      "canonicalId": "benchmark:qwen4-max",
-      "provider": null,
-      "modelId": "qwen4-max",
-      "displayName": "qwen4-max",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "LiveBench dated official leaderboard CSV",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://livebench.ai/",
-          "observedAt": "2026-12-30T08:42:49Z",
-          "contentHash": "3fc0d9d9f0083a891e7b965a1946b35b7831c0e66b316b831ce99c6637ec1d20",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Carbon (High)": {
-      "canonicalId": "benchmark:Gemini 4 Carbon (High)",
-      "provider": null,
-      "modelId": "Gemini 4 Carbon (High)",
-      "displayName": "Gemini 4 Carbon (High)",
+      "modelId": "DeepSeek V4.1 Flash 1214 (Max)",
+      "displayName": "DeepSeek V4.1 Flash 1214 (Max)",
       "version": null,
       "aliases": [],
       "releaseDate": null,
@@ -758,277 +407,62 @@
         {
           "field": "canonicalId",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "modelId",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "displayName",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "status",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "access",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "sourceOwner",
           "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         },
         {
           "field": "benchmarkIdentity",
           "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "451a8540bf293d85f5ab8e435eecd7a36122b86aa7019db3640b20fe3edac935",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini 4 Neon (Xhigh)": {
-      "canonicalId": "benchmark:Gemini 4 Neon (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini 4 Neon (Xhigh)",
-      "displayName": "Gemini 4 Neon (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "844a50030ab22bfd07dd707dcc0593962d85638d406b7a0fd0efe145a52bc0d0",
-          "sourceType": "official_benchmark"
-        }
-      ]
-    },
-    "benchmark:Gemini Helium (Xhigh)": {
-      "canonicalId": "benchmark:Gemini Helium (Xhigh)",
-      "provider": null,
-      "modelId": "Gemini Helium (Xhigh)",
-      "displayName": "Gemini Helium (Xhigh)",
-      "version": null,
-      "aliases": [],
-      "releaseDate": null,
-      "status": "unknown",
-      "deprecationDate": null,
-      "releaseType": null,
-      "access": "unknown",
-      "modalities": {
-        "input": [],
-        "output": []
-      },
-      "capabilities": [],
-      "parameterCount": null,
-      "license": null,
-      "technicalReportUrl": null,
-      "description": null,
-      "contextWindow": null,
-      "maxInputTokens": null,
-      "maxOutputTokens": null,
-      "pricing": {
-        "currency": "USD",
-        "inputPerMillionTokens": null,
-        "outputPerMillionTokens": null,
-        "cachedInputPerMillionTokens": null
-      },
-      "availability": [],
-      "officialUrl": null,
-      "documentationUrl": null,
-      "modelCardUrl": null,
-      "hubRepo": null,
-      "sourceType": "official_benchmark",
-      "sourceOwner": "AA-Briefcase v1.1 official public page",
-      "evidence": [
-        {
-          "field": "canonicalId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "modelId",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "displayName",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "status",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "access",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "sourceOwner",
-          "sourceUrl": "",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
-          "sourceType": "official_benchmark"
-        },
-        {
-          "field": "benchmarkIdentity",
-          "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "observedAt": "2026-12-31T02:50:01Z",
-          "contentHash": "e3a4fe064ea02003e3138d59f90c1288543ec08422f79ac542b6f8863240bbfc",
+          "observedAt": "2026-12-31T09:53:31Z",
+          "contentHash": "e08bc6396279ac853c90ed3bb456a0ce1a9bc353a5acc0840b0e97dfc776c906",
           "sourceType": "official_benchmark"
         }
       ]
     }
   },
-  "modelCount": 10,
+  "modelCount": 5,
   "sourceSummary": {
-    "official": 1,
+    "official": 0,
     "catalog": 0,
-    "benchmark": 39
+    "benchmark": 15
   },
   "events": [
-    {
-      "eventId": "13a58e857b0495ba8de4ed8668a65983",
-      "family": "model",
-      "eventType": "official_model_release",
-      "eventClass": "model_release",
-      "trustTier": "official",
-      "priority": "P0",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LLaDA3.0-Air-Preview 开放权重发布",
-      "summary": "InclusionAI 在官方组织发布新模型：参数量 124.9B，上下文 262,144 tokens，许可 mit。",
-      "repoId": "inclusionAI/LLaDA3.0-Air-Preview",
-      "repo": "inclusionAI/LLaDA3.0-Air-Preview",
-      "modelId": "inclusionAI/LLaDA3.0-Air-Preview",
-      "modelRef": "hf:inclusionAI/LLaDA3.0-Air-Preview",
-      "sourceType": "hub_official_org",
-      "sourceOwner": "InclusionAI",
-      "evidence": [
-        {
-          "field": "modelRepository",
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-          "observedAt": "2026-12-30T08:16:34Z",
-          "contentHash": "e03916fa39f8752a32bc786474458dc00f10077fa6c07b16e1ab5480389eccaf",
-          "sourceType": "hub_official_org"
-        }
-      ],
-      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-      "observedAt": "2026-12-30T08:16:34Z",
-      "publishedAt": "2026-12-30T08:16:34Z",
-      "source": "Hugging Face · InclusionAI",
-      "eventIdentity": "open-release:inclusionAI/LLaDA3.0-Air-Preview",
-      "provenance": {
-        "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
     {
       "eventId": "5f47c420c0b3b15f141ccb6aab12c081",
       "family": "benchmark",
@@ -1065,7 +499,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1104,7 +538,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1143,7 +577,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1182,7 +616,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1221,7 +655,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/gdp-pdf",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1260,7 +694,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/hle-diamond",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1299,7 +733,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1338,7 +772,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/omniscience",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1377,7 +811,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1416,319 +850,7 @@
       ],
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "86cc7a52d0842d437316fc340dbccd4b",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Browser 官方数据更新",
-      "summary": "LiveBench Browser 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（97.40）、gpt-6.3-astra（96.60）、gemini-helium（96.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Browser dated official leaderboard CSV",
-      "benchmarkId": "livebench_browser",
-      "benchmarkTitle": "LiveBench Browser",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.6（97.40）",
-        "gpt-6.3-astra（96.60）",
-        "gemini-helium（96.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "2efa1d477289a2fc947ad9e2bbe8e66e",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Long Agentic 官方数据更新",
-      "summary": "LiveBench Long Agentic 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-fable-5.2（82.90）、gemini-4-neon（82.60）、claude-opus-5.6（80.00）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "benchmarkId": "livebench_long_horizon",
-      "benchmarkTitle": "LiveBench Long Agentic",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-fable-5.2（82.90）",
-        "gemini-4-neon（82.60）",
-        "claude-opus-5.6（80.00）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "8980b7eb12c084180a2ee05008e4aeab",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Overall 官方数据更新",
-      "summary": "LiveBench Overall 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.6（87.36）、gemini-4-neon（85.69）、claude-fable-5.2（85.12）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench dated official leaderboard CSV",
-      "benchmarkId": "livebench_overall",
-      "benchmarkTitle": "LiveBench Overall",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.6（87.36）",
-        "gemini-4-neon（85.69）",
-        "claude-fable-5.2（85.12）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "ac7b154817c3cc22954123d7fdb8ea0e",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Coding 官方数据更新",
-      "summary": "LiveBench Coding 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gpt-6.3-astra（88.60）、claude-opus-5.6（88.50）、claude-sonnet-5.6（88.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Coding dated official leaderboard CSV",
-      "benchmarkId": "livebench_coding",
-      "benchmarkTitle": "LiveBench Coding",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "gpt-6.3-astra（88.60）",
-        "claude-opus-5.6（88.50）",
-        "claude-sonnet-5.6（88.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "0e913bc433a90d85aac43cadd837f4ef",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Reasoning 官方数据更新",
-      "summary": "LiveBench Reasoning 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-opus-5.5（92.20）、qwen4-max（92.20）、claude-opus-5.6（92.10）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Reasoning dated official leaderboard CSV",
-      "benchmarkId": "livebench_reasoning",
-      "benchmarkTitle": "LiveBench Reasoning",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-opus-5.5（92.20）",
-        "qwen4-max（92.20）",
-        "claude-opus-5.6（92.10）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "2337b4a3b64a7e65de965dd208889cb7",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Data Analysis 官方数据更新",
-      "summary": "LiveBench Data Analysis 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：gemini-4-carbon（86.50）、gemini-4-neon（85.30）、claude-opus-5.6（84.90）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Data Analysis dated official leaderboard CSV",
-      "benchmarkId": "livebench_data_analysis",
-      "benchmarkTitle": "LiveBench Data Analysis",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "gemini-4-carbon（86.50）",
-        "gemini-4-neon（85.30）",
-        "claude-opus-5.6（84.90）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "cc3a56f3e7d07d9bcbfeb193e643102b",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Design 官方数据更新",
-      "summary": "LiveBench Design 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-fable-5.2（86.50）、claude-sonnet-5.6（84.90）、gpt-6.3-astra（84.80）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Design dated official leaderboard CSV",
-      "benchmarkId": "livebench_design",
-      "benchmarkTitle": "LiveBench Design",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-fable-5.2（86.50）",
-        "claude-sonnet-5.6（84.90）",
-        "gpt-6.3-astra（84.80）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "17f649105552b1956a9577ce1757f091",
-      "family": "benchmark",
-      "eventType": "benchmark_updated",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P1",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "important",
-      "title": "LiveBench Research 官方数据更新",
-      "summary": "LiveBench Research 官方数据发生变化；共 38 个模型 · 数据版本 2026-12-16 · 当前前列：claude-fable-5.2（94.50）、gemini-4-neon（94.50）、claude-opus-5.6（93.40）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": null,
-      "modelRef": null,
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Research dated official leaderboard CSV",
-      "benchmarkId": "livebench_research",
-      "benchmarkTitle": "LiveBench Research",
-      "release": "2026-12-16",
-      "contentHash": "401ce713389a5adb32933a5e876f81ff87dcfe94fb09bd6af2cc1cc7bc24a7bd",
-      "unit": "score",
-      "modelCount": 38,
-      "topModels": [
-        "claude-fable-5.2（94.50）",
-        "gemini-4-neon（94.50）",
-        "claude-opus-5.6（93.40）"
-      ],
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1764,7 +886,7 @@
       "modelIdentity": "aa_briefcase_v1_1:Gemini Helium (Xhigh)",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1800,7 +922,7 @@
       "modelIdentity": "aa_mlcr_overall:Ling 3.3 Flash",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1837,7 +959,7 @@
       "modelIdentity": "aa_mlcr_overall:Solar Mini 4.5",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1873,7 +995,7 @@
       "modelIdentity": "aa_openness_index:Ling 3.3 Flash",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     },
     {
@@ -1910,597 +1032,13 @@
       "modelIdentity": "aa_openness_index:o3",
       "provenance": {
         "sourceUrl": "https://artificialanalysis.ai/evaluations/artificial-analysis-openness-index",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "d9c854d0556083b98febf8e1bc10989a",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Browser，当前分数 72.10（第 17 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Browser dated official leaderboard CSV",
-      "benchmarkId": "livebench_browser",
-      "benchmarkTitle": "LiveBench Browser",
-      "release": "2026-12-16",
-      "score": 72.1,
-      "rank": null,
-      "displayRank": 17,
-      "unit": "score",
-      "modelIdentity": "livebench_browser:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "b20049f952000947ea12927edee81ebf",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-35b-a3b 排名位置变化",
-      "summary": "LiveBench Browser 按当前分数推导的列表位置从 28 变为 29；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-35b-a3b",
-      "modelRef": "benchmark:qwen4-35b-a3b",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Browser dated official leaderboard CSV",
-      "benchmarkId": "livebench_browser",
-      "benchmarkTitle": "LiveBench Browser",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 28,
-      "displayRank": 29,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_browser:qwen4-35b-a3b",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "a6db9109274d18858716292e848150d6",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Long Agentic，当前分数 38.70（第 27 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "benchmarkId": "livebench_long_horizon",
-      "benchmarkTitle": "LiveBench Long Agentic",
-      "release": "2026-12-16",
-      "score": 38.7,
-      "rank": null,
-      "displayRank": 27,
-      "unit": "score",
-      "modelIdentity": "livebench_long_horizon:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "3d651390ed339c4555dce2ef0c3c35d0",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-35b-a3b 排名位置变化",
-      "summary": "LiveBench Long Agentic 按当前分数推导的列表位置从 33 变为 34；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-35b-a3b",
-      "modelRef": "benchmark:qwen4-35b-a3b",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Long-Horizon dated official leaderboard CSV",
-      "benchmarkId": "livebench_long_horizon",
-      "benchmarkTitle": "LiveBench Long Agentic",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 33,
-      "displayRank": 34,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_long_horizon:qwen4-35b-a3b",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "1865909cf313295749f03055efa9009d",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Overall，当前分数 70.32（第 13 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench dated official leaderboard CSV",
-      "benchmarkId": "livebench_overall",
-      "benchmarkTitle": "LiveBench Overall",
-      "release": "2026-12-16",
-      "score": 70.32222222222224,
-      "rank": null,
-      "displayRank": 13,
-      "unit": "score",
-      "modelIdentity": "livebench_overall:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "311596ab0490cae0d4810f358f6ab7c3",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-max 排名位置变化",
-      "summary": "LiveBench Overall 按当前分数推导的列表位置从 16 变为 17；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-max",
-      "modelRef": "benchmark:qwen4-max",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench dated official leaderboard CSV",
-      "benchmarkId": "livebench_overall",
-      "benchmarkTitle": "LiveBench Overall",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 16,
-      "displayRank": 17,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_overall:qwen4-max",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "ec65eb2f4dfbd3f260055e7bd2b542ae",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Coding，当前分数 71.80（第 11 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Coding dated official leaderboard CSV",
-      "benchmarkId": "livebench_coding",
-      "benchmarkTitle": "LiveBench Coding",
-      "release": "2026-12-16",
-      "score": 71.8,
-      "rank": null,
-      "displayRank": 11,
-      "unit": "score",
-      "modelIdentity": "livebench_coding:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "d0135c9f145148856ad748e5fe2f519a",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-max 排名位置变化",
-      "summary": "LiveBench Coding 按当前分数推导的列表位置从 33 变为 34；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-max",
-      "modelRef": "benchmark:qwen4-max",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Coding dated official leaderboard CSV",
-      "benchmarkId": "livebench_coding",
-      "benchmarkTitle": "LiveBench Coding",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 33,
-      "displayRank": 34,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_coding:qwen4-max",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "8f3bfe994579c4cf1af3e90a88cf6652",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Reasoning，当前分数 90.10（第 14 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Reasoning dated official leaderboard CSV",
-      "benchmarkId": "livebench_reasoning",
-      "benchmarkTitle": "LiveBench Reasoning",
-      "release": "2026-12-16",
-      "score": 90.1,
-      "rank": null,
-      "displayRank": 14,
-      "unit": "score",
-      "modelIdentity": "livebench_reasoning:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "5bb0e46b1df879bb5fa75e82bebcfe6c",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-35b-a3b 排名位置变化",
-      "summary": "LiveBench Reasoning 按当前分数推导的列表位置从 35 变为 36；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-35b-a3b",
-      "modelRef": "benchmark:qwen4-35b-a3b",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Reasoning dated official leaderboard CSV",
-      "benchmarkId": "livebench_reasoning",
-      "benchmarkTitle": "LiveBench Reasoning",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 35,
-      "displayRank": 36,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_reasoning:qwen4-35b-a3b",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "1024b713f13abd8f9fb10c196b4c79db",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Data Analysis，当前分数 80.20（第 14 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Data Analysis dated official leaderboard CSV",
-      "benchmarkId": "livebench_data_analysis",
-      "benchmarkTitle": "LiveBench Data Analysis",
-      "release": "2026-12-16",
-      "score": 80.2,
-      "rank": null,
-      "displayRank": 14,
-      "unit": "score",
-      "modelIdentity": "livebench_data_analysis:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "7eccb45e27f3f3ddeb0547911e2f5632",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-35b-a3b 排名位置变化",
-      "summary": "LiveBench Data Analysis 按当前分数推导的列表位置从 28 变为 29；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-35b-a3b",
-      "modelRef": "benchmark:qwen4-35b-a3b",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Data Analysis dated official leaderboard CSV",
-      "benchmarkId": "livebench_data_analysis",
-      "benchmarkTitle": "LiveBench Data Analysis",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 28,
-      "displayRank": 29,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_data_analysis:qwen4-35b-a3b",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "f88dacf03bcfe3949f3e62542f907c75",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Design，当前分数 75.20（第 26 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Design dated official leaderboard CSV",
-      "benchmarkId": "livebench_design",
-      "benchmarkTitle": "LiveBench Design",
-      "release": "2026-12-16",
-      "score": 75.2,
-      "rank": null,
-      "displayRank": 26,
-      "unit": "score",
-      "modelIdentity": "livebench_design:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "5b971480937475c99468bc26812673f3",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-35b-a3b 排名位置变化",
-      "summary": "LiveBench Design 按当前分数推导的列表位置从 29 变为 30；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-35b-a3b",
-      "modelRef": "benchmark:qwen4-35b-a3b",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Design dated official leaderboard CSV",
-      "benchmarkId": "livebench_design",
-      "benchmarkTitle": "LiveBench Design",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 29,
-      "displayRank": 30,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_design:qwen4-35b-a3b",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "100601d13a3def2e4d9875025737d10d",
-      "family": "benchmark",
-      "eventType": "model_added_to_benchmark",
-      "eventClass": "benchmark",
-      "trustTier": "official",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": true,
-      "severity": "normal",
-      "title": "kimi-k3.2-flash 新上榜",
-      "summary": "kimi-k3.2-flash 进入 LiveBench Research，当前分数 92.60（第 5 位）。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "kimi-k3.2-flash",
-      "modelRef": "benchmark:kimi-k3.2-flash",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Research dated official leaderboard CSV",
-      "benchmarkId": "livebench_research",
-      "benchmarkTitle": "LiveBench Research",
-      "release": "2026-12-16",
-      "score": 92.6,
-      "rank": null,
-      "displayRank": 5,
-      "unit": "score",
-      "modelIdentity": "livebench_research:kimi-k3.2-flash",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
-      }
-    },
-    {
-      "eventId": "2a1fe951c12696983a8e70ee3e34342d",
-      "family": "benchmark",
-      "eventType": "derived_rank_changed",
-      "eventClass": "benchmark",
-      "trustTier": "derived",
-      "priority": "P2",
-      "visibility": "primary",
-      "isOfficial": false,
-      "severity": "normal",
-      "title": "qwen4-max 排名位置变化",
-      "summary": "LiveBench Research 按当前分数推导的列表位置从 19 变为 20；官方 rank 未提供。",
-      "repoId": null,
-      "repo": null,
-      "modelId": "qwen4-max",
-      "modelRef": "benchmark:qwen4-max",
-      "sourceType": null,
-      "sourceOwner": null,
-      "evidence": [],
-      "url": "https://livebench.ai/",
-      "observedAt": "2026-12-30T08:42:49Z",
-      "publishedAt": null,
-      "source": "LiveBench Research dated official leaderboard CSV",
-      "benchmarkId": "livebench_research",
-      "benchmarkTitle": "LiveBench Research",
-      "release": "2026-12-16",
-      "previousRank": null,
-      "rank": null,
-      "previousDisplayRank": 19,
-      "displayRank": 20,
-      "rankSource": "derived",
-      "modelIdentity": "livebench_research:qwen4-max",
-      "provenance": {
-        "sourceUrl": "https://livebench.ai/",
-        "contentHash": "a8ac5d13ad8bfa650f702c863a97df9e1dcd4d24502a6295ccef8d9d574c4c47"
+        "contentHash": "fe41e4faec02b7d5af4fdcc6df03c2a2cda254a3af262cf5b4363014938c6666"
       }
     }
   ],
-  "eventCount": 40,
+  "eventCount": 15,
   "provenance": {
-    "workflowRunId": "52889211356",
+    "workflowRunId": "52943204546",
     "mainCommit": "92e9ce16037aa8947051ff5b8ca994adef8fd439"
   }
 }
